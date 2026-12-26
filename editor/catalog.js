@@ -1,11 +1,13 @@
-import {translationQueue} from './validation.js'
+import {translationProgress,translationQueue} from './validation.js'
 
 const legacy={items:'Предметы',quests:'Задания',skills:'Навыки',menu:'Меню',ui:'Интерфейс',lore:'История мира',dialogue:'Диалоги',places:'Карта'}
 const fieldNames={name:'Название',description:'Описание',perLevelEffectDescription:'Эффект за уровень',lore:'Пометка',caption:'Подпись',acquisitionHint:'Как получить',
   primaryAction:'Основное действие',secondaryAction:'Второе действие',tertiaryAction:'Третье действие',locaId:'Характеристика',locaTag:'Эффект'}
 const questFields={name:'Цель',text:'Описание',mapMarkerReference:'Метка на карте',objective:'Цель'}
+const loreFields={entryName:'Заголовок',description:'Текст',unlockMapMarker:'Метка на карте'}
 const stagePath=/^entries\[(\d+)\]\.(.+)$/
-function role(path,withStage=false){
+function role(path,kind,withStage=false){
+  if(kind==='lore')return loreFields[path]??path
   const stage=path.match(stagePath)
   if(stage)return (withStage?'Этап '+(Number(stage[1])+1)+' · ':'')+(questFields[stage[2]]??stage[2])
   if(path==='referencedDocumentName')return 'Связанный документ'
@@ -32,12 +34,13 @@ export const kinds={
   perks:{root:'Perk',icon:'spark',title:'Перки',singular:'перка',plural:'перков',to:'К перку',button:'openPerk',tab:'pTab'},
   skills:{root:'SkillTreeResource',icon:'tree',title:'Навыки',singular:'навыка',plural:'навыков',to:'К навыку',button:'openSkill',tab:'sTab'},
   buffs:{root:'BuffTypeCollectionResource',icon:'pulse',title:'Эффекты',singular:'эффекта',plural:'эффектов',to:'К эффекту',button:'openBuff',tab:'bTab'},
-  quests:{root:'JournalRegistryResource',icon:'scroll',title:'Задания',singular:'задания',plural:'заданий',to:'К заданию',button:'openQuest',tab:'qTab'}
+  quests:{root:'JournalRegistryResource',icon:'scroll',title:'Задания',singular:'задания',plural:'заданий',to:'К заданию',button:'openQuest',tab:'qTab'},
+  lore:{root:'TemplateResource',icon:'note',title:'Записки',singular:'записки',plural:'записок',to:'К записке',button:'openLore',tab:'lTab'}
 }
-const identifier=i=>i.kind==='skills'?String(i.skillId):String(i.buffTypeId??i.questId??i.itemId??(i.debugName||i.resource))
+const identifier=i=>i.kind==='skills'?String(i.skillId):String(i.buffTypeId??i.questId??i.itemId??(i.debugName||i.template||i.resource))
 const fallbackNames={items:'Предмет',skills:'Навык',quests:'Задание',buffs:'Эффект'}
 const title=i=>clean(text(i.name))||clean(i.name?.en??'')||
-  (i.kind==='perks'?identifier(i):fallbackNames[i.kind]+' '+identifier(i))
+  (i.kind==='perks'||i.kind==='lore'?identifier(i):fallbackNames[i.kind]+' '+identifier(i))
 const label=o=>o.kind?title(o)+' · '+o.type+' · '+identifier(o):o.title
 export const none='Без категории'
 export const norm=s=>s.toLowerCase().replaceAll('ё','е')
@@ -55,6 +58,24 @@ export function matchingPath(r,q) {
 }
 export function matchesSearch(r,q) {
   return !q||r.search.includes(q)||r.keenSearch.includes(q)||matchingPath(r,q)>=0
+}
+// A saved row can stay on screen between matches without counting towards the page.
+export function rowNavigation(results,current,size,previous={}) {
+  let at=results.indexOf(current)
+  const outside=!!current&&at<0
+  if(outside){
+    // Resolving a duplicate can also remove other rows before the current one.
+    at=Math.min(previous.at??0,results.length)
+    if(previous.results){
+      const remaining=new Set(results)
+      at=0
+      for(let i=0;i<previous.at;i++)if(remaining.has(previous.results[i]))at++
+    }
+  }
+  const page=Math.max(0,Math.floor(Math.min(at,results.length-1)/size))
+  const visible=results.slice(page*size,(page+1)*size)
+  if(outside)visible.splice(at-page*size,0,current)
+  return {results,at,page,visible,outside,prev:results[at-1],next:results[outside?at:at+1]}
 }
 export function matchesItem(item,byId,q) {
   if(!q||norm(identifier(item)).includes(q)||item.resource.includes(q))return true
@@ -80,6 +101,26 @@ export function classifyRow(r,overrides) {
 export function matchesCategory(r,cat,sub) {
   return r.tags.some(([a,b])=>(!cat||a===cat)&&(!sub||b===sub))
 }
+export function categoryProgress(rows,taxonomy) {
+  // A row can belong to several subcategories of the same category.
+  const groups=new Map()
+  for(const [category,subs] of taxonomy){
+    const children=new Map()
+    for(const sub of subs)children.set(sub,new Set())
+    groups.set(category,{members:new Set(),children})
+  }
+  for(const row of rows)for(const [category,sub] of row.tags){
+    const group=groups.get(category)
+    group.members.add(row)
+    if(sub)group.children.get(sub).add(row)
+  }
+  const byName=([a],[b])=>a.localeCompare(b,'ru')
+  return [...groups].sort(byName).map(([category,group])=>({
+    category,subcategory:'',...translationProgress([...group.members]),
+    children:[...group.children].sort(byName).map(([subcategory,members])=>
+      ({category,subcategory,...translationProgress([...members])}))
+  }))
+}
 function equipmentLinks(items,perks){
   const links=new Map(), byResource=new Map(perks.map(p=>[p.resource,p]))
   if(!items.some(i=>i.perkReferences))return links
@@ -102,24 +143,32 @@ function equipmentLinks(items,perks){
 }
 export function makeCatalog(data,rows) {
   const byId=new Map(rows.filter(r=>!r.missing).map(r=>[r.id,r]))
-  const {items=[],perks=[],skills=[],buffs=[],quests=[],groups=[],tags={},inventory={}}=data.catalog??{}
+  const {items=[],perks=[],skills=[],buffs=[],quests=[],lore=[],groups=[],tags={},inventory={}}=data.catalog??{}
   for(const r of rows) {
     r.auto=tags[r.id]??[]
     r.owners=[]
     classifyRow(r,data.overrides)
   }
-  const types={items:inventory,perks:perkTypes,skills:{...skillTypes},buffs:{...buffTypes},quests:{Main:'Основное',Side:'Побочное'}}
-  for(const [kind,records] of Object.entries({items,perks,skills,buffs,quests})) {
+  const types={items:inventory,perks:perkTypes,skills:{...skillTypes},buffs:{...buffTypes},quests:{Main:'Основное',Side:'Побочное'},
+    lore:{Marker:'С меткой карты',Plain:'Без метки карты'}}
+  const recordsByKind={items,perks,skills,buffs,quests,lore}
+  for(const [kind,records] of Object.entries(recordsByKind)) {
     for(const item of records) {
       item.kind=kind
+      if(kind==='lore'){
+        item.category=item.fields.some(f=>f.path==='unlockMapMarker')?'Marker':'Plain'
+        item.fields.sort((a,b)=>Number(b.path==='entryName')-Number(a.path==='entryName'))
+      }
       item.type=types[kind][item.category]??item.category
       if(kind==='skills'||kind==='buffs')types[kind][item.category]??=item.type
       if(item.alignment)item.type+=' · '+(alignments[item.alignment]??item.alignment)
       if(item.hideInUi)item.type+=' · Скрыт в игре'
-      item.name=byId.get(item.fields.find(f=>f.path==='name')?.id)
+      const nameField=kind==='lore'?'entryName':'name'
+      item.name=byId.get(item.fields.find(f=>f.path===nameField)?.id)
       for(const id of new Set(item.fields.map(f=>f.id))) byId.get(id)?.owners.push(item)
     }
-    records.sort((a,b)=>Number(!a.name)-Number(!b.name)||(a.name?.en??'').localeCompare(b.name?.en??'','en')||
+    // Numbered notes in a story share a template prefix.
+    records.sort((a,b)=>Number(!a.name)-Number(!b.name)||(kind!=='lore'&&(a.name?.en??'').localeCompare(b.name?.en??'','en'))||
       identifier(a).localeCompare(identifier(b),'en',{numeric:true}))
   }
   for(const group of groups) {
@@ -145,16 +194,17 @@ export function makeCatalog(data,rows) {
     }
   }
   for(const skill of skills)related.get(skill)?.sort((a,b)=>(a.skillLevel??0)-(b.skillLevel??0))
-  return {items,perks,skills,buffs,quests,related,equipment:equipmentLinks(items,perks),byId,inventory,types,baseCategories:Object.values(legacy)}
+  return {...recordsByKind,related,equipment:equipmentLinks(items,perks),byId,inventory,types,baseCategories:Object.values(legacy)}
 }
 
 export function catalogView(model,ui) {
   const {byId,types,related,equipment}=model
-  const {$,esc,icon,fmt,options,statuses,goRow,goResource}=ui
+  const {$,esc,icon,fmt,options,statuses,goRow,goResource,renderFilterBar,priorityBadge}=ui
   let kind, info, items, found=[], selected, focusId, page=0
   const saved={}
   const size=60
   const state=()=>({kind,selected,focusId,query:$('itemQuery').value,type:$('inventory').value,
+    expanded:Array.from($('itemDetail').querySelectorAll('details[open]'),el=>el.id),
     linkQuery:$('linkQuery')?.value,linkScroll:$('equipmentList')?.scrollTop,
     status:$('itemState').value,scroll:$('itemWorkspace').scrollTop,list:$('itemList').scrollTop})
   function open(next, target) {
@@ -166,7 +216,8 @@ export function catalogView(model,ui) {
     $('catalogTitle').textContent=info.title
     $('itemCount').textContent=fmt(items.length)
     $('itemQuery').ariaLabel='Поиск '+info.plural
-    $('itemQuery').placeholder=kind==='perks'?'Текст, debugName, ID, путь, Keenglish':'Текст, ID, путь, Keenglish'
+    $('itemQuery').placeholder=kind==='perks'?'Текст, debugName, ID, путь, Keenglish':
+      kind==='lore'?'Текст, шаблон, ID, путь, Keenglish':'Текст, ID, путь, Keenglish'
     $('inventory').ariaLabel='Тип '+info.singular
     $('inventory').innerHTML=options({'':'Все типы',...Object.fromEntries(Object.entries(types[kind]).sort((a,b)=>a[1].localeCompare(b[1],'ru')))},'')
     $('itemState').ariaLabel='Правки '+info.singular
@@ -184,18 +235,28 @@ export function catalogView(model,ui) {
       $('itemQuery').value=$('itemState').value=''
       search(s.selected)
     }
-    if(s.selected===selected&&$('equipmentList')){
+    if(s.selected&&s.selected===selected){
+      for(const id of s.expanded??[])$(id).open=true
       if(s.linkQuery&&$('linkQuery')){
         $('linkQuery').value=s.linkQuery
         filterEquipment()
       }
-      $('equipmentList').scrollTop=s.linkScroll??0
+      if($('equipmentList'))$('equipmentList').scrollTop=s.linkScroll??0
     }
     if(s.scroll!=null) $('itemWorkspace').scrollTop=s.scroll
     if(s.list!=null) $('itemList').scrollTop=s.list
   }
   function search(keep) {
     const q=norm($('itemQuery').value.trim()),type=$('inventory').value,status=$('itemState').value
+    renderFilterBar($('itemFilters'),[
+      ['inventory','Тип',type&&types[kind][type]],
+      ['itemState','Правки',status&&$('itemState').selectedOptions[0].textContent]
+    ],key=>{
+      if(!key||key==='inventory')$('inventory').value=''
+      if(!key||key==='itemState')$('itemState').value=''
+      focusId=null
+      search(selected)
+    })
     found=items.filter(i=>{
       if(type&&i.category!==type)return false
       const rows=i.fields.map(f=>byId.get(f.id)).filter(Boolean)
@@ -218,7 +279,7 @@ export function catalogView(model,ui) {
     const y=$('itemList').scrollTop
     $('itemList').innerHTML=found.slice(page*size,(page+1)*size).map((v,j)=>
       '<button class="row" aria-current="'+(v===i)+'" data-idx="'+(page*size+j)+'"><strong>'+esc(title(v))+'</strong><small>'+
-      esc(clean(v.name?.en||'Без названия'))+'</small>'+(kind==='perks'?'<small class="debugName">'+esc(v.name?identifier(v):v.type)+'</small>':
+      esc(clean(v.name?.en||'Без названия'))+'</small>'+(kind==='perks'||kind==='lore'?'<small class="debugName">'+esc(v.name?identifier(v):v.type)+'</small>':
       '<small>'+esc(v.type)+' · '+(v.stageIds?stageCount(v)+' · ':'')+esc(identifier(v))+'</small>')+'</button>').join('')||'<p>'+info.title+' не найдены</p>'
     $('itemList').scrollTop=i===found[0]?0:y
     $('itemList').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})
@@ -233,25 +294,28 @@ export function catalogView(model,ui) {
   function resourceLinks(item) {
     const targets=related.get(item)
     if(!targets)return ''
-    return '<div class="resourceLinks">'+targets.map((target,index)=>{
+    const links='<div class="resourceLinks">'+targets.map((target,index)=>{
       const meta=kinds[target.kind], level=(target.kind==='perks'?target:item).skillLevel
       const hint=target.path??identifier(target)
       return '<button data-related="'+index+'">'+icon(meta.icon)+'<span><b>'+meta.to+'</b> · '+esc(title(target))+
-        (level?' · ур. '+level:'')+'<code>'+esc(hint)+'</code></span>'+icon('right')+'</button>'
+        (level?' · ур. '+level:'')+'<code class="technical">'+esc(hint)+'</code></span>'+icon('right')+'</button>'
     }).join('')+'</div>'
+    if(targets.length===1)return links
+    const heading=item.kind==='skills'?'Связанные перки':'Связанные навыки'
+    return '<details id="relatedResources"><summary>'+heading+' <span class="count">'+targets.length+'</span></summary>'+links+'</details>'
   }
   function equipmentSection(item){
     const links=equipment.get(item)
     if(!links)return ''
     if(!links.length)return '<p class="noEquipment">В каталоге нет предметов с этим перком.</p>'
     const heading=item.kind==='items'?'Перки в порядке открытия':'Предметы с этим перком'
-    return '<section class="equipment"><div class="line"><h2>'+heading+'</h2><span class="count" id="linkCount">'+links.length+'</span>'+
+    return '<details id="equipment"><summary>'+heading+' <span class="count" id="linkCount">'+links.length+'</span></summary>'+
       (links.length>8?'<input type="search" id="linkQuery" aria-label="Поиск среди связанных предметов" placeholder="Название или ID предмета">':'')+
-      '</div><div id="equipmentList" class="'+(item.kind==='perks'?'reverse':'')+'">'+links.map(({target,slots,resource},index)=>{
+      '<div id="equipmentList">'+links.map(({target,slots,resource},index)=>{
         const hint=target?.kind==='items'?target.type+' · ID '+target.itemId:target?.debugName||resource
         return '<button data-equipment="'+index+'" '+(target?'':'disabled')+'><b title="Порядок открытия">'+slots.join(', ')+'</b>'+
           '<span>'+esc(target?title(target):'Перк не найден')+'<small>'+esc(hint)+'</small></span>'+icon('right')+'</button>'
-      }).join('')+'</div></section>'
+      }).join('')+'</div></details>'
   }
   function filterEquipment(){
     const q=norm($('linkQuery').value.trim()), links=equipment.get(selected)
@@ -271,8 +335,8 @@ export function catalogView(model,ui) {
       const usage=counts.reduce((sum,[,n])=>sum+(n??0),0)>1?
         counts.filter(([,n])=>n).map(([k,n])=>' · '+kinds[k].plural+' '+fmt(n)).join(''):''
       return '<button class="itemField '+(focusId===id?'highlight':'')+'" data-row="'+id+'" '+(!r?'disabled':'')+'>'+
-        '<span class="fieldHead"><b>'+esc(role(path))+'</b><code>'+esc(path)+'</code> · '+id+
-        usage+(r?icon('feather'):'')+'</span>'+
+        '<span class="fieldHead"><b>'+esc(role(path,kind))+'</b><span class="technical"><code>'+esc(path)+'</code> · '+id+'</span>'+
+        usage+(r?priorityBadge(r)+icon('feather'):'')+'</span>'+
         (r?'<span class="pair"><span lang="en">'+esc(r.en)+'</span><span>'+esc(text(r))+
           (r.saved?'<small class="'+esc(r.status)+'">'+esc(statuses[r.status])+'</small>':'')+
           (r.edit?'<small>Официальный RU · '+esc(r.ru)+'</small>':'')+
@@ -281,7 +345,7 @@ export function catalogView(model,ui) {
   function questDetail(item){
     const {header,stages}=questSections(item)
     return header.map(field).join('')+stages.map((s,i)=>
-      '<section class="questStage" id="stage-'+i+'"><h3>Этап '+(i+1)+' <small>ID '+s.id+'</small></h3>'+
+      '<section class="questStage" id="stage-'+i+'"><h3>Этап '+(i+1)+' <small class="technical">ID '+s.id+'</small></h3>'+
       (s.fields.map(field).join('')||'<p>Нет ссылок на текст</p>')+'</section>').join('')
   }
   function detail(item) {
@@ -289,13 +353,17 @@ export function catalogView(model,ui) {
     const fields=item.stageIds?questDetail(item):item.fields.map(field).join('')
     const jumps=item.stageIds?.length>1?'<div class="stageJumps">К этапу'+item.stageIds.map((_,i)=>
       '<button data-stage="'+i+'" aria-label="К этапу '+(i+1)+'">'+(i+1)+'</button>').join('')+'</div>':''
-    const source=item.path?item.path+' · ID '+identifier(item):info.root+(item.itemId!=null?' '+item.itemId:'')
-    return '<div class="itemHero"><div><div class="itemType">'+esc(item.type)+' · '+esc(source)+'</div><h1>'+esc(title(item))+
-      '</h1><small>'+esc(item.name?.en??'')+'</small>'+(item.debugName&&item.name?'<code>'+esc(item.debugName)+'</code>':'')+
-      '<code>'+esc(item.resource)+'</code></div>'+icon(info.icon)+'</div>'+resourceLinks(item)+equipmentSection(item)+
+    const source=item.path??info.root
+    const id=item.kind==='perks'?item.debugName:item.kind==='lore'?item.template:identifier(item)
+    const idLabel=item.kind==='perks'?'debugName':item.kind==='lore'?'Шаблон':'ID'
+    return '<div class="itemHero">'+icon(info.icon)+'<div><h1>'+esc(title(item))+'</h1>'+
+      (item.name?.en?'<small lang="en">'+esc(item.name.en)+'</small>':'')+'</div><span class="itemType">'+esc(item.type)+'</span></div>'+
+      '<details id="technicalInfo"><summary>Технические данные</summary><div>'+
+      '<code>'+esc(source)+'</code>'+(id?'<span>'+idLabel+' <code>'+esc(id)+'</code></span>':'')+
+      '<span>Ресурс <code>'+esc(item.resource)+'</code></span></div></details>'+resourceLinks(item)+equipmentSection(item)+
       '<div class="line editHead"><h2>'+(item.stageIds?'Задание · '+stageCount(item):'Поля локализации')+'</h2><span class="count">'+ids.size+' стр.</span>'+jumps+'</div>'+
       (fields?'<div class="pair fieldLabels"><span>EN · Оригинал</span><span>RU · Перевод с правками</span></div>'+fields:
-      '<p>У этого '+info.singular+' нет ссылок на текст.</p>')
+      '<p>Нет ссылок на текст.</p>')
   }
   function connections(r,preferred) {
     const owners=r.owners
@@ -309,11 +377,11 @@ export function catalogView(model,ui) {
       const owner=owners[Number(context.value)]
       r.context=owner
       const children=new Map()
-      for(const f of owner.fields)if(f.id!==r.id&&byId.has(f.id)&&!children.has(f.id))children.set(f.id,role(f.path,true))
+      for(const f of owner.fields)if(f.id!==r.id&&byId.has(f.id)&&!children.has(f.id))children.set(f.id,role(f.path,owner.kind,true))
       $('siblingCount').textContent=children.size
       $('siblings').innerHTML=[...children].map(([id,field])=>{
         const row=byId.get(id)
-        return '<button class="sibling" data-row="'+id+'"><small>'+esc(field)+' · '+id+'</small><span>'+esc(clean(row.en))+'</span><span>'+esc(clean(text(row)))+'</span>'+icon('right')+'</button>'
+        return '<button class="sibling" data-row="'+id+'"><small>'+esc(field)+' · '+id+' '+priorityBadge(row)+'</small><span>'+esc(clean(row.en))+'</span><span>'+esc(clean(text(row)))+'</span>'+icon('right')+'</button>'
       }).join('')||'<p>Других строк в этом объекте нет.</p>'
       for(const [key,meta] of Object.entries(kinds)){
         const matches=owners.filter(o=>o.kind===key)

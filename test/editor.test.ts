@@ -6,7 +6,8 @@ import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { makeEditor } from '../tools/editor.ts'
 import { generate, issues } from '../tools/translation.ts'
-import { indexTranslationMatches, issueCounts, savedStatus, translationPair, translationProgress } from '../editor/validation.js'
+import { comparePriority, indexTranslationMatches, issueCounts, priorityCounts, rowPriority,
+  savedStatus, translationPair, translationProgress } from '../editor/validation.js'
 
 function reviewRow(en:string,ru:string) {
   return {en,ru,flags:[] as string[],missing:false,edit:null as {translation:string}|null}
@@ -16,6 +17,22 @@ test('счётчики проблем учитывают каждую причи
   const rows=[{flags:['meaning','variableOrder']},{flags:['meaning']},{flags:[],status:'test'}]
   assert.deepEqual(issueCounts(rows),{meaning:2,variableOrder:1})
   assert.deepEqual(issueCounts([]),{})
+})
+
+test('приоритет учитывает самое важное замечание, ручной выбор и только активные проблемы',()=>{
+  const rows=[
+    {id:1,flags:[],manualPriority:1},
+    {id:2,flags:['wording','lines','sameTranslation']},
+    {id:3,flags:['meaning','variableOrder'],manualPriority:5},
+    {id:4,flags:['meaning','markup'],notePriorities:{meaning:2}},
+    {id:5,flags:['numbers','meaning']},
+    {id:6,flags:['markup','lines']},
+    {id:7,flags:['variableOrder','wording']}
+  ]
+  assert.deepEqual(rows.map(rowPriority),[null,3,5,2,1,4,2])
+  assert.deepEqual(priorityCounts(rows),{1:1,2:2,3:1,4:1,5:1})
+  assert.deepEqual(rows.toSorted(comparePriority).map(r=>r.id),[5,4,7,2,6,3,1])
+  assert.equal(rowPriority({flags:['variableOrder'],edit:{translation:'X'},notePriorities:{variableOrder:4}}),2)
 })
 
 test('одинаковый перевод отмечается только для разных EN с непустой парой',()=>{
@@ -48,9 +65,11 @@ test('ввод, сохранение и удаление правки обнов
   b.edit={translation:c.ru}
   indexTranslationMatches(rows)
   assert.deepEqual(rows.map(r=>r.flags),[['meaning'],['sameTranslation'],['sameTranslation']])
+  assert.deepEqual(rows.map(rowPriority),[1,3,3])
   b.edit=null
   indexTranslationMatches(rows)
   assert.deepEqual(rows.map(r=>r.flags),[['meaning','sameTranslation'],['sameTranslation'],[]])
+  assert.deepEqual(rows.map(rowPriority),[1,3,null])
 })
 
 test('допуск симметричен, касается только выбранной пары и учитывает изменения EN и RU',()=>{
@@ -274,10 +293,11 @@ test('порядок одинаковых %k проверяется по кон�
   }))
   const note='Урон и время поменялись местами.'
   writeFileSync(join(root,'translations/review.json'),JSON.stringify({
-    variableOrder:[{ids:[7,8,9],en:'damage for',ru:'На %k сек.',note,inGame:'Сверь секунды.'}]
+    variableOrder:[{ids:[7,8,9],en:'damage for',ru:'На %k сек.',note,priority:4,inGame:'Сверь секунды.'}]
   }))
   const data=await (await fetch(url+'/api/data')).json()
   assert.deepEqual(data.notes,{7:{variableOrder:note}})
+  assert.deepEqual(data.notePriorities,{7:{variableOrder:4}})
   assert.deepEqual(data.gameChecks,{7:'Сверь секунды.'})
   assert.deepEqual(issues(en,ru,data.notes[7]),['lines','variableOrder'])
   const translation='Урон %k на %k сек.'
@@ -311,6 +331,29 @@ test('защита от сломанных переводов, чужих зап
   assert.equal((await post('edit',input,'http://other.invalid')).status,403)
   assert.equal((await fetch(url+'/translations/ru.json')).status,404)
   assert.equal((await post('build',{version:'1',variant:'probe'})).status,400)
+})
+
+test('ручной приоритет сохраняется отдельно, сбрасывается и привязан к исходным текстам',async t=>{
+  const {url,post,read,root}=await fixture(t)
+  const load=async()=> (await (await fetch(url+'/api/data')).json()).manualPriorities
+  const request={version:'1',id:7,before:null,priority:2}
+  assert.deepEqual(await load(),{})
+  for(const priority of [0,6,2.5,'2',true,undefined])
+    assert.equal((await post('priority',{...request,priority})).status,400)
+  assert.equal((await post('priority',{...request,id:9})).status,400)
+  assert.equal((await post('priority',{...request,version:'0'})).status,409)
+  assert.equal((await post('priority',request)).status,200)
+  assert.deepEqual(await load(),{7:2})
+  assert.equal((await post('priority',{...request,priority:3})).status,409)
+  assert.equal((await post('priority',{...request,before:2,priority:null})).status,200)
+  assert.deepEqual(await load(),{})
+  assert.equal(read('data/backups/priorities.previous.json')[7].priority,2)
+  assert.deepEqual(read('translations/ru.json'),[])
+  assert.equal((await post('priority',request)).status,200)
+  const data=read('data/current.json')
+  data.ru[7]='Другой перевод %k'
+  writeFileSync(join(root,'data/current.json'),JSON.stringify(data))
+  assert.deepEqual(await load(),{})
 })
 
 test('отдельное назначение категории без перевода и защита от перезаписи',async t=>{

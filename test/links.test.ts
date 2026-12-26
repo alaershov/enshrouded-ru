@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { makeWalker, readTypes, type Link, type Item, type Perk, type Skill, type Quest, type Buff } from '../tools/links.ts'
+import { makeWalker, readTypes, type Link, type Item, type Perk, type Skill, type Quest, type Buff, type LoreReading } from '../tools/links.ts'
 import { classify, category } from '../tools/categories.ts'
 
 test('распознаёт GUID и прямые ID только в полях локализации, включая наследование и варианты', () => {
@@ -40,6 +40,32 @@ test('распознаёт GUID и прямые ID только в полях л
   scan(107,'test',b,()=>assert.fail('Пустая ссылка'))
   b.writeUInt32LE(100,4)
   assert.throws(()=>scan(107,'test',b,()=>{}),/массив/)
+})
+
+test('каждый LoreReading принадлежит своему компоненту шаблона, включая пустые записки',()=>{
+  const type=(index:number,name:string,size:number,primitiveType='STRUCT')=>({
+    index,name,size,primitiveType,qualifiedName:'keen::'+name,qualifiedHash:index+100,fieldCount:0
+  })
+  const field=(name:string,type:number,dataOffset:number)=>({name,type,dataOffset})
+  const {scan}=makeWalker([
+    type(0,'LocaTagId',4,'TYPEDEF'),type(1,'ObjectReference<keen::LocaTag>',16,'OBJECT_REFERENCE'),
+    type(2,'string',8,'STRING'),type(3,'Component',1),
+    {...type(4,'LoreReading',12),innerType:3,structFields:{
+      description:field('description',0,0),entryName:field('entryName',0,4),unlockMapMarker:field('unlockMapMarker',0,8)}},
+    {...type(5,'Variant',8,'BLOB_VARIANT'),innerType:3},
+    {...type(6,'Components',16,'STATIC_ARRAY'),innerType:5,fieldCount:2},
+    {...type(7,'TemplateResource',28),structFields:{name:field('name',2,0),components:field('components',6,8),title:field('title',0,24)}}
+  ])
+  const b=Buffer.alloc(56),lore:LoreReading[]=[],links:Link[]=[]
+  ;[52,4,104,16,104,20,42,7,8,9].forEach((value,i)=>b.writeUInt32LE(value,i*4))
+  b.write('Note',52)
+  scan(107,'key',b,l=>links.push(l),{lore})
+  assert.deepEqual(lore,[
+    {resource:'key',template:'Note',path:'TemplateResource.components[0].LoreReading',
+      fields:[{id:7,path:'description'},{id:8,path:'entryName'},{id:9,path:'unlockMapMarker'}]},
+    {resource:'key',template:'Note',path:'TemplateResource.components[1].LoreReading',fields:[]}
+  ])
+  assert.equal(links.at(-1)?.path,'TemplateResource.title')
 })
 
 test('предмет читает ключи перков в порядке слотов, пропуская нулевые ссылки без сдвига',()=>{

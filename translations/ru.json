@@ -77,7 +77,7 @@
     "original": "Поиск зимнего комплекта",
     "translation": "Поиск зимнего наряда",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 253872839,
@@ -85,7 +85,7 @@
     "original": "Спецодежда охотника",
     "translation": "Наряд охотника",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 643300679,
@@ -327,7 +327,7 @@
     "original": "Введите IPv4-адрес + порт или домен",
     "translation": "Введите адрес в формате [IPv4-адрес]:[порт] или [домен]",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 2679233870,
@@ -575,7 +575,7 @@
     "original": "Беспощадная атака",
     "translation": "Беспощадная резня",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 3838659445,
@@ -913,7 +913,7 @@
     "id": 1248074154,
     "source": "You can upgrade gems to improve the strength of their effects.\n\nInsert a gem into a fully upgraded weapon to use its effect. \nYou can also remove gems from weapons, so your choice is not set in stone!\n\nLastly, you can recycle unused gems to receive Archaic Essence I. Archaic Essence I is used for upgrading and inserting gems. ",
     "original": "Для усиления свойств самоцветы можно улучшать.\n\nЧтобы воспользоваться свойствами самоцвета, понадобится инкрустировать им улучшенное оружие.\nПри желании камень можно вынуть. Не стоит стесняться экспериментов!\n\nНенужные самоцветы можно переработать и получить первородную эссенцию. Этот ресурс используется для улучшения самоцветов и инкрустации.",
-    "translation": "Для усиления свойств самоцветы можно улучшать.\n\nЧтобы воспользоваться свойствами самоцвета, понадобится инкрустировать им улучшенное оружие.\nПри желании камень можно вынуть. Не стоит стесняться экспериментов!\n\nНенужные самоцветы можно переработать и получить первородную эссенцию I. Этот ресурс используется для улучшения самоцветов и инкрустации.",
+    "translation": "Самоцветы можно улучшать, чтобы усилить их свойства.\n\nЧтобы наделить оружие свойствами самоцвета, нужно полностью улучшить это оружие, и инкрустировать его самоцветом.\nПри желании самоцвет можно вынуть, поэтому не стоит бояться экспериментов!\n\nНенужные самоцветы можно переработать и получить первородную эссенцию I. Она используется для улучшения самоцветов и инкрустации.",
     "category": "auto",
     "status": "test"
   },
@@ -994,6 +994,294 @@
     "source": "Targeting an enemy for a few seconds while aiming or blocking puts a <img gemeffect_focusedlight> mark on the enemy. Attacking the marked enemy deals %k additional fire damage. The mark can stack up to 3 times by continued targeting, increasing the bonus damage by %k at 2 stacks and %k at 3 stacks.",
     "original": "При захвате цели во время блокирования или прицеливания на врага накладывается <img gemeffect_focusedlight> метка, в результате чего атаки по нему дополнительно нанесут %k ед. урона от огня. Максимальное количество меток — 3. При 2 метках враг дополнительно получит %k ед. урона, а при 3 — %k ед.",
     "translation": "При захвате цели на несколько секунд во время блокирования или прицеливания, на врага накладывается <img gemeffect_focusedlight> метка. Атаки по отмеченному врагу дополнительно наносят %k урона от огня. Продолжительный захват цели накладывает дополнительные метки, вплоть до 3. Дополнительный урон при 2 метках увеличивается на %k, а при 3 на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1682719429,
+    "source": " <b>%k</b> chance and <b>%k</b> reflected damage per level",
+    "original": "<b>%k</b> вероятности и <b>%k</b> ед. отражаемого урона за уровень",
+    "translation": "<b>%k</b> вероятности и <b>%k</b> отражаемого урона за уровень",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 3388753910,
+    "source": "Learning how to create basic structures with the Construction Hammer and Building Blocks has enabled you to build <b>shelter</b>.\n\nBeing sheltered fulfills one of the 3 conditions needed to become Rested: <b>shelter</b>, (or sitting, lying down) <b>warmth</b>, and <b>comfort.</b>\n\nThe next major condition you need to understand is <b>warmth</b>. You're warmed by spending time near a fire, such as a Flame Altar, campfire, or fireplace. The latter two are also necessary for cooking food, which provides helpful buffs.\n\n<b>Craft or obtain a fireplace to proceed!</b>",
+    "original": "После возведения простых построек с помощью строительного молотка и блоков можно заняться и строительством <b>убежища</b>.\n\nУбежище удовлетворяет трем условиям для отдыха: в нем можно <b>расположиться</b> (например, сесть или прилечь), <b>согреться</b> и обрести <b>уют</b>.\n\nВажную роль тут играет <b>тепло</b>. Герой согревается, проводя время возле источников огня — скажем, алтаря Пламени, костра или очага. На костре или в очаге также можно приготовить еду, которая позволит получить полезные усиления.\n\n<b>Нужно создать или раздобыть очаг, чтобы продолжить!</b>",
+    "translation": "После возведения простых построек с помощью строительного молотка и блоков можно заняться и строительством <b>убежища</b>.\n\nУбежище обеспечивает одно из трех условий для отдыха: <b>убежище</b> (также можно присесть или прилечь), <b>тепло</b> и <b>уют</b>.\n\nВажную роль играет <b>тепло</b>. Герой согревается, проводя время возле источников огня — скажем, алтаря Пламени, костра или очага. На костре или в очаге также можно приготовить еду, которая позволит получить полезные усиления.\n\n<b>Нужно создать или раздобыть очаг, чтобы продолжить!</b>",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1700791347,
+    "source": "When you kill an enemy with a ranged weapon, you can hold interact for 2 seconds to teleport to the enemy's position.",
+    "original": "Если вы убьете врага с помощью оружия дальнего боя, удерживайте кнопку взаимодействия, чтобы телепортироваться в точку, где находилась цель.",
+    "translation": "Если вы убьете врага с помощью оружия дальнего боя, удерживайте кнопку взаимодействия в течение 2 секунд, чтобы телепортироваться в точку, где находилась цель.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 267339174,
+    "source": "Merciless Attack",
+    "original": "Жестокая атака",
+    "translation": "Беспощадная атака",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 3093924771,
+    "source": "Merciless Attack",
+    "original": "Жестокая атака",
+    "translation": "Беспощадная атака",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1134538272,
+    "source": "Merciless Attack Damage",
+    "original": "Урон от навыка Жестокая атака",
+    "translation": "Урон от навыка Беспощадная атака",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 188848285,
+    "source": "Increases the damage multiplier of <b>Merciless Attacks</b> by <b>%k</b>.",
+    "original": "Множитель урона, наносимого <b>жестокими атаками</b>, увеличивается на <b>%k</b>.",
+    "translation": "Множитель урона, наносимого <b>беспощадными атаками</b>, увеличивается на <b>%k</b>.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 569398461,
+    "source": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force and pushes them back, filling their <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+    "original": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+    "translation": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к беспощадным атакам.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 149489233,
+    "source": "Music",
+    "original": "Музыка",
+    "status": "unchanged"
+  },
+  {
+    "id": 1933447208,
+    "source": "Winter Hearth Pack",
+    "original": "Набор «Зимний очаг»",
+    "status": "unchanged"
+  },
+  {
+    "id": 814748464,
+    "source": "Mirage",
+    "original": "Мираж",
+    "status": "unchanged"
+  },
+  {
+    "id": 1681603243,
+    "source": "Nomad Highlands",
+    "original": "Нагорья кочевников",
+    "status": "unchanged"
+  },
+  {
+    "id": 2852613187,
+    "source": "<b>Skillshot</b> damage is increased by <b>%k</b>.\n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute. ",
+    "original": "Урон от <b>точного выстрела</b> увеличивается на <b>%k</b>.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела». ",
+    "translation": "Урон от <b>меткого выстрела</b> увеличивается на <b>%k</b>.\n\n<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела». ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2525142775,
+    "source": "Further increases the base Skillshot damage. \n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
+    "original": "Базовый урон точных выстрелов дополнительно увеличивается.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
+    "translation": "Увеличивает урон от меткого выстрела.\n\n<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела». ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 979477019,
+    "source": "<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
+    "original": "<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
+    "translation": "<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела».",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 47433040,
+    "source": "After defeating a <b>Fell</b> enemy with a <b>Skillshot</b>, your group gains an additional <b>%k</b> Experience Points.\n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
+    "original": "За убийство <b>павшего</b> врага <b>точным выстрелом</b> группа союзников дополнительно получает <b>%k</b> очк. опыта.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
+    "translation": "За убийство <b>павшего</b> врага <b>меткимвыстрелом</b> группа союзников дополнительно получает <b>%k</b> очков опыта.\n\n<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела».",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2330980517,
+    "source": ",",
+    "original": " ",
+    "status": "unchanged"
+  },
+  {
+    "id": 2371579670,
+    "source": "Landing after gliding creates an explosion that deals %k fire damage and leaves behind a trail of fire that applies <img gemeffect_bruning> burning to enemies, dealing %k damage per second for %k. After the initial impact, attacks deal %k additional fire damage for %k.",
+    "original": "Приземление после планирования приведет к взрыву, который нанесет %k ед. урона от огня и оставит след, <img gemeffect_bruning> поджигающий врагов. Горящие цели в течение %k с. будут получать %k ед. урона в секунду. В течение %k с. атаки, следующие за изначальным ударом, будут дополнительно наносить %k ед. урона от огня.",
+    "translation": "Приземление после планирования приведет к взрыву, который нанесет %k ед. урона от огня и оставит след, <img gemeffect_bruning> поджигающий врагов. Горящие цели в течение %k будут получать %k урона в секунду. В течение %k после взрыва атаки будут дополнительно наносить %k урона от огня.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4085692645,
+    "source": "After a Critical Strike with a Wand, the base damage of your next Staff attack within %k seconds is increased by <b>%k</b>. ",
+    "original": "После критического удара жезлом базовый урон, наносимый следующей атакой посохом, увеличивается на <b>%k</b>. Эффект действует %k сек.",
+    "translation": "В течение %k сек после критического удара жезлом базовый урон следующей атаки посохом увеличивается на <b>%k</b>.",
+    "category": "auto",
+    "status": "test",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 1674724000
+      },
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 4100069647,
+    "source": "After sprinting for a short time, attacks deal %k bonus cutting damage for %k. The duration refreshes every time damage is dealt.",
+    "original": "В течение %k с. атаки после спринта дополнительно наносят %k ед. режущего урона. Эффект обновляется при каждом нанесении урона.",
+    "translation": "В течение %k после спринта атаки дополнительно наносят %k рубящего урона. Эффект обновляется при каждом нанесении урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2894114632,
+    "source": "After a Critical Strike with a Dagger, the base damage of your next Bow attack within %k seconds is increased by <b>%k</b>. ",
+    "original": "После критического удара кинжалом базовый урон, наносимый следующим выстрелом из лука, увеличивается на <b>%k</b>. Эффект действует %k сек.",
+    "translation": "В течение %k сек после критического удара кинжалом базовый урон следующего выстрела из лука увеличивается на <b>%k</b>.",
+    "category": "auto",
+    "status": "test",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 1674724000
+      },
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 4194796965,
+    "source": "Mark one random enemy within %km as Marked by Destiny for %k. Defeating the marked enemy spawns an orb that grants either %k health, %k mana, or %k stamina depending on which resource is most depleted.",
+    "original": "На %k с. случайный враг в радиусе %k м получит «Отметку судьбы». После смерти этой цели появится сфера, восполняющая %k ед. здоровья, %k ед. маны или %k ед. выносливости (смотря какого ресурса не хватает больше).",
+    "translation": "Случайный враг в радиусе %k м получит «Метку судьбы» на %k. После смерти этого врага появится сфера, которая восстанавливает %k здоровья, %k маны или %k выносливости, в зависимости от того, какой ресурс истощён сильнее.",
+    "category": "auto",
+    "status": "test",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 1815063917
+      },
+      {
+        "type": 2,
+        "id": 319426290
+      },
+      {
+        "type": 2,
+        "id": 2433146344
+      },
+      {
+        "type": 2,
+        "id": 3818255048
+      },
+      {
+        "type": 2,
+        "id": 1569572621
+      }
+    ]
+  },
+  {
+    "id": 3578141413,
+    "source": "<b>%k</b> Critical Strike chance and <b>%k</b> Critical Strike damage per level",
+    "original": "<b>%k</b> вероятности критического удара и <b>%k</b> ед. критического урона за уровень",
+    "translation": "<b>%k</b> шанс критического удара и <b>%k</b> критического урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3252117447,
+    "source": "Dealing damage with a Magic weapon has a <b>%k</b> chance to trigger a small flame burst that restores <b>%k</b> seconds of <b>Time in the Shroud </b> to you and your allies within <b>%k</b> meters.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
+    "original": "При нанесении урона магическим оружием с вероятностью <b>%k</b> возникнет вспышка, благодаря которой герой и союзники в радиусе <b>%k</b> м. смогут <b>пробыть в Пелене</b> на <b>%k</b> с. дольше.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас.",
+    "translation": "При нанесении урона магическим оружием с вероятностью <b>%k</b> возникнет вспышка пламени, благодаря которой вы и ваши союзники в радиусе <b>%k</b> м. смогут <b>пробыть в Пелене</b> на <b>%k</b> секунд дольше.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4060998993,
+    "source": "Place this Flame Altar above the Shroud to mark your home. Build inside the marked area around the Flame Altar.",
+    "original": "Установите этот алтарь Пламени, чтобы рассеять Пелену вокруг своего дома. В указанной области вы сможете вести строительство.",
+    "translation": "Установите этот алтарь Пламени выше уровня Пелены, чтобы обозначить место для своего дома. Вы можете вести строительство в обозначенной вокруг алтаря области.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 363593833,
+    "source": "<b>Upgrading</b> the Flame Altar expands your <b>protection range</b>. Upgrading the Flame Altar requires a Shroud Core. Shroud Cores are acquired by smiting boss enemies.\n\n<b>Sacrifices</b> raise the Flame Level and add a <b>point to all attributes of every Flameborn.</b> They also increase your <b>Shroud Passage Level</b>, which is necessary to pierce the Shroud further. Sacrifices require <b>Sparks</b>. Find Sparks in Flame Sanctums and Flame Shrines.",
+    "original": "<b>Улучшая</b> алтарь Пламени, вы увеличите его <b>область защиты</b>. Для этого требуются ядра Пелены – награда за победу над боссами.\n\n<b>Жертвоприношения</b> помогут повысить уровень Пламени и <b>уровень сопротивления Пелене</b>, необходимый для исследования дальних уголков мира, а заодно добавить <b>по 1 очку ко всем характеристикам отпрыска</b>. Для жертвоприношений нужны <b>искры Пламени</b>: найти их можно в соответствующих храмах и часовнях.",
+    "translation": "<b>Улучшая</b> алтарь Пламени, вы увеличите <b>защищённую область</b> вокруг него. Для этого потребуется ядро Пелены. Ядра Пелены можно получить, побеждая боссов.\n\n<b>Подношения</b> повышают уровень Пламени и добавляют <b>по одному очку ко всем характеристикам всех отпрысков Пламени</b>. Также повышается <b>уровень сопротивления Пелене</b>, необходимый для исследования областей мира, окутанных Пеленой. Для подношения нужны <b>искры Пламени</b>. Их можно найти в святилищах и часовнях Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 426667087,
+    "source": "Expand your home by <b>upgrading the Flame Altar</b> to increase your protection range. Upgrading the Flame Altar requires a Shroud Core, which is acquired by defeating <b>boss enemies</b>.\n\nIncreasing the range will give you more space to build in.",
+    "original": "Расширить свой дом и увеличить область его защиты можно за счет <b>улучшения алтаря Пламени</b>. Для этого требуются ядра Пелены – награда за победу над <b>боссами</b>.\n\nЧем больше область защиты, тем больше места можно отвести под строительство.",
+    "translation": "Расширьте свой дом, <b>улучшив алтарь Пламени</b> для увеличения защищённой области. Для этого потребуется ядро Пелены, которое можно получить, победив <b>босса</b>.\n\nЧем больше защищённая область, тем больше места можно отвести под строительство.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3734544637,
+    "source": "Landscaping inside the <b>base is done with the Construction Hammer</b>.\n\nOutside of the base or building area, you can temporarily shape the environment by using <b>landscaping tools (such as pickaxes) and explosives (to be thrown or detonated at range).</b> Be warned, though: Changes made to the world <b>outside of the building area</b> in your base will be <b>reverted</b> after a while. Changes made <b>inside your building area will remain.</b>\n\nShape Embervale in any way you'd like by digging tunnels, decimating buildings or piling up hills!",
+    "original": "Находясь в ставке, ты можешь <b>изменять ландшафт с помощью строительного списка</b>.\n\nЗа ее пределами для этого понадобятся <b>инструменты вроде кирки или взрывчатки (метательной или дистанционной)</b>. При этом следует помнить, что <b>вне области строительства</b> ландшафт постепенно <b>вернется к прежнему виду</b>: сохранятся будут лишь изменения <b>в пределах ставки</b>.\n\nКопай туннели, разрушай постройки, насыпай холмы – определяй облик Эмбервэйла по своему усмотрению!",
+    "translation": "Находясь в ставке, вы можете <b>менять ландшафт с помощью строительного молота</b>.\n\nЗа ее пределами можно временно менять окружение, используя <b>инструменты вроде кирки или взрывчатки (метательной или дистанционной)</b>. При этом следует помнить, что <b>вне области строительства</b> ландшафт постепенно <b>вернется к прежнему виду</b>. Сохранятся лишь изменения <b>в пределах ставки</b>.\n\nКопайте туннели, разрушайте постройки, насыпайте холмы – меняйте облик Эмбервэйла по своему усмотрению!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2932317179,
+    "source": "Erect a <b>Flame Altar to establish a base.</b> You can craft the Flame Altar in your Manual Crafting tab. Drop the Flame Altar into your hotbar, select it, and place it in the world. \n\nThe placed Flame Altar will <b>illuminate the current building range.</b> Here, you can build a shelter for yourself and other survivors. Landscaping inside the building range will remain. Extend the building range by strengthening the Flame at the Flame Altar.",
+    "original": "Чтобы <b>очертить границы своей ставки, размести алтарь Пламени</b>. Изготовь его на вкладке «Создание вручную», а затем перетащи на панель быстрого доступа, выбери и разместите в подходящем месте.\n\nАлтарь Пламени <b>осветит доступную область строительства</b>: в ее пределах ты сможешь возводить убежища для себя и других выживших. Любые изменения ландшафта в ставке будут сохранятся. Чтобы расширить область строительства, потребуется усилить Пламя у алтаря.",
+    "translation": "Чтобы <b>очертить границы своей ставки, разместите алтарь Пламени</b>. Изготовьте его на вкладке «Создание вручную», а затем перетащите на панель быстрого доступа, выберите и разместите в подходящем месте.\n\nАлтарь Пламени <b>осветит доступную область строительства</b>. В её пределах вы можете возводить убежища для себя и других выживших. Любые изменения ландшафта в ставке будут сохранены. Чтобы расширить область строительства, улучшите алтарь Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 881609730,
+    "source": "Alchemist or Fell Bosses",
+    "original": "Алхимик и боссы павших",
+    "translation": "Алхимик или боссы павших",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 254976650,
+    "source": "Alchemist or Fell Monstrosity and Fell Sicklescythe",
+    "original": "Алхимик, чудище павших и серпокос",
+    "translation": "Алхимик, чудище и серпокос павших",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 391471343,
+    "source": "These lovers sought refuge in the Flame, but it warms them no longer. Offer its Spark at the Flame Altar in your home.",
+    "original": "Они искали укрытия в Пламени, но оно больше не дарит им свое тепло. Их искру стоит оставить у алтаря Пламени в ставке.",
+    "translation": "Они искали укрытия в Пламени, но оно больше не дарит им свое тепло. Принесите эту искру в качестве подношения на свой алтарь Пламени.",
     "category": "auto",
     "status": "test"
   }

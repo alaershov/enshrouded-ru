@@ -76,6 +76,47 @@ export function issueCounts(rows) {
   return counts
 }
 
+// ROADMAP.md ranks consequences. A check only suggests a starting priority.
+export const priorities = {
+  1:'П1 · Условия и инструкции', 2:'П2 · Механика и значения', 3:'П3 · Названия',
+  4:'П4 · Подписи и подсказки', 5:'П5 · Вычитка'
+}
+export const validPriority = value => Number.isInteger(value) && Object.hasOwn(priorities,value)
+
+const byIssue = {
+  meaning:1, text:1, missing:1,
+  variableOrder:2, variables:2,
+  terminology:3, sameTranslation:3,
+  markup:4, numbers:4, lines:4, stale:4,
+  wording:5
+}
+
+export function automaticPriority(row) {
+  if (!row.flags.length) return null
+  const notes=row.edit ? null : row.notePriorities
+  let level=Infinity
+  for (const flag of row.flags) level=Math.min(level,notes?.[flag] ?? byIssue[flag] ?? 4)
+  return level
+}
+
+export function rowPriority(row) {
+  return row.flags.length ? row.manualPriority ?? automaticPriority(row) : null
+}
+
+export function comparePriority(a,b) {
+  const left=rowPriority(a), right=rowPriority(b)
+  return left===right ? a.id-b.id : (left ?? Infinity) - (right ?? Infinity)
+}
+
+export function priorityCounts(rows) {
+  const counts={}
+  for (const row of rows) {
+    const level=rowPriority(row)
+    if (level) counts[level]=(counts[level]??0)+1
+  }
+  return counts
+}
+
 export function savedStatus(data,id,saved) {
   if (!saved) return 'none'
   if (saved.source!==data.en[id] || saved.original!==data.ru[id]) return 'stale'

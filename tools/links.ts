@@ -18,6 +18,7 @@ export type Perk = LocalizedResource & {debugName:string, category:'SkillLevel'|
 export type Skill = LocalizedResource & {skillId:number, path:string, category:string, alignment?:string}
 export type Buff = LocalizedResource & {buffTypeId:number, path:string, category:string, hideInUi:boolean}
 export type Quest = LocalizedResource & {questId:number, path:string, category:'Main'|'Side', stageIds:number[]}
+export type LoreReading = LocalizedResource & {path:string, template:string}
 
 type Config = {tag?:number, format?:string, value?:number, scaled:boolean}
 type Configs = Map<string,Config|null>
@@ -115,7 +116,7 @@ export function makeWalker(types: Type[]) {
   const wanted = new Set([...needed].map(i => types[i].qualifiedHash))
   const children = fields.map(fs => fs.filter(f => needed.has(f.type)))
   function scan(kind:number, resource:string, b:Buffer, emit:(link:Link)=>void,
-    {items,perks,skills,quests,buffs,configs}:{items?:Item[],perks?:Perk[],skills?:Skill[],quests?:Quest[],buffs?:Buff[],configs?:Configs}={}) {
+    {items,perks,skills,quests,buffs,lore,configs}:{items?:Item[],perks?:Perk[],skills?:Skill[],quests?:Quest[],buffs?:Buff[],lore?:LoreReading[],configs?:Configs}={}) {
     const root = byHash.get(kind)!
     const extra: Pick<Link,'itemCategory'|'template'> = {}
     let record:LocalizedResource | undefined
@@ -166,9 +167,13 @@ export function makeWalker(types: Type[]) {
     if (root.name === 'TemplateResource') {
       extra.template = readString(root.structFields!.name)
     }
-    function walk(i:number, pos:number, path:string, depth=0, tutorial?:boolean, node?:Skill|Quest|Buff) {
+    function walk(i:number, pos:number, path:string, depth=0, tutorial?:boolean, node?:Skill|Quest|Buff|LoreReading) {
       const t = types[i]
       if (depth > 64 || pos + t.size > b.length) throw new Error('Некорректная структура ' + path)
+      if (lore && t.name==='LoreReading' && root.name==='TemplateResource') {
+        node={resource,path,template:extra.template??'',fields:[]}
+        lore.push(node)
+      }
       if (skills && t.name==='SkillTreeNode' && root.name==='SkillTreeResource') {
         const {id,type,classAlignment}=t.structFields!
         node={resource,path,skillId:b.readUInt32LE(pos+id.dataOffset),fields:[],
@@ -267,11 +272,12 @@ export function findLinks(dir:string, snapshot:Snapshot) {
   const skills: Skill[] = []
   const quests: Quest[] = []
   const buffs: Buff[] = []
+  const lore: LoreReading[] = []
   const configs: Configs = new Map()
   let scanned = 0
   visitResources(dir,snapshot.version,wanted,(kind,key,b) => {
     scanned++
-    scan(kind,key,b,link => links.push(link),{items,perks,skills,quests,buffs,configs})
+    scan(kind,key,b,link => links.push(link),{items,perks,skills,quests,buffs,lore,configs})
   })
-  return {scanned,links,items,perks,skills,quests,buffs,argumentInfo:argumentInfo(snapshot,links,configs,types)}
+  return {scanned,links,items,perks,skills,quests,buffs,lore,argumentInfo:argumentInfo(snapshot,links,configs,types)}
 }

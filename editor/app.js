@@ -1,11 +1,14 @@
 import {translationQueue,issueCounts,argumentChoices,argumentIssue,argumentKey,changeArgument,countSlots,indexTranslationMatches,issues,
+  priorities,automaticPriority,rowPriority,priorityCounts,comparePriority,
   missingArguments,sameOrder,savedStatus,sourceParts,statuses,translationPair,translationProgress} from './validation.js'
-import {makeCatalog,catalogView,kinds,none,classifyRow,matchesCategory,norm,withoutTags,indexSearch,matchesSearch,matchingPath} from './catalog.js'
+import {makeCatalog,catalogView,kinds,none,classifyRow,matchesCategory,categoryProgress,norm,withoutTags,indexSearch,matchesSearch,matchingPath,rowNavigation} from './catalog.js'
 
 const $ = id => document.getElementById(id)
 const icons = {
+  chart:'M4 19V9m6 10V4m6 15v-7m5 7H2',
   languages:'M2 5h13M8 2v3M5 8c2 4 5 7 9 8M12 5c-1 5-4 10-10 13m11 3 4.5-12L22 21m-7-4h5',
   book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
+  note:'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h4',
   box:'m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5M7.5 4.5l9 5',
   spark:'M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3ZM19 1v7m-3.5-3.5h7',
   tree:'M12 2l3 3-3 3-3-3zM12 8v4m-7 4v-4h14v4M5 16l3 3-3 3-3-3zM19 16l3 3-3 3-3-3z',
@@ -44,11 +47,14 @@ const messages = {
 let catalog,viewer,translationMatches,catalogMode
 const trail=[]
 const options = (obj,selected) => Object.entries(obj).map(([id,v])=>'<option value="'+esc(id)+'" '+(selected===id?'selected':'')+'>'+esc(v)+'</option>').join('')
-let data, rows=[], current, results=[], terms=[], tab='all', termMode=false, page=0, saving=false
+let data, rows=[], current, terms=[], tab='all', termMode=false, saving=false
 let order=[], enOrder=[], ruOrder=[], diffParts
 const savedOrder=()=>current.edit?.argumentOrder??ruOrder
 const size=60
-const defaults={category:'',subcategory:'',status:'',issue:'',order:'edits'}
+let navigation=rowNavigation([],current,size)
+const defaults={category:'',subcategory:'',status:'',issue:'',priority:'',order:''}
+const sortOrders={priority:'По приоритету · П1–П5',edits:'Сначала с правками',id:'По ID',alpha:'По оригиналу А–Я'}
+const defaultOrder=()=>tab==='review'?'priority':'edits'
 let filters={...defaults}
 let timer
 function toast(message) {
@@ -108,6 +114,7 @@ function index(r) {
   r.edit=r.saved?.status==='unchanged'?null:r.saved
   r.status=savedStatus(data,r.id,r.saved)
   r.notes=data.notes?.[r.id]??{}
+  r.notePriorities=data.notePriorities?.[r.id]
   r.stale=r.status==='stale'
   r.flags=r.edit ? issues(r.en,r.edit.translation)
     : r.missing?['missing']:issues(r.en,r.ru,r.notes)
@@ -124,6 +131,7 @@ function match(r,q,criteria=filters) {
   if(tab==='edited'&&!r.edit || (tab==='review'||tab==='test')&&translationQueue(r)!==tab) return false
   if(!matchesCategory(r,criteria.category,criteria.subcategory)) return false
   if(criteria.status && criteria.status!==r.status) return false
+  if(criteria.priority && rowPriority(r)!==Number(criteria.priority)) return false
   return !criteria.issue || r.flags.includes(criteria.issue)
 }
 const markSpaces=text=>esc(text).replaceAll('\u00a0','<span class="nbsp" title="Неразрывный пробел">&nbsp;</span>')
@@ -140,23 +148,32 @@ function contextSnippet(r,q) {
   const value=at>=0?r.paths[at]:r.keenglish
   return '<small class="contextMatch">'+label+' · '+snippets(value,q,norm(value).includes(q))+'</small>'
 }
+function priorityBadge(row) {
+  const level=rowPriority(row)
+  if(!level)return ''
+  const title=esc([priorities[level],...row.flags.map(f=>messages[f])].join(' · '))
+  return '<span class="priority" data-level="'+level+'" title="'+title+'" aria-label="'+title+'">П'+level+'</span>'
+}
 function renderList() {
   const q=query()
-  $('list').innerHTML=results.slice(page*size,(page+1)*size).map(r=>{
+  const {results,page,visible,outside}=navigation
+  $('list').innerHTML=visible.map(r=>{
     const status=r.status
     const badge=status!=='none'?'<span class="dot '+status+'" title="'+statuses[status]+'" aria-label="'+statuses[status]+'"></span>':''
-    const flag=r.flags.length?'<span class="alert" title="'+r.flags.map(f=>messages[f]).join(', ')+'">'+icon('warning')+'</span>':''
-    return '<button class="row" data-id="'+r.id+'" aria-current="'+(r===current)+'"><strong>'+snippets(r.en||'ID '+r.id,q)+'</strong><small>'+snippets(r.edit?.translation||r.ru||'—',q)+'</small>'+contextSnippet(r,q)+'<span class="badges">'+badge+flag+'</span></button>'
+    const flag=priorityBadge(r)
+    const note=outside&&r===current?'<small class="contextMatch">Вне фильтра</small>':''
+    return '<button class="row" data-id="'+r.id+'" aria-current="'+(r===current)+'"><strong>'+snippets(r.en||'ID '+r.id,q)+'</strong><small>'+snippets(r.edit?.translation||r.ru||'—',q)+'</small>'+contextSnippet(r,q)+note+'<span class="badges">'+badge+flag+'</span></button>'
   }).join('')||'<p>Строки не найдены</p>'
   $('range').textContent=results.length?fmt(page*size+1)+'–'+fmt(Math.min(results.length,(page+1)*size))+' из '+fmt(results.length):'0 строк'
   $('pagePrev').disabled=page===0
   $('pageNext').disabled=(page+1)*size>=results.length
   $('list').scrollTop=0
 }
+const percentFormat=new Intl.NumberFormat('ru',{style:'percent',maximumFractionDigits:3})
 function renderProgress(){
   const {counts,done,total}=translationProgress(rows)
   $('completed').textContent=fmt(done)+' из '+fmt(total)
-  $('percent').textContent=(total?done/total:0).toLocaleString('ru',{style:'percent',maximumFractionDigits:3})
+  $('percent').textContent=percentFormat.format(total?done/total:0)
   $('completion').max=total||1
   $('completion').value=done
   for(const button of $('totals').children){
@@ -167,48 +184,141 @@ function renderProgress(){
   }
   $('progress').hidden=!!catalogMode||termMode
 }
-function filter(keep=false,preserveInput=false) {
+function showCategoryProgress(){
+  if(saving)return
+  const groups=categoryProgress(rows,taxonomy)
+  const columns=Object.entries(statuses).filter(([key])=>key!=='stale'||groups.some(g=>g.counts.stale))
+  function progressRow({category,subcategory,counts,done,total,children}){
+    const name=esc(subcategory||category)
+    const path=esc([category,subcategory].filter(Boolean).join(' / '))
+    const toggle=children?.length?
+      '<button type="button" class="expand" aria-label="Подкатегории · '+name+'" aria-expanded="false">'+icon('right')+'</button>':''
+    const link=(label,status='',title=path)=>'<button type="button" data-status="'+status+'" aria-label="Показать строки · '+title+'">'+label+'</button>'
+    const cells=columns.map(([key,label])=>{
+      const value=fmt(counts[key])
+      return '<td class="'+key+'"><span class="statLabel">'+label+'</span>'+
+        (counts[key]?link(value,key,path+' · '+label+' · '+value):'<span class="zero">0</span>')+'</td>'
+    }).join('')
+    return '<tr data-category="'+esc(category)+'" data-subcategory="'+esc(subcategory)+'"'+(subcategory?' hidden':'')+'>'+
+      '<th scope="row">'+toggle+(total?link(name):name)+'</th>'+
+      '<td class="ready"><div>'+fmt(done)+' из '+fmt(total)+'<strong>'+(total?percentFormat.format(done/total):'—')+'</strong></div>'+
+      '<progress aria-label="Готово · '+path+'" max="'+(total||1)+'" value="'+done+'"></progress></td>'+cells+'</tr>'
+  }
+  modal('Прогресс по категориям',
+    '<p>По всему словарю. В «Готово» входят утверждённые строки с правками и без них. Одна строка может входить в несколько категорий.</p>'+
+    '<div id="categoryProgress"><table aria-label="Готовность перевода по категориям">'+
+    '<thead><tr><th scope="col">Категория</th><th scope="col">Готово</th>'+
+    columns.map(([key,label])=>'<th scope="col" class="'+key+'"><span class="dot"></span> '+label+'</th>').join('')+
+    '</tr></thead>'+groups.map(g=>'<tbody>'+progressRow(g)+g.children.map(progressRow).join('')+'</tbody>').join('')+
+    '</table></div><p>Стрелка раскрывает подкатегории. Нажми название или число под статусом, чтобы открыть строки. Прежний поиск и фильтры сбросятся.</p>')
+  $('categoryProgress').onclick=e=>{
+    const button=e.target.closest('button')
+    if(!button)return
+    if(button.classList.contains('expand')){
+      const open=button.getAttribute('aria-expanded')==='false'
+      button.setAttribute('aria-expanded',String(open))
+      for(const child of button.closest('tbody').querySelectorAll('tr:not(:first-child)'))child.hidden=!open
+      return
+    }
+    const {category,subcategory}=button.closest('tr').dataset
+    $('modal').close()
+    guard(()=>{
+      filters={...defaults,category,subcategory,status:button.dataset.status}
+      tab='all'
+      $('query').value=''
+      $('translations').classList.remove('opened')
+      filter()
+    })
+  }
+}
+function renderFilterBar(bar,entries,clear){
+  const active=entries.filter(([,,value])=>value)
+  bar.hidden=!active.length
+  bar.innerHTML=active.map(([key,name,value])=>{
+    const label=esc('Сбросить · '+name+' · '+value)
+    return '<button data-clear="'+key+'" aria-label="'+label+'" title="'+label+'"><span>'+esc(value)+'</span>'+icon('x')+'</button>'
+  }).join('')+(active.length>1?'<button data-clear="" class="plain">Сбросить фильтры</button>':'')
+  bar.onclick=e=>{
+    const button=e.target.closest('[data-clear]')
+    if(!button)return
+    const index=[...bar.children].indexOf(button)
+    clear(button.dataset.clear)
+    if(!button.isConnected){
+      const next=bar.children[index]??bar.lastElementChild??bar.closest('aside').querySelector('input[type=search]')
+      next.focus({preventScroll:true})
+    }
+  }
+}
+function filter({keep=false,preserveInput=false,advance=false,previous=navigation}={}) {
   facets()
   lastQuery=$('query').value
   const q=query()
-  results=rows.filter(r=>match(r,q))
-  if (filters.order==='edits') results.sort((a,b)=>Number(!!b.edit)-Number(!!a.edit))
-  if (filters.order==='alpha') results.sort((a,b)=>a.en.localeCompare(b.en,'en'))
-  if (filters.order==='id') results.sort((a,b)=>a.id-b.id)
+  const results=rows.filter(r=>match(r,q))
+  const sort=filters.order||defaultOrder()
+  if (sort==='priority') results.sort(comparePriority)
+  if (sort==='edits') results.sort((a,b)=>Number(!!b.edit)-Number(!!a.edit))
+  if (sort==='alpha') results.sort((a,b)=>a.en.localeCompare(b.en,'en'))
+  if (sort==='id') results.sort((a,b)=>a.id-b.id)
   if (q) {
     const rank=r=>String(r.id)===q?0:[r.en,r.ru,r.edit?.translation||''].some(s=>norm(s)===q)?1:
       r.pathSearch.includes(q)||norm(r.keenglish)===q?2:r.search.includes(q)?3:4
     results.sort((a,b)=>rank(a)-rank(b))
   }
-  if(!keep || !results.includes(current)) current=results[0]
-  page=Math.max(0,Math.floor(results.indexOf(current)/size))
+  if(!keep)current=results[0]
+  navigation=rowNavigation(results,current,size,previous)
+  if(advance&&navigation.outside){
+    current=navigation.next??navigation.prev
+    navigation=rowNavigation(results,current,size)
+  }
   $('count').textContent=fmt(rows.length)
   $('edited').textContent=fmt(rows.filter(r=>r.edit).length)
   for(const queue of ['review','test']) $(queue).textContent=fmt(rows.filter(r=>translationQueue(r)===queue).length)
   renderProgress()
-  $('resetFilters').hidden=Object.keys(defaults).every(k=>filters[k]===defaults[k])
+  renderFilterBar($('rowFilters'),[
+    ['category','Категория',filters.category],
+    ['subcategory','Подкатегория',filters.subcategory],
+    ['status','Статус',statuses[filters.status]],
+    ['issue','Тип проблемы',messages[filters.issue]],
+    ['priority','Приоритет',priorities[filters.priority]],
+    ['order','Сортировка',sort!==defaultOrder()&&sortOrders[sort]]
+  ],key=>guard(()=>changeFilter(key,defaults[key])))
   document.querySelectorAll('[data-filter]').forEach(el=>el.classList.toggle('active',el.dataset.filter===tab))
   renderList()
   if(preserveInput&&current){
     $('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})
-    $('position').textContent=fmt(results.indexOf(current)+1)+' из '+fmt(results.length)
-    $('prev').disabled=current===results[0]
-    $('next').disabled=current===results.at(-1)
+    showPosition()
     showCategory()
+    showPriority()
   }else show()
 }
 function select(r) {
   if(!r || current===r) return
   guard(()=>{
+    const {results,page,outside}=navigation
     current=r
-    const newPage=Math.floor(results.indexOf(r)/size)
-    if(newPage!==page){page=newPage;renderList()}
+    navigation=rowNavigation(results,current,size)
+    if(outside||navigation.page!==page)renderList()
     show()
   })
+}
+function showPosition(){
+  const {at,results,outside,prev,next}=navigation
+  $('position').textContent=outside?'Вне фильтра':fmt(at+1)+' из '+fmt(results.length)
+  $('prev').disabled=!prev
+  $('next').disabled=!next
 }
 function showCategory(){
   const label=current.manual?'Вручную':current.auto.length&&!current.paths.length?'По Keenglish':'Авто'
   $('category').innerHTML=icon('tag')+'<span>'+esc(describe(current.tags))+'</span><small>'+label+'</small>'+icon('down')
+}
+function showPriority(){
+  const level=rowPriority(current)
+  const button=$('priority')
+  button.hidden=!level
+  if(!level)return
+  button.dataset.level=level
+  button.disabled=data.en[current.id]==null && data.ru[current.id]==null
+  button.innerHTML=priorities[level]+(current.manualPriority?' · Вручную':'')+icon('down')
 }
 // Keep the actual textarea editable and draw only the space markers over it.
 const translation=$('translation'), spaceMarks=$('spaceMarks')
@@ -220,22 +330,28 @@ function syncSpaceMarks(){
 }
 translation.addEventListener('scroll',syncSpaceMarks)
 new ResizeObserver(syncSpaceMarks).observe(translation)
+// Reserve space for both sticky panels when the browser scrolls a focused control into view.
+const panelSizes=new ResizeObserver(entries=>{
+  for(const {target} of entries){
+    const edge=target.classList.contains('original')?'Top':'Bottom'
+    const height=getComputedStyle(target).position==='sticky'?target.offsetHeight:0
+    $('workspace').style['scrollPadding'+edge]=(height+8)+'px'
+  }
+})
+panelSizes.observe(document.querySelector('.original'))
+panelSizes.observe(document.querySelector('.actions'))
 function showSource(lang,parts=sourceParts(data,current.id,lang)) {
-  const args=new Map()
   const field=$(lang)
   const render=({text,token,letter,raw,label})=>{
     if(!token)return markSpaces(text)
     if(!letter)return '<span class="token">'+markSpaces(text)+'</span>'
     const title=esc([label,raw].filter(Boolean).join(' · '))
     const attr='data-arg="'+esc(letter)+'" title="'+title+'"'
-    args.set(letter,'<span class="arg" '+attr+'><b>'+esc(letter)+'</b>'+
-      (label?'<span>'+esc(label)+'</span>':'')+(raw?'<code>'+esc(raw)+'</code>':'')+'</span>')
     return '<span class="token slot" '+attr+' aria-label="%k '+esc(letter)+' '+title+'">%k</span>'
   }
   field.innerHTML=parts.map(p=>p.changed?'<mark class="difference">'+render(p)+'</mark>':render(p)).join('')||'—'
   const text=lang==='preview'?$('translation').value:current[lang]
-  field.parentElement.classList.toggle('long',args.size>0||text.length>68||text.includes('\n'))
-  $(lang+'Args').innerHTML=[...args.values()].join('')
+  field.parentElement.classList.toggle('long',text.includes('%k')||text.length>68||text.includes('\n'))
 }
 function preview(text,original) {
   spaceMarks.hidden=!text.includes('\u00a0')
@@ -257,6 +373,17 @@ try { $('diff').checked=localStorage.getItem('highlightDiff')==='true' } catch {
 $('diff').onchange=()=>{
   try { localStorage.setItem('highlightDiff',String($('diff').checked)) } catch {}
   validate()
+}
+function showArgumentInfo() {
+  const choices=argumentChoices(data,current.id)
+  $('argumentInfo').hidden=!choices.size
+  if(!choices.size)return
+  const english=argumentChoices(data,current.id,'en')
+  $('argumentInfo').querySelector('.arguments').innerHTML=[...choices].map(([key,{letter,label,raw}])=>{
+    const labels=[...new Set([english.get(key)?.label,label].filter(Boolean))]
+    return '<span class="arg" data-arg="'+esc(letter)+'"><b>'+esc(letter)+'</b>'+
+      labels.map(s=>'<span>'+esc(s)+'</span>').join(' · ')+'<code>'+esc(raw)+'</code></span>'
+  }).join('')
 }
 function showOrder() {
   const choices=argumentChoices(data,current.id)
@@ -312,7 +439,7 @@ function checkOrder(text,custom) {
   $('orderHint').textContent=hints.join(' ')||'Нумерация %k слева направо. Выбери занятый аргумент, чтобы поменять две позиции местами.'
   return !invalid && (!mismatch||$('status').value==='draft')
 }
-const originals=document.querySelector('.originals')
+const originals=$('detail')
 originals.addEventListener('pointerover',e=>{
   const letter=e.target.closest('[data-arg]')?.dataset.arg
   for(const el of originals.querySelectorAll('[data-arg]')) el.classList.toggle('paired',el.dataset.arg===letter)
@@ -339,16 +466,14 @@ function show() {
   $('empty').hidden=!!current
   $('detail').hidden=!current
   if(!current) return
-  const at=results.indexOf(current)
   $('list').querySelector('[aria-current=true]')?.setAttribute('aria-current','false')
   const button=$('list').querySelector('[data-id="'+current.id+'"]')
   button?.setAttribute('aria-current','true')
   button?.scrollIntoView({block:'nearest'})
-  $('prev').disabled=at===0
-  $('next').disabled=at===results.length-1
-  $('position').textContent=fmt(at+1)+' из '+fmt(results.length)
+  showPosition()
   $('id').querySelector('span').textContent='ID '+current.id
   showCategory()
+  showPriority()
   showContext(current)
   $('gameHint').textContent=data.gameChecks?.[current.id] ??
     (data.gameChecks ? null : current.notes.variableOrder) ??
@@ -356,17 +481,20 @@ function show() {
   viewer.connections(current,current.context)
   $('status').value=initialStatus()
   showSource('en')
+  $('en').scrollTop=0
   enOrder=data.arguments?.en?.[current.id]??[]
   ruOrder=data.arguments?.ru?.[current.id]??[]
   order=savedOrder()
+  showArgumentInfo()
   showOrder()
   $('stale').hidden=!current.stale&&!current.missing
   $('stale').textContent=current.missing?'Строки больше нет в игре. Можно удалить сохранённую запись.':
-    current.stale?(current.edit?'Игра обновилась. Проверь новые оригиналы выше поля перевода. Сохранение привяжет правку к ним.':
+    current.stale?(current.edit?'Игра обновилась. Проверь оригинал и официальный перевод. Сохранение привяжет правку к ним.':
       'Утверждение устарело. Проверь текст и порядок %k перед повторным утверждением.')+
       '\nБыло EN — '+current.saved.source+'\nБыло RU — '+current.saved.original:''
   $('translation').value=current.edit?.translation??current.ru
-  $('translation').rows=Math.min(14,Math.max(3,Math.ceil($('translation').value.length/75)+($('translation').value.match(/\n/g)||[]).length))
+  translation.rows=Math.min(14,Math.max(2,Math.ceil(translation.value.length/75)+(translation.value.match(/\n/g)||[]).length))
+  translation.scrollTop=0
   $('remove').hidden=!current.saved
   const removeLabel=current.edit?'Удалить правку':'Снять утверждение'
   $('remove').innerHTML=icon(current.edit?'trash':'x')+removeLabel
@@ -427,22 +555,21 @@ function validate(){
   if(original && !current.edit && status.value==='draft') status.value=initialStatus()
   const approving=status.value==='unchanged'
   const valid=checkOrder(text,custom)
-  const offset=$('translation').getBoundingClientRect().top
   preview(text,original)
-  if(document.activeElement.closest('.inputBox')) $('workspace').scrollTop+=$('translation').getBoundingClientRect().top-offset
   const flags=issues(current.en,text,original?current.notes:undefined)
-  const pending=dirty()||current.stale
+  const changed=dirty(), pending=changed||current.stale
   $('gameTest').hidden=translationQueue(current)!=='test'
   $('approveTest').disabled=saving||pending
   const draft=status.value==='draft'
   status.parentElement.className='status '+status.value
-  $('changes').textContent=dirty()?'Не сохранено':current.saved?'Сохранено':''
+  $('changes').classList.toggle('pending',changed)
+  $('changes').textContent=changed?'Не сохранено':current.saved?'Сохранено':''
   $('chars').textContent=fmt([...text].length)+' симв.'
   renderChecks(text,original,flags,valid)
   $('approveRu').hidden=!!current.edit||current.missing||current.status==='unchanged'||!original
   $('approveRu').disabled=saving
   $('save').disabled=saving||!pending||current.missing||(original?!approving:!valid||!!flags.length&&!draft)
-  $('undo').disabled=!dirty()||saving
+  $('undo').disabled=!changed||saving
   $('remove').disabled=saving
   $('save').title=approving?'Утвердить официальный перевод':original?'Выбери «Утверждено без правок»':!valid?'Проверь порядок %k':flags.length&&!draft?'Исправь замечания или выбери черновик':'Сохранить в translations/ru.json'
 }
@@ -453,8 +580,9 @@ function related() {
   $('termsFor').innerHTML=icon('book')+'Термины · '+matches.length+icon('down')
   $('related').innerHTML=matches.map(t=>'<button data-term="'+esc(t.ru)+'">'+esc(t.en)+' → '+esc(t.ru)+'</button>').join('')
 }
-async function updateRow(action,{keepCard=false}={}) {
+async function updateRow(action,{keepCard=false,advance=false}={}) {
   if(saving)return
+  const editing=document.activeElement===translation
   saving=true
   validate()
   const inputs=['category','status','translation','query']
@@ -462,20 +590,23 @@ async function updateRow(action,{keepCard=false}={}) {
   try{
     const message=await action(current)
     translationMatches=indexTranslationMatches(rows,data.allowedMatches)
-    const y=$('list').scrollTop, q=query()
-    const stays=match(current,q)
-    if(!stays){
-      const i=results.indexOf(current)
-      current=results.slice(i+1).find(r=>match(r,q))??results.slice(0,i).findLast(r=>match(r,q))
-    }
-    filter(true,keepCard&&stays)
+    const y=$('list').scrollTop
+    const positions=advance?[]:[$('workspace'),$('en'),translation].map(el=>[el,el.scrollTop])
+    filter({keep:true,preserveInput:keepCard,advance})
+    if(keepCard)viewer.connections(current,current.context)
+    for(const [el,top] of positions)el.scrollTop=top
     $('list').scrollTop=y
     $('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})
     toast(message)
   }catch(error){toast(error.message)}
-  finally {saving=false;inputs.forEach(id=>$(id).disabled=false);if(current)validate()}
+  finally {
+    saving=false
+    inputs.forEach(id=>$(id).disabled=false)
+    if(current)validate()
+    if(editing&&!advance)translation.focus({preventScroll:true})
+  }
 }
-function write(remove=false) {
+function write({remove=false,advance=remove}={}) {
   if(!remove && $('save').disabled)return
   return updateRow(async r=>{
     const approval=$('status').value==='unchanged'
@@ -487,7 +618,7 @@ function write(remove=false) {
     index(r)
     classifyRow(r,data.overrides)
     return remove?removed:approval?'Утверждено без правок':'Перевод сохранён'
-  })
+  },{advance})
 }
 function decideMatch(other,allow){
   if(dirty())return
@@ -535,15 +666,19 @@ function facets(){
   $('filterSub').disabled=!subs?.size
   $('filterSub').innerHTML=choices(subs,'Все подкатегории',filters.subcategory)
 }
+function changeFilter(key,value){
+  if(!key)filters={...defaults}
+  else {
+    filters[key]=value
+    if(key==='category')filters.subcategory=''
+  }
+  filter()
+}
 for(const [id,key] of [['filterCat','category'],['filterSub','subcategory']]){
   $(id).onchange=()=>{
     const next=$(id).value
     $(id).value=filters[key]
-    guard(()=>{
-      filters[key]=next
-      if(key==='category')filters.subcategory=''
-      filter()
-    })
+    guard(()=>changeFilter(key,next))
   }
 }
 function categoryDialog(){
@@ -558,7 +693,7 @@ function categoryDialog(){
       classifyRow(r,data.overrides)
       updateTaxonomy()
       if(!matchesCategory(r,filters.category,filters.subcategory))filters.category=filters.subcategory=''
-      filter(true,true)
+      filter({keep:true,preserveInput:true})
       toast(category?'Категория сохранена':'Включено автоматическое назначение')
     },'Отмена')
   const refresh=value=>{
@@ -571,7 +706,7 @@ function categoryDialog(){
 }
 function remember(){
   if(catalogMode)trail.push({resource:viewer.state()})
-  else trail.push({row:current,filters:{...filters},query:$('query').value,tab,
+  else trail.push({row:current,at:navigation.at,filters:{...filters},query:$('query').value,tab,
     scroll:$('workspace').scrollTop,list:$('list').scrollTop,context:current.context})
   if(trail.length>50)trail.shift()
 }
@@ -595,7 +730,7 @@ function goRow(row){
     const source=trail.at(-1)
     row.context=source.resource?.selected??source.context
     current=row
-    filter(true)
+    filter({keep:true})
   })
 }
 function goResource(item,focusId){
@@ -620,34 +755,63 @@ function goBack(){
     current=state.row
     current.context=state.context
     $('translations').classList.add('opened')
-    filter(true)
+    filter({keep:true,previous:state})
     $('workspace').scrollTop=state.scroll
     $('list').scrollTop=state.list
   }
 }
 $('returnRow').onclick=$('returnItem').onclick=()=>guard(goBack)
 
+function priorityDialog(){
+  if(saving)return
+  if(!data.manualPriorities)return toast('Перезапусти сервер редактора и обнови страницу, чтобы назначать приоритеты.')
+  const r=current
+  const auto=priorities[automaticPriority(r)]
+  modal('Приоритет проблемы',
+    '<p>'+esc(r.flags.map(f=>messages[f]).join(' · '))+'</p>'+
+    '<label>Приоритет строки<select id="manualPriority"><option value="">Авто · '+auto+'</option>'+
+    options(priorities,String(r.manualPriority))+'</select></label>'+
+    '<p>Ручной выбор заменяет автоматическую оценку для всей строки. Он сохраняется отдельно от перевода.</p>',
+    'Сохранить',async()=>{
+      const priority=Number($('manualPriority').value)||null
+      if(priority===(r.manualPriority??null))return
+      await api('priority',{version:data.version,id:r.id,before:r.manualPriority??null,priority})
+      r.manualPriority=priority
+      filter({keep:true,preserveInput:true})
+      toast(priority?'Приоритет сохранён':'Включён автоматический приоритет')
+    },'Отмена')
+}
+$('priority').onclick=priorityDialog
+
 function filterDialog() {
-  const opts=(name,label,values)=>'<label>'+label+'<select id="opt-'+name+'">'+options(values,filters[name])+'</select></label>'
-  function problemTypes(status) {
-    const q=query(), criteria={...filters,status,issue:''}
-    const counts=issueCounts(rows.filter(r=>r.flags.length && match(r,q,criteria)))
-    const types={'':'Любой'}
-    for(const [key,label] of Object.entries(messages)) types[key]=label+' · '+fmt(counts[key]??0)
-    return types
-  }
+  const opts=(name,label,values,selected=filters[name])=>'<label>'+label+'<select id="opt-'+name+'">'+options(values,selected)+'</select></label>'
+  const orders={...sortOrders}
+  if(tab==='test')delete orders.priority
   modal('Фильтры и сортировка',
     (tab==='test'?'':opts('status','Статус',{'':'Все статусы',...statuses})+
-    opts('issue','Тип проблемы',problemTypes(filters.status)))+
-    opts('order','Сортировка',{edits:'Сначала с правками',id:'По ID',alpha:'По оригиналу А–Я'}),
+    opts('issue','Тип проблемы',{})+opts('priority','Приоритет',{}))+
+    opts('order','Сортировка',orders,filters.order||defaultOrder()),
     'Применить',()=>{
-      for(const k of ['status','issue','order'])if($('opt-'+k))filters[k]=$('opt-'+k).value
+      for(const k of ['status','issue','priority','order'])if($('opt-'+k))filters[k]=$('opt-'+k).value
+      if(filters.order===defaultOrder())filters.order=''
       filter()
     },'Отмена')
-  if(tab!=='test') $('opt-status').onchange=()=>{
-    const issue=$('opt-issue')
-    issue.innerHTML=options(problemTypes($('opt-status').value),issue.value)
+  if(tab==='test')return
+  const issue=$('opt-issue'), priority=$('opt-priority'), status=$('opt-status')
+  function counted(labels,counts,selected){
+    const values=Object.entries(labels).map(([key,label])=>[key,label+' · '+fmt(counts[key]??0)])
+    return '<option value="">Любой</option>'+options(Object.fromEntries(values),selected)
   }
+  function refresh(type,level){
+    const q=query(), criteria={...filters,status:status.value,issue:'',priority:''}
+    const candidates=rows.filter(r=>r.flags.length && match(r,q,criteria))
+    const types=issueCounts(candidates.filter(r=>!level||rowPriority(r)===Number(level)))
+    const levels=priorityCounts(candidates.filter(r=>!type||r.flags.includes(type)))
+    issue.innerHTML=counted(messages,types,type)
+    priority.innerHTML=counted(priorities,levels,level)
+  }
+  refresh(filters.issue,filters.priority)
+  status.onchange=issue.onchange=priority.onchange=()=>refresh(issue.value,priority.value)
 }
 function reset() {
   filters={...defaults}
@@ -709,7 +873,7 @@ function help() {
   modal('Горячие клавиши',list.map(([name,key])=>'<div class="line">'+name+'<kbd>'+key+'</kbd></div>').join('')+
     '<p>Статусы строк</p>'+Object.entries(statuses).map(([v,label])=>'<div class="line '+v+'"><span class="dot"></span><span>'+label+'</span><div class="spacer"></div></div>').join('')+
     '<p>Готовность учитывает оба вида утверждения. Нажми счётчик статуса, чтобы отфильтровать строки. Повторное нажатие снимает фильтр.</p>'+
-    '<p>Треугольник отмечает расхождение с оригиналом. Такие строки требуют просмотра, но расхождение не всегда означает ошибку.</p>')
+    '<p>П1–П5 показывают приоритет проверки. Сначала проверь П1. Нажми на приоритет в карточке, чтобы изменить его. Замечание не всегда означает ошибку.</p>')
 }
 function switchMode(glossary,kind,selection) {
   if(catalogMode)viewer.save()
@@ -779,6 +943,7 @@ $('build').onclick=build
 $('install').onclick=install
 $('help').onclick=help
 $('filters').onclick=()=>guard(filterDialog)
+$('byCategory').onclick=showCategoryProgress
 $('totals').onclick=e=>{
   const button=e.target.closest('[data-status]')
   if(!button)return
@@ -789,24 +954,26 @@ $('totals').onclick=e=>{
     filter()
   })
 }
-$('resetFilters').onclick=()=>guard(()=>{filters={...defaults};filter()})
 $('reset').onclick=()=>guard(reset)
 $('list').onclick=e=>{
   const b=e.target.closest('[data-id]')
   if(!b)return
-  select(results.find(r=>r.id===Number(b.dataset.id)))
+  select(navigation.visible.find(r=>r.id===Number(b.dataset.id)))
   $('translations').classList.add('opened')
 }
 $('back').onclick=()=>$('translations').classList.remove('opened')
-$('pagePrev').onclick=()=>select(results[(page-1)*size])
-$('pageNext').onclick=()=>select(results[(page+1)*size])
-$('prev').onclick=()=>select(results[results.indexOf(current)-1])
-$('next').onclick=()=>select(results[results.indexOf(current)+1])
+$('pagePrev').onclick=()=>select(navigation.results[(navigation.page-1)*size])
+$('pageNext').onclick=()=>select(navigation.results[(navigation.page+1)*size])
+$('prev').onclick=()=>select(navigation.prev)
+$('next').onclick=()=>select(navigation.next)
 $('tabs').onclick=e=>{
   const btn=e.target.closest('[data-filter]')
   if(btn) guard(()=>{
     tab=btn.dataset.filter
-    if(tab==='test') filters.issue=filters.status=''
+    if(tab==='test'){
+      filters.issue=filters.priority=filters.status=''
+      if(filters.order==='priority')filters.order=''
+    }
     filter()
   })
 }
@@ -838,18 +1005,18 @@ $('approveTest').onclick=()=>{
   if(saving||dirty()||translationQueue(current)!=='test')return
   $('status').value='approved'
   validate()
-  write()
+  write({advance:true})
 }
 $('approveRu').onclick=()=>{
   if(!data.supportsUnchanged)return toast('Перезапусти сервер редактора и обнови страницу, чтобы утверждать без правок.')
   $('status').value='unchanged'
   validate()
-  write()
+  write({advance:true})
 }
 $('undo').onclick=show
 $('remove').onclick=()=>current.edit?
-  modal('Удалить правку?','<p>Для ID '+current.id+' останется официальный перевод. Изменение попадёт в следующую сборку.</p>','Удалить',()=>write(true),'Отмена',true):
-  modal('Снять утверждение?','<p>Строка '+current.id+' вернётся в список без статуса.</p>','Снять',()=>write(true),'Отмена',true)
+  modal('Удалить правку?','<p>Для ID '+current.id+' останется официальный перевод. Изменение попадёт в следующую сборку.</p>','Удалить',()=>write({remove:true}),'Отмена',true):
+  modal('Снять утверждение?','<p>Строка '+current.id+' вернётся в список без статуса.</p>','Снять',()=>write({remove:true}),'Отмена',true)
 $('useRu').onclick=()=>{if(!saving){$('translation').value=current.ru;$('translation').focus();setOrder(ruOrder)}}
 document.querySelectorAll('[data-insert]').forEach(b=>b.onclick=()=>insert(b.dataset.insert))
 $('tags').onclick=()=>{
@@ -904,14 +1071,14 @@ async function start() {
   const edits=data.rows.filter(r=>r.status!=='unchanged').map(r=>r.id)
   const ids=new Set([...edits,...Object.keys(data.en).map(Number),...Object.keys(data.ru).map(Number),...saved.keys()])
   rows=Array.from(ids,id=>{
-    const row={id, en:data.en[id]??'',ru:data.ru[id]??'',saved:saved.get(id),missing:data.en[id]==null||data.ru[id]==null}
+    const row={id, en:data.en[id]??'',ru:data.ru[id]??'',saved:saved.get(id),manualPriority:data.manualPriorities?.[id],missing:data.en[id]==null||data.ru[id]==null}
     index(row)
     return row
   })
   translationMatches=indexTranslationMatches(rows,data.allowedMatches)
   $('version').textContent='Сборка '+data.version.split('|')[0]
   catalog=makeCatalog(data,rows)
-  viewer=catalogView(catalog,{$,esc,icon,fmt,options,statuses,goRow,goResource})
+  viewer=catalogView(catalog,{$,esc,icon,fmt,options,statuses,goRow,goResource,renderFilterBar,priorityBadge})
   updateTaxonomy()
   $('install').disabled=false
   if(!data.catalog?.resourcePaths||!data.keenglish)toast('Для обновления контекста выполни node tools/cli.ts extract.')

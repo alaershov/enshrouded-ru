@@ -40,8 +40,8 @@ function report(data: Snapshot) {
 }
 
 function updateCatalog(game:string,data:Snapshot) {
-  const {scanned,links,items,perks,skills,quests,buffs,argumentInfo}=findLinks(game,data)
-  save('data/catalog.json',{...catalog(data,links,items,perks,skills,quests,buffs),argumentInfo})
+  const {scanned,links,items,perks,skills,quests,buffs,lore,argumentInfo}=findLinks(game,data)
+  save('data/catalog.json',{...catalog(data,links,items,perks,skills,quests,buffs,lore),argumentInfo})
   return {scanned,links}
 }
 

@@ -1,13 +1,89 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { catalog } from '../tools/catalog.ts'
-import { makeCatalog, matchesCategory, classifyRow, indexSearch, matchingPath, matchesSearch, matchesItem, norm, questSections } from '../editor/catalog.js'
+import { makeCatalog, matchesCategory, categoryProgress, classifyRow, indexSearch, matchingPath, matchesSearch, matchesItem, norm, questSections, rowNavigation } from '../editor/catalog.js'
+import { translationProgress } from '../editor/validation.js'
 import { classify } from '../tools/categories.ts'
 import type { Link, Perk, Skill, Quest, Buff } from '../tools/links.ts'
 
 const en={1:'Wood',2:'Description',3:'Quest',4:'Quest step',5:'Unrelated',6:'Other quest'}
 const snapshot={version:'1',en,ru:en}
 const link=(id:number,path:string):Link=>({id,path,resource:'journal',via:'id'})
+
+test('прогресс по категориям и подкатегориям совпадает с фильтрами при пересечении групп',()=>{
+  const taxonomy=new Map([
+    ['Предметы',new Set(['Оружие','Материалы'])],
+    ['Задания',new Set(['Название','Описание'])],
+    ['Без категории',new Set<string>()],
+    ['Меню',new Set<string>()]
+  ])
+  const rows=[
+    {id:1,status:'approved',auto:[['Предметы','Оружие'],['Предметы','Материалы'],['Задания','Название']]},
+    {id:2,status:'unchanged',auto:[['Предметы','Оружие'],['Предметы','Оружие']]},
+    {id:3,status:'test',auto:[['Предметы','']]},
+    {id:4,status:'stale',auto:[]},
+    {id:5,status:'draft',auto:[['Задания','Название']]},
+    {id:6,status:'none',auto:[]}
+  ]
+  for(const row of rows)classifyRow(row,{})
+  const groups=categoryProgress(rows,taxonomy)
+  assert.deepEqual(groups.map(g=>[g.category,g.done,g.total]),[
+    ['Без категории',0,2],['Задания',1,2],['Меню',0,0],['Предметы',2,3]
+  ])
+  for(const {children,...group} of groups){
+    for(const {category,subcategory,...progress} of [group,...children]){
+      assert.deepEqual(progress,translationProgress(rows.filter(r=>matchesCategory(r,category,subcategory))))
+    }
+  }
+  assert.equal(groups[1].children.find(g=>g.subcategory==='Описание')?.total,0)
+  classifyRow(rows[0],{1:{category:'Задания',subcategory:'Описание'}})
+  rows[4].status='approved'
+  const updated=categoryProgress(rows,taxonomy)
+  assert.equal(updated[1].done,2)
+  assert.equal(updated[1].children.find(g=>g.subcategory==='Описание')?.done,1)
+  assert.equal(updated[3].total,2)
+})
+
+test('после сохранения строка вне фильтра остаётся между соседями до перехода',()=>{
+  const [a,b,c,d]=[1,2,3,4].map(id=>({id}))
+  const before=rowNavigation([a,b,c,d],c,3)
+  // Исправление одинакового перевода снимает замечание и у другой строки.
+  const saved=rowNavigation([a,d],c,3,before)
+  assert.ok(saved.outside)
+  assert.deepEqual(saved.visible,[a,c,d])
+  assert.deepEqual(saved.results,[a,d])
+  assert.equal(saved.prev,a)
+  assert.equal(saved.next,d)
+  assert.deepEqual(rowNavigation([a,d],c,3,saved),saved)
+  assert.deepEqual(rowNavigation(saved.results,d,3).visible,[a,d])
+  const returned=rowNavigation([c,a,d],c,3,saved)
+  assert.equal(returned.outside,false)
+  assert.deepEqual(returned.visible,[c,a,d])
+})
+
+test('последняя исправленная строка остаётся открытой даже при пустом фильтре',()=>{
+  const row={id:7}
+  const saved=rowNavigation([],row,60,rowNavigation([row],row,60))
+  assert.deepEqual(saved.visible,[row])
+  assert.equal(saved.results.length,0)
+  assert.equal(saved.page,0)
+  assert.equal(saved.prev,undefined)
+  assert.equal(saved.next,undefined)
+  assert.deepEqual(rowNavigation([],undefined,60).visible,[])
+})
+
+test('строка вне фильтра не сдвигает границы страниц',()=>{
+  const before=rowNavigation([1,2,3,4,5],3,2)
+  const saved=rowNavigation([1,2,4,5],3,2,before)
+  assert.equal(saved.page,1)
+  assert.deepEqual(saved.visible,[3,4,5])
+  assert.equal(saved.prev,2)
+  assert.equal(saved.next,4)
+  const last=rowNavigation([1,2],3,2,saved)
+  assert.equal(last.page,0)
+  assert.deepEqual(last.visible,[1,2,3])
+  assert.equal(last.next,undefined)
+})
 
 test('поиск находит Keenglish и любой путь и не смешивает поля предметов с общим ID',()=>{
   const row={id:1,en:'Gloves',ru:'Перчатки',edit:{translation:'Рукавицы'}}
@@ -110,6 +186,34 @@ test('эффекты с общей строкой различаются по ID
   for(const q of ['42','еда','buffs[0].uivalues[0]','description'])assert.ok(matchesItem(first,model.byId,q),q)
   assert.ok(!matchesItem(first,model.byId,'buffs[1]'))
   assert.ok(!matchesItem(first,model.byId,'43'))
+})
+
+test('записки с общим заголовком сохраняют свои поля, шаблон, метку и порядок частей',()=>{
+  const lore=[10,2].map(n=>({resource:'key'+n,template:'LoreText_Story_'+n,
+    path:'TemplateResource.components['+n+'].LoreReading',
+    fields:[{id:n===10?99:2,path:'description'},{id:1,path:'entryName'}]}))
+  lore[1].fields.push({id:3,path:'unlockMapMarker'})
+  const links=lore.flatMap(o=>o.fields.map(f=>({...link(f.id,o.path+'.'+f.path),resource:o.resource,template:o.template})))
+  const index=catalog(snapshot,[...links,link(1,'JournalRegistryResource.collections[0].entries[0].name')],[],[],[],[],[],lore)
+  assert.deepEqual(index.groups,[])
+  assert.ok(index.tags[3].some(([cat])=>cat==='Карта'))
+  const data={catalog:index,overrides:{},keenglish:{2:'Note_hint'}}
+  const rows=[1,2,3].map(id=>({id,en:en[id],ru:en[id]}))
+  for(const row of rows)indexSearch(row,data)
+  const model=makeCatalog(data,rows)
+  const [first,last]=model.lore
+  assert.equal(first.template,'LoreText_Story_2')
+  assert.equal(first.name,rows[0])
+  assert.deepEqual(first.fields.map(f=>f.path),['entryName','description','unlockMapMarker'])
+  assert.deepEqual(model.byId.get(1).owners.map(o=>o.kind),['lore','lore'])
+  assert.deepEqual(model.byId.get(2).owners,[first])
+  assert.equal(first.category,'Marker')
+  assert.equal(last.category,'Plain')
+  for(const q of ['loretext_story_2','key2','components[2].lorereading.description','note_hint','quest'])
+    assert.ok(matchesItem(first,model.byId,q),q)
+  assert.ok(!matchesItem(first,model.byId,'journalregistryresource'))
+  assert.ok(!matchesItem(last,model.byId,'unlockmapmarker'))
+  assert.ok(matchesItem(last,model.byId,'99'))
 })
 
 test('точное поле уточняет категорию, метки Keenglish не создают вымышленных связей',()=>{

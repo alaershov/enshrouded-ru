@@ -8,7 +8,7 @@ import { selectEdits, type Edit, type TranslationRow } from './translation.ts'
 import type { Snapshot } from './archive.ts'
 import { reviewData } from './review.ts'
 import { installKiln } from './kiln.ts'
-import { argumentIssue, sameOrder, translationPair } from '../editor/validation.js'
+import { argumentIssue, sameOrder, translationPair, validPriority } from '../editor/validation.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const resources = new Map([
@@ -77,6 +77,17 @@ export function makeEditor(dir = root, install = installKiln) {
   const catalog = join(dir,'data','catalog.json')
   const assignments = join(dir,'translations','categories.json')
   const overrides = () => existsSync(assignments) ? read(assignments) : {}
+  const priorityFile = join(dir,'translations','priorities.json')
+  const readPriorities = () => existsSync(priorityFile) ? read(priorityFile) : {}
+  function currentPriorities(data: Snapshot, entries = readPriorities()) {
+    const levels: Record<string,number> = {}
+    for (const id of Object.keys(entries)) {
+      const {en,ru,priority}=entries[id]
+      if (en===data.en[id] && ru===data.ru[id] && validPriority(priority))
+        levels[id]=priority
+    }
+    return levels
+  }
   const matchesFile = join(dir,'translations','allowed-matches.json')
   const allowedMatches = (): AllowedMatch[] => existsSync(matchesFile) ? read(matchesFile) : []
   function getCatalog(version:string) {
@@ -124,6 +135,18 @@ export function makeEditor(dir = root, install = installKiln) {
     }
     const data = current()
     if (input.version !== data.version) throw new Problem(conflict,409)
+    if (route === '/api/priority') {
+      const {id,priority} = input
+      if (!Number.isInteger(id) || (data.en[id]==null && data.ru[id]==null) ||
+          (priority!==null && !validPriority(priority)))
+        throw new Problem('Проверь строку и приоритет')
+      const entries=readPriorities()
+      if ((currentPriorities(data,entries)[id]??null)!==input.before) throw new Problem(conflict,409)
+      if (priority===null) delete entries[id]
+      else entries[id]={en:data.en[id],ru:data.ru[id],priority}
+      replace(priorityFile,entries)
+      return {priority}
+    }
     if (route === '/api/category') {
       const {id,category,subcategory} = input
       if (!Number.isInteger(id) || !Object.hasOwn(data.en,id) ||
@@ -207,7 +230,7 @@ export function makeEditor(dir = root, install = installKiln) {
       if (req.method !== 'GET') throw new Problem('Метод недоступен',405)
       if (route === '/api/data')
         return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,supportsKiln:true,rows:read(translations),terms:read(glossary),...reviewData(dir,current()),
-          catalog:getCatalog(current().version),overrides:overrides(),allowedMatches:allowedMatches()})
+          catalog:getCatalog(current().version),overrides:overrides(),manualPriorities:currentPriorities(current()),allowedMatches:allowedMatches()})
       const file = resources.get(route)
       if (!file) throw new Problem('Не найдено',404)
       const ext = file.split('.').pop() as keyof typeof types
