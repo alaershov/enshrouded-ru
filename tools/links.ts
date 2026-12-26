@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { visitResources, type Snapshot } from './archive.ts'
@@ -16,6 +16,7 @@ export type Item = LocalizedResource & {itemId:number, category:string, perkRefe
 export type Perk = LocalizedResource & {debugName:string, category:'SkillLevel'|'Attribute'|'Other',
   skillId?:number, skillLevel?:number}
 export type Skill = LocalizedResource & {skillId:number, path:string, category:string, alignment?:string}
+export type Buff = LocalizedResource & {buffTypeId:number, path:string, category:string, hideInUi:boolean}
 export type Quest = LocalizedResource & {questId:number, path:string, category:'Main'|'Side', stageIds:number[]}
 
 type Config = {tag?:number, format?:string, value?:number, scaled:boolean}
@@ -114,7 +115,7 @@ export function makeWalker(types: Type[]) {
   const wanted = new Set([...needed].map(i => types[i].qualifiedHash))
   const children = fields.map(fs => fs.filter(f => needed.has(f.type)))
   function scan(kind:number, resource:string, b:Buffer, emit:(link:Link)=>void,
-    {items,perks,skills,quests,configs}:{items?:Item[],perks?:Perk[],skills?:Skill[],quests?:Quest[],configs?:Configs}={}) {
+    {items,perks,skills,quests,buffs,configs}:{items?:Item[],perks?:Perk[],skills?:Skill[],quests?:Quest[],buffs?:Buff[],configs?:Configs}={}) {
     const root = byHash.get(kind)!
     const extra: Pick<Link,'itemCategory'|'template'> = {}
     let record:LocalizedResource | undefined
@@ -165,7 +166,7 @@ export function makeWalker(types: Type[]) {
     if (root.name === 'TemplateResource') {
       extra.template = readString(root.structFields!.name)
     }
-    function walk(i:number, pos:number, path:string, depth=0, tutorial?:boolean, node?:Skill|Quest) {
+    function walk(i:number, pos:number, path:string, depth=0, tutorial?:boolean, node?:Skill|Quest|Buff) {
       const t = types[i]
       if (depth > 64 || pos + t.size > b.length) throw new Error('Некорректная структура ' + path)
       if (skills && t.name==='SkillTreeNode' && root.name==='SkillTreeResource') {
@@ -173,6 +174,12 @@ export function makeWalker(types: Type[]) {
         node={resource,path,skillId:b.readUInt32LE(pos+id.dataOffset),fields:[],
           category:enumName(pos,type)??'Other',alignment:enumName(pos,classAlignment)}
         skills.push(node)
+      }
+      if (buffs && t.name==='BuffType' && root.name==='BuffTypeCollectionResource') {
+        const {buffTypeId,slot,hideInUi}=t.structFields!
+        node={resource,path,buffTypeId:b.readUInt32LE(pos+buffTypeId.dataOffset),fields:[],
+          category:enumName(pos,slot)??'Other',hideInUi:!!(hideInUi && b[pos+hideInUi.dataOffset])}
+        buffs.push(node)
       }
       if (quests && t.name==='JournalQuestResource' && root.name==='JournalRegistryResource') {
         // The quest ID and the entries array belong to the inherited JournalCollectionResource.
@@ -240,20 +247,31 @@ export function makeWalker(types: Type[]) {
   return {wanted, scan}
 }
 
+export function readTypes(dir:string, version:string):Type[] {
+  const paths=[join(dir,'kiln','eml','cache','enshrouded-types.json'),join(dir,'.cache','types.json')]
+  const files=paths.filter(file=>existsSync(file))
+  if (!files.length) throw new Error('Не найден кеш типов EML или Kiln')
+  for (const file of files) {
+    const meta=JSON.parse(readFileSync(file,'utf8'))
+    if (meta.version===version) return meta.types
+  }
+  throw new Error('Версия типов EML не совпадает со словарём')
+}
+
 export function findLinks(dir:string, snapshot:Snapshot) {
-  const meta = JSON.parse(readFileSync(join(dir,'.cache','types.json'),'utf8'))
-  if (meta.version !== snapshot.version) throw new Error('Версия типов EML не совпадает со словарём')
-  const {wanted,scan} = makeWalker(meta.types)
+  const types=readTypes(dir,snapshot.version)
+  const {wanted,scan} = makeWalker(types)
   const links: Link[] = []
   const items: Item[] = []
   const perks: Perk[] = []
   const skills: Skill[] = []
   const quests: Quest[] = []
+  const buffs: Buff[] = []
   const configs: Configs = new Map()
   let scanned = 0
   visitResources(dir,snapshot.version,wanted,(kind,key,b) => {
     scanned++
-    scan(kind,key,b,link => links.push(link),{items,perks,skills,quests,configs})
+    scan(kind,key,b,link => links.push(link),{items,perks,skills,quests,buffs,configs})
   })
-  return {scanned,links,items,perks,skills,quests,argumentInfo:argumentInfo(snapshot,links,configs,meta.types)}
+  return {scanned,links,items,perks,skills,quests,buffs,argumentInfo:argumentInfo(snapshot,links,configs,types)}
 }

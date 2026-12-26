@@ -1,3 +1,5 @@
+import {translationQueue} from './validation.js'
+
 const legacy={items:'Предметы',quests:'Задания',skills:'Навыки',menu:'Меню',ui:'Интерфейс',lore:'История мира',dialogue:'Диалоги',places:'Карта'}
 const fieldNames={name:'Название',description:'Описание',perLevelEffectDescription:'Эффект за уровень',lore:'Пометка',caption:'Подпись',acquisitionHint:'Как получить',
   primaryAction:'Основное действие',secondaryAction:'Второе действие',tertiaryAction:'Третье действие',locaId:'Характеристика',locaTag:'Эффект'}
@@ -23,22 +25,26 @@ const stageCount=q=>q.stageIds.length+' '+({one:'этап',few:'этапа',many
 const text=r=>r?.edit?.translation??r?.ru??''
 const perkTypes={SkillLevel:'Уровень навыка',Attribute:'Характеристика',Other:'Прочие перки'}
 const skillTypes={Root:'Корневой узел',Attribute:'Характеристика',ActiveSkill:'Активный',PassiveSkill:'Пассивный'}
+const buffTypes={Food:'Еда',Buff:'Усиление',Debuff:'Ослабление',Rested:'Отдых',TerrainDebuff:'Ослабление от местности'}
 const alignments={Warrior:'Воин',Mage:'Маг',Ranger:'Следопыт',Neutral:'Общие'}
 export const kinds={
   items:{root:'ItemInfo',icon:'box',title:'Предметы',singular:'предмета',plural:'предметов',to:'К предмету',button:'openItem',tab:'iTab'},
   perks:{root:'Perk',icon:'spark',title:'Перки',singular:'перка',plural:'перков',to:'К перку',button:'openPerk',tab:'pTab'},
   skills:{root:'SkillTreeResource',icon:'tree',title:'Навыки',singular:'навыка',plural:'навыков',to:'К навыку',button:'openSkill',tab:'sTab'},
+  buffs:{root:'BuffTypeCollectionResource',icon:'pulse',title:'Эффекты',singular:'эффекта',plural:'эффектов',to:'К эффекту',button:'openBuff',tab:'bTab'},
   quests:{root:'JournalRegistryResource',icon:'scroll',title:'Задания',singular:'задания',plural:'заданий',to:'К заданию',button:'openQuest',tab:'qTab'}
 }
-const identifier=i=>i.kind==='skills'?String(i.skillId):String(i.questId??i.itemId??(i.debugName||i.resource))
+const identifier=i=>i.kind==='skills'?String(i.skillId):String(i.buffTypeId??i.questId??i.itemId??(i.debugName||i.resource))
+const fallbackNames={items:'Предмет',skills:'Навык',quests:'Задание',buffs:'Эффект'}
 const title=i=>clean(text(i.name))||clean(i.name?.en??'')||
-  (i.kind==='quests'?'Задание '+i.questId:i.kind==='skills'?'Навык '+i.skillId:i.kind==='perks'?identifier(i):'Предмет '+i.itemId)
+  (i.kind==='perks'?identifier(i):fallbackNames[i.kind]+' '+identifier(i))
 const label=o=>o.kind?title(o)+' · '+o.type+' · '+identifier(o):o.title
 export const none='Без категории'
 export const norm=s=>s.toLowerCase().replaceAll('ё','е')
-export const clean=s=>s.replace(/<[^<>]+>/g,'').replace(/\s+/g,' ').trim()
+export const withoutTags=s=>s.replace(/<[^<>]+>/g,'')
+export const clean=s=>withoutTags(s).replace(/\s+/g,' ').trim()
 export function indexSearch(r,data) {
-  r.search=norm([r.id,r.en,r.ru,r.edit?.translation,clean(r.en),clean(r.ru)].join('\n'))
+  r.search=norm([r.id,r.en,r.ru,r.edit?.translation,clean(r.en),clean(r.ru),r.edit&&clean(r.edit.translation)].join('\n'))
   r.keenglish=data.keenglish?.[r.id]??''
   r.keenSearch=norm(r.keenglish+'\n'+clean(r.keenglish))
   r.paths=data.catalog?.resourcePaths?.[r.id]??[]
@@ -96,21 +102,20 @@ function equipmentLinks(items,perks){
 }
 export function makeCatalog(data,rows) {
   const byId=new Map(rows.filter(r=>!r.missing).map(r=>[r.id,r]))
-  const {items=[],perks=[],skills=[],quests=[],groups=[],tags={},inventory={}}=data.catalog??{}
+  const {items=[],perks=[],skills=[],buffs=[],quests=[],groups=[],tags={},inventory={}}=data.catalog??{}
   for(const r of rows) {
     r.auto=tags[r.id]??[]
     r.owners=[]
     classifyRow(r,data.overrides)
   }
-  const types={items:inventory,perks:perkTypes,skills:{...skillTypes},quests:{Main:'Основное',Side:'Побочное'}}
-  for(const [kind,records] of Object.entries({items,perks,skills,quests})) {
+  const types={items:inventory,perks:perkTypes,skills:{...skillTypes},buffs:{...buffTypes},quests:{Main:'Основное',Side:'Побочное'}}
+  for(const [kind,records] of Object.entries({items,perks,skills,buffs,quests})) {
     for(const item of records) {
       item.kind=kind
       item.type=types[kind][item.category]??item.category
-      if(kind==='skills'){
-        types.skills[item.category]??=item.type
-        if(item.alignment)item.type+=' · '+(alignments[item.alignment]??item.alignment)
-      }
+      if(kind==='skills'||kind==='buffs')types[kind][item.category]??=item.type
+      if(item.alignment)item.type+=' · '+(alignments[item.alignment]??item.alignment)
+      if(item.hideInUi)item.type+=' · Скрыт в игре'
       item.name=byId.get(item.fields.find(f=>f.path==='name')?.id)
       for(const id of new Set(item.fields.map(f=>f.id))) byId.get(id)?.owners.push(item)
     }
@@ -140,7 +145,7 @@ export function makeCatalog(data,rows) {
     }
   }
   for(const skill of skills)related.get(skill)?.sort((a,b)=>(a.skillLevel??0)-(b.skillLevel??0))
-  return {items,perks,skills,quests,related,equipment:equipmentLinks(items,perks),byId,inventory,types,baseCategories:Object.values(legacy)}
+  return {items,perks,skills,buffs,quests,related,equipment:equipmentLinks(items,perks),byId,inventory,types,baseCategories:Object.values(legacy)}
 }
 
 export function catalogView(model,ui) {
@@ -195,7 +200,7 @@ export function catalogView(model,ui) {
       if(type&&i.category!==type)return false
       const rows=i.fields.map(f=>byId.get(f.id)).filter(Boolean)
       if(status==='empty'&&rows.length||status==='edited'&&!rows.some(r=>r.edit)||
-        status==='review'&&!rows.some(r=>r.flags.length))return false
+        (status==='review'||status==='test')&&!rows.some(r=>translationQueue(r)===status))return false
       return matchesItem(i,byId,q)
     })
     if(q) {

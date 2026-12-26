@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { catalog } from '../tools/catalog.ts'
 import { makeCatalog, matchesCategory, classifyRow, indexSearch, matchingPath, matchesSearch, matchesItem, norm, questSections } from '../editor/catalog.js'
 import { classify } from '../tools/categories.ts'
-import type { Link, Perk, Skill, Quest } from '../tools/links.ts'
+import type { Link, Perk, Skill, Quest, Buff } from '../tools/links.ts'
 
 const en={1:'Wood',2:'Description',3:'Quest',4:'Quest step',5:'Unrelated',6:'Other quest'}
 const snapshot={version:'1',en,ru:en}
@@ -26,6 +26,13 @@ test('поиск находит Keenglish и любой путь и не сме�
   indexSearch(row,{})
   assert.ok(!matchesSearch(row,'armor_t7'))
   assert.ok(matchesSearch(row,'рукавицы'))
+})
+
+test('перевод с неразрывным пробелом находится и по обычному пробелу',()=>{
+  const row={id:1,en:'2m roofs',ru:'Крыши: 2 м',edit:{translation:'Крыши длиной 2\u00a0м'}}
+  indexSearch(row,{})
+  assert.ok(matchesSearch(row,'длиной 2 м'))
+  assert.ok(matchesSearch(row,'длиной 2\u00a0м'))
 })
 
 test('карточки перков различают варианты с общим ID и не дублируют группы связанных строк',()=>{
@@ -83,6 +90,26 @@ test('навыки и перки связаны в обе стороны тол�
   for(const q of ['42','воин','skilltreeresource.nodes[0].name','description'])assert.ok(matchesItem(skill,byId,q),q)
   assert.ok(!matchesItem(skill,byId,'nodes[1]'))
   assert.ok(!matchesItem(skill,byId,'perk.name'))
+})
+
+test('эффекты с общей строкой различаются по ID и пути, повторные поля не дублируют контекст',()=>{
+  const buffs:Buff[]=[42,43].map((buffTypeId,i)=>({buffTypeId,resource:'journal',
+    path:'BuffTypeCollectionResource.buffs['+i+']',category:i?'Debuff':'Food',hideInUi:!!i,
+    fields:[{id:1,path:'name'},{id:2,path:'impactValues.simple[0].FloatImpactConfig.locaTag'},
+      {id:2,path:'uiValues[0].locaId'}]}))
+  const links=buffs.flatMap(b=>b.fields.map(f=>link(f.id,b.path+'.'+f.path)))
+  const index=catalog(snapshot,links,[],[],[],[],buffs)
+  assert.deepEqual(index.groups,[])
+  const data={catalog:index,overrides:{}}
+  const rows=[1,2].map(id=>({id,en:en[id],ru:en[id]}))
+  for(const row of rows)indexSearch(row,data)
+  const model=makeCatalog(data,rows)
+  assert.deepEqual(model.byId.get(2).owners,model.buffs)
+  assert.deepEqual(model.buffs.map(b=>b.type),['Еда','Ослабление · Скрыт в игре'])
+  const first=model.buffs[0]
+  for(const q of ['42','еда','buffs[0].uivalues[0]','description'])assert.ok(matchesItem(first,model.byId,q),q)
+  assert.ok(!matchesItem(first,model.byId,'buffs[1]'))
+  assert.ok(!matchesItem(first,model.byId,'43'))
 })
 
 test('точное поле уточняет категорию, метки Keenglish не создают вымышленных связей',()=>{

@@ -16,6 +16,7 @@
     <button id="iTab"><i data-i="box"></i>Предметы</button>
     <button id="pTab"><i data-i="spark"></i>Перки</button>
     <button id="sTab"><i data-i="tree"></i>Навыки</button>
+    <button id="bTab"><i data-i="pulse"></i>Эффекты</button>
     <button id="qTab"><i data-i="scroll"></i>Задания</button>
     <button id="gTab"><i data-i="book"></i>Глоссарий</button>
   </nav>
@@ -42,7 +43,8 @@
       <div class="tabs" id="tabs">
         <button class="active" data-filter="all">Все</button>
         <button data-filter="edited">Правки <span id="edited"></span></button>
-        <button data-filter="review">На проверку <span id="review"></span></button>
+        <button data-filter="review">Проблемы <span id="review"></span></button>
+        <button data-filter="test" title="Протестировать в игре">Тест в игре <span id="test"></span></button>
       </div>
     </div>
     <button id="resetFilters" hidden>Сбросить фильтры <i data-i="x"></i></button>
@@ -61,8 +63,14 @@
         <button class="border icon" id="prev" aria-label="Предыдущая строка" title="Предыдущая строка (Alt + ↑)"><i data-i="up"></i></button>
         <button class="border icon" id="next" aria-label="Следующая строка" title="Следующая строка (Alt + ↓)"><i data-i="down"></i></button>
       </div>
-      <div class="classification"><button id="category" title="Изменить категорию"></button><button id="openItem" hidden></button><button id="openPerk" hidden></button><button id="openSkill" hidden></button><button id="openQuest" hidden></button></div>
+      <div class="classification"><button id="category" title="Изменить категорию"></button><button id="openItem" hidden></button><button id="openPerk" hidden></button><button id="openSkill" hidden></button><button id="openBuff" hidden></button><button id="openQuest" hidden></button></div>
       <div id="stale" class="warning" hidden></div>
+      <section id="gameTest" hidden aria-labelledby="gameTitle">
+        <div class="line"><b id="gameTitle">Протестировать в игре</b><div class="spacer"></div>
+          <button id="approveTest" class="secondary" title="Сохранить статус «Утверждено»"><i data-i="check"></i>Проверено в игре</button>
+        </div>
+        <p id="gameHint"></p>
+      </section>
       <details id="rowContext" open>
         <summary>Контекст</summary>
         <dl>
@@ -108,12 +116,16 @@
           <button data-insert="i" title="Курсив (Ctrl + I)" aria-label="Курсив"><em>I</em></button>
           <span class="divider"></span>
           <button data-insert="k" title="Переменная">%k</button>
+          <button data-insert="nbsp" title="Неразрывный пробел (Ctrl + Shift + Пробел)" aria-label="Неразрывный пробел" aria-keyshortcuts="Control+Shift+Space"><span class="nbsp" aria-hidden="true">&nbsp;</span>NBSP</button>
           <button data-insert="line" title="Перенос строки" aria-label="Перенос строки"><i data-i="return"></i></button>
           <button id="tags" title="Вставить тег" aria-label="Вставить тег"><i data-i="code"></i></button>
           <div class="spacer"></div>
           <button id="useRu"><i data-i="import"></i>Взять из RU</button>
         </div>
-        <textarea id="translation" lang="ru" placeholder="Введите свой перевод…" aria-label="Ваш перевод"></textarea>
+        <div class="writing" lang="ru">
+          <textarea id="translation" placeholder="Введите свой перевод…" aria-label="Ваш перевод"></textarea>
+          <div id="spaceMarks" aria-hidden="true" hidden></div>
+        </div>
         <div class="bottomLine"><span id="changes"></span><span id="chars"></span></div>
         <div id="orderPanel" hidden>
           <div class="line">Порядок %k <span id="slotCount" aria-live="polite"></span><div class="spacer"></div>
@@ -147,7 +159,7 @@
     <div class="asideTop">
       <div class="line"><h1 id="catalogTitle"></h1><span id="itemCount" class="count"></span></div>
       <label class="search"><i data-i="search"></i><input id="itemQuery" type="search" placeholder="Текст, ID, путь, Keenglish" aria-label="Поиск предметов"><kbd>/</kbd></label>
-      <div class="facets"><select id="inventory" aria-label="Тип предмета"></select><select id="itemState" aria-label="Правки предмета"><option value="">Все предметы</option><option value="edited">С правками</option><option value="review">На проверку</option><option value="empty">Без текста</option></select></div>
+      <div class="facets"><select id="inventory" aria-label="Тип предмета"></select><select id="itemState" aria-label="Правки предмета"><option value="">Все предметы</option><option value="edited">С правками</option><option value="review">Проблемы</option><option value="test">Тест в игре</option><option value="empty">Без текста</option></select></div>
     </div>
     <div id="itemList"></div>
     <div class="pagebar"><span id="itemRange"></span><div class="spacer"></div><button class="icon" id="itemPrev" aria-label="Предыдущая страница предметов"><i data-i="left"></i></button><button class="icon" id="itemNext" aria-label="Следующая страница предметов"><i data-i="right"></i></button></div>

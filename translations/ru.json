@@ -147,7 +147,7 @@
     "id": 52545612,
     "source": "Defeating an enemy at night has a %k chance to spawn a Lunar Orb. Collecting a Lunar Orb grants %k Health and %k Mana as well as a special food buff that grants %k max Health, %k max Mana, %k max Stamina and %k melee damage for %k.",
     "original": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k ед. здоровья и %k ед. маны. Также на %k с. максимальный запас здоровья увеличится на %k ед., максимальный запас маны – на %k ед., максимальный запас выносливости – на %k, а урон в ближнем бою – на %k ед.",
-    "translation": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k ед. здоровья и %k ед. маны. Также на %k с. максимальный запас здоровья увеличится на %k ед., максимальный запас маны – на %k ед., максимальный запас выносливости – на %k, а урон в ближнем бою – на %k ед.",
+    "translation": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k здоровья и %k маны. Также на %k с. максимальный запас здоровья увеличится на %k, максимальный запас маны – на %k, максимальный запас выносливости – на %k, а урон в ближнем бою – на %k.",
     "category": "auto",
     "status": "test",
     "argumentOrder": [
@@ -317,9 +317,9 @@
     "id": 1986158167,
     "source": "Increases Physical Resistance. ",
     "original": "Физическое сопротивление уменьшается.",
-    "translation": "Увеличивает физическое сопротивление.",
+    "translation": "Увеличивает сопротивление физическому урону.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 2612244293,
@@ -335,7 +335,7 @@
     "original": "Материалы для остановки и возврата",
     "translation": "Остановить и вернуть материалы",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 4246576943,
@@ -343,7 +343,7 @@
     "original": "Открыть сундук с доспехами следопыта",
     "translation": "Открыть сундук с оружием следопыта",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 861039262,
@@ -351,7 +351,7 @@
     "original": "Открыть сундук с оружием следопыта",
     "translation": "Открыть сундук с бронёй следопыта",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 2497929223,
@@ -622,6 +622,378 @@
     "source": "Shroud Nexus",
     "original": "Ядро Пелены",
     "translation": "Сгусток Пелены",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1141701637,
+    "source": "Simple Fishing Rod",
+    "original": "Простая удочка",
+    "status": "unchanged"
+  },
+  {
+    "id": 2028205642,
+    "source": "Cursed Fishing Rod",
+    "original": "Проклятая удочка",
+    "status": "unchanged"
+  },
+  {
+    "id": 1185319687,
+    "source": "A doomed fishing rod that is more likely to either catch valuables or junk. Well, one man's trash is another man's treasure!",
+    "original": "На эту удочку наложили проклятие, из-за чего ее владелец поймает либо ценности, либо хлам. Впрочем, как говорится, что для одного мусор, для другого – сокровище!",
+    "translation": "На эту проклятую удочку чаще клюёт хлам и драгоценности. Впрочем, как говорится, что для одного мусор, для другого – сокровище!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1993391667,
+    "source": "Huntress",
+    "original": "Охотница",
+    "status": "unchanged"
+  },
+  {
+    "id": 1703191962,
+    "source": "Lucky Fishing Rod",
+    "original": "Удочка удачи",
+    "translation": "Удачливая удочка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3427175724,
+    "source": "A basic fishing rod made out of the simplest ingredients. Don't pull too hard, or it might break. It also doesn't lay particularly well in the hand, so long fights are not possible with it.",
+    "original": "Простая удочка из простейших материалов. Сломается, если потянуть слишком сильно. Из-за неудобного хвата не годится для долгого выуживания рыбы.",
+    "translation": "Обычная удочка из подручных материалов. Сломается, если потянуть слишком сильно. Из-за неудобного хвата не годится для долгого выуживания рыбы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3143374691,
+    "source": "While the <i>Elixir</i> buff is active, dealing damage activates the <b>Satisfied Battle Mania</b> buff, granting %k Health, %k Mana and %k Stamina regeneration for %k. \n\nEach additional hit refreshes the duration of that buff; however, once it runs out, the <b>Unsatisfied Battle Mania</b> debuff will suspend any Health, Stamina, and Mana regeneration for %k.",
+    "original": "При нанесении урона в ходе действия усиления <i>Эликсира</i> активируется эффект <b>«Умиротворенная одержимость»</b>: на %k с. восстановление здоровья увеличивается на %k, выносливости — на %k, а маны — на %k. Каждая успешная атака продлевает действие эффекта.\nКогда эффект деактивируется, на %k с. накладывается негативный эффект <b>«Бушующая одержимость»</b>, останавливающий накопление ресурсов.",
+    "translation": "При нанесении урона под действием усиления <i>Эликсира</i> активируется эффект <b>«Умиротворенная одержимость»</b>: на %k восстановление здоровья увеличивается на %k, маны — на %k, и выносливости — на %k.\n\nКаждая успешная атака возобновляет действие эффекта. Когда действие эффекта заканчивается, на %k накладывается негативный эффект <b>«Бушующая одержимость»</b>, который полностью прекращает восстановление здоровья, маны и выносливости.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 740973770,
+    "source": "d,h,min,s",
+    "original": "дни,часы,минуты,секунды",
+    "translation": " д, ч, мин, сек",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 419100135,
+    "source": "ms",
+    "original": "миллисекунды",
+    "translation": " мс",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 612925413,
+    "source": "Name",
+    "original": "Название",
+    "status": "unchanged"
+  },
+  {
+    "id": 799562366,
+    "source": "The time required to shoot with the bow is reduced by 50%",
+    "original": "Скорость стрельбы из лука повышается на 50%.",
+    "translation": "Время выстрела из лука уменьшается на 50%",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 669497907,
+    "source": "You cannot refund a node that others depend on.",
+    "original": "Нельзя вернуть очки за узел, связанный с другими навыками.",
+    "translation": "Нельзя вернуть очки за навык, от которого зависят другие изученные навыки.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1065443912,
+    "source": "Open Warrior Weapon Chest",
+    "original": "Открыть сундук с доспехами воителя",
+    "translation": "Открыть сундук с оружием воителя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 810003095,
+    "source": "Critical Strikes with Daggers break the armor of enemies, applying a <b>debuff</b> which lets them take <b>%k</b> increased physical damage for <b>%k</b> seconds. ",
+    "original": "Критические удары кинжалами пробивают броню врагов и накладывают на них <b>негативный эффект</b>, который на <b>%k</b> сек. увеличивает получаемый ими физический урон на <b>%k</b>.",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      },
+      {
+        "type": 2,
+        "id": 1106870070
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 1106870070
+      },
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 1781204873,
+    "source": "Grants a %k base chance to spawn a health orb when defeating an enemy. Collecting a health orb grants %k additional cutting damage to attacks and increases the chance for health orbs by %k for %k.",
+    "original": "При убийстве врага с вероятностью %k возникает сфера здоровья. Если ее подобрать, в течение %k с. атаки будут дополнительно наносить %k ед. режущего урона, а вероятность получения новой сферы здоровья увеличится на %k.",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      },
+      {
+        "type": 2,
+        "id": 1580527771
+      },
+      {
+        "type": 2,
+        "id": 3873308466
+      },
+      {
+        "type": 2,
+        "id": 3202798761
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      },
+      {
+        "type": 2,
+        "id": 3202798761
+      },
+      {
+        "type": 2,
+        "id": 1580527771
+      },
+      {
+        "type": 2,
+        "id": 3873308466
+      }
+    ]
+  },
+  {
+    "id": 1911932788,
+    "source": "Critical Strikes with Cutting damage cause <img gemeffect_bleeding> bleeding on the enemy, dealing %k damage per second for %k. ",
+    "original": "У врага, которому нанесли критический режущий удар, возникает <img gemeffect_bleeding> кровотечение: в течение %k с. он будет получать %k ед. урона в секунду. ",
+    "translation": "Критический удар режущим оружием вызывает у врага <img gemeffect_bleeding> кровотечение: в течение %k он будет получать %k урона в секунду.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2272770431,
+    "source": "Dealing piercing damage applies <img gemeffect_puncturing> puncturing to enemies. <img gemeffect_puncturing> Punctured enemies receive %k bonus pierce damage from ANY pierce damage source for %k.",
+    "original": "У врага, которому нанесли пронзающий урон, образуется <img gemeffect_puncturing> прокол. <img gemeffect_puncturing> В течение %k с. такой враг будет дополнительно получать %k ед. пронзающего урона от любых источников.",
+    "translation": "Пронзающий урон <img gemeffect_puncturing> прокалывает врага. <img gemeffect_puncturing> Проколотый враг в течение %k получает %k пронзающего урона дополнительно при получении пронзающего урона из любого источника",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3061407321,
+    "source": "Attacking while in the air spawns %k projectiles that home towards your target and deal %k piercing damage.",
+    "original": "При атаке в воздухе выпускаются снаряды, летящие в сторону цели и наносящие %k ед. пронзающего урона. Количество снарядов: %k.",
+    "translation": "Атака в воздухе выпускает %k снарядов, летящих в сторону цели и наносящих %k колющего урона.",
+    "category": "auto",
+    "status": "test",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 1355396659
+      },
+      {
+        "type": 2,
+        "id": 1580527771
+      }
+    ]
+  },
+  {
+    "id": 3581704259,
+    "source": "<b>%k</b> meters range and <b>%k Fire</b> damage per Intelligence per level",
+    "original": "<b>%k ед. урона от огня</b> за очко интеллекта и <b>%k</b> м. радиуса за уровень",
+    "translation": "<b>%k</b> м. радиуса<b> и %k урона от огня</b> за каждое очко интеллекта за уровень",
+    "category": "auto",
+    "status": "test",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 1815063917
+      },
+      {
+        "type": 2,
+        "id": 4130293191
+      }
+    ]
+  },
+  {
+    "id": 340113203,
+    "source": "Ablaze",
+    "original": "Пламя",
+    "translation": "В огне",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3703154564,
+    "source": "You're being scorched!",
+    "original": "Вас сжигают живьем!",
+    "status": "unchanged"
+  },
+  {
+    "id": 403633489,
+    "source": "The sugar rush powers your stamina regeneration for a short amount of time.",
+    "original": "На короткое время обеспечивает прилив сил.",
+    "translation": "На короткое время усиливает восстановление выносливости.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3333943387,
+    "source": "Stamina Regeneration",
+    "original": "Восстановление выносливости",
+    "status": "unchanged"
+  },
+  {
+    "id": 1895735072,
+    "source": "Health Regeneration",
+    "original": "Восстановление здоровья",
+    "status": "unchanged"
+  },
+  {
+    "id": 2259115527,
+    "source": "Duration",
+    "original": "Длительность",
+    "status": "unchanged"
+  },
+  {
+    "id": 3385740604,
+    "source": "Eat",
+    "original": "Съесть",
+    "status": "unchanged"
+  },
+  {
+    "id": 3669334704,
+    "source": "Kitchen",
+    "original": "Кухня",
+    "status": "unchanged"
+  },
+  {
+    "id": 566020410,
+    "source": "The Fell took the Archaic Essence I into a winding, enshrouded cave. What purpose are they after? \n\n<b>Explore the depths of the Shroud Lair</b> to proceed! Consider gathering more Archaic Essence I as you go forth to reclaim it from the Shroud!",
+    "original": "Павшие спрятали украденную первородную эссенцию в извилистой окутанной пещере. Чего они пытаются добиться?\n\n<b>Нужно осмотреть логовище Пелены</b> и раскрыть тайны павших — а заодно отбить у них как можно больше первородной эссенции.",
+    "translation": "Павшие спрятали украденную первородную эссенцию I в извилистой окутанной пещере. Чего они пытаются добиться?\n\n<b>Нужно осмотреть логовище Пелены</b> и раскрыть тайны павших — а заодно отбить у них как можно больше первородной эссенции I.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 603389926,
+    "source": "Collect Archaic Essence III",
+    "original": "Соберите первородную эссенцию",
+    "translation": "Соберите первородную эссенцию III",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1248074154,
+    "source": "You can upgrade gems to improve the strength of their effects.\n\nInsert a gem into a fully upgraded weapon to use its effect. \nYou can also remove gems from weapons, so your choice is not set in stone!\n\nLastly, you can recycle unused gems to receive Archaic Essence I. Archaic Essence I is used for upgrading and inserting gems. ",
+    "original": "Для усиления свойств самоцветы можно улучшать.\n\nЧтобы воспользоваться свойствами самоцвета, понадобится инкрустировать им улучшенное оружие.\nПри желании камень можно вынуть. Не стоит стесняться экспериментов!\n\nНенужные самоцветы можно переработать и получить первородную эссенцию. Этот ресурс используется для улучшения самоцветов и инкрустации.",
+    "translation": "Для усиления свойств самоцветы можно улучшать.\n\nЧтобы воспользоваться свойствами самоцвета, понадобится инкрустировать им улучшенное оружие.\nПри желании камень можно вынуть. Не стоит стесняться экспериментов!\n\nНенужные самоцветы можно переработать и получить первородную эссенцию I. Этот ресурс используется для улучшения самоцветов и инкрустации.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1352977194,
+    "source": "You've defeated the Fell Banshee and found a weapon gem! \n\nTake your newly acquired gem, a suitable weapon, and the Archaic Essence I back to the Gem Forge. \n<b>Use these components to slot a gem into a weapon to empower it!</b>",
+    "original": "После победы над банши павших нашелся самоцвет для оружия!\n\nНужно вернуться к кузне самоцветов с подходящим оружием, новым самоцветом и первородной эссенцией.\n<b>Эти компоненты подойдут для инкрустации оружия самоцветом и придания ему новых свойств</b>!",
+    "translation": "После победы над банши павших нашелся самоцвет для оружия!\n\nНужно вернуться к кузне самоцветов с подходящим оружием, новым самоцветом и первородной эссенцией I.\n<b>Эти компоненты подойдут для инкрустации оружия самоцветом и придания ему новых свойств</b>!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3719383660,
+    "source": "You have discovered a Gem Forge!\n\nYou can use its power to infuse gems with energy (Archaic Essence I) or extract it from them. \nThese gems can be inserted into weapons to unlock powerful effects!",
+    "original": "Кузня самоцветов нашлась!\n\nТеперь ей можно воспользоваться для зарядки самоцветов силой первородной эссенции — или наоборот, добычи ее из них.\nЗаряженные самоцветы подходят для инкрустации оружия: так оно получит мощные свойства!",
+    "translation": "Кузня самоцветов нашлась!\n\nТеперь ей можно воспользоваться для зарядки самоцветов силой первородной эссенции I — или наоборот, добычи ее из них.\nЗаряженные самоцветы подходят для инкрустации оружия: так оно получит мощные свойства!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3837410877,
+    "source": "Growing halted - unsuitable Water Level",
+    "original": "Рост прекратился: недостаточный уровень воды",
+    "translation": "Рост прекратился: неподходящий уровень воды",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3918045697,
+    "source": "Downloading... (%kMB/%kMB)",
+    "original": "Скачивание... (%k Мб./%k Мб.)",
+    "translation": "Скачивание... (%k МБ/%k МБ)",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4051581448,
+    "source": "Blocking or aiming for a short time grants %k physical and %k magical resistance, but slows the movement by %k. Getting hit or attacking while buffed creates an ice explosion that deals %k ice damage and slows enemies, after which the buff gets removed.",
+    "original": "При блокировании или прицеливании физическое сопротивление ненадолго увеличивается на %k, а магическое — на %k. В то же время скорость перемещения снижается на %k. Проведение атаки или получение урона в ходе действия усиления приведет к взрыву, который нанесет %k ед. урона ото льда и замедлит врагов, после чего усиление деактивируется.",
+    "translation": "Блокирование или прицеливание увеличивает сопротивление физическому урону на %k, и магическому на %k. При этом скорость передвижения снижается на %k. Проведение атаки или получение урона во время действия этого усиления приведет к ледяному взрыву, который наносит %k урона ото льда и замедляет врагов, после чего усиление пропадает.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1221867007,
+    "source": "Damage against Wildlife and Wildbeasts",
+    "original": "Урон фауне",
+    "translation": "Урон диким животным и тварям",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4122687252,
+    "source": "Increased damage against Wildlife and Wildbeasts ",
+    "original": "Увеличение урона фауне ",
+    "translation": "Увеличение урона диким животным и тварям",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3704253161,
+    "source": "Attacking a blocking enemy deals %k additional stamina damage and increased pushback.",
+    "original": "Атаки позволяют на %k ед. уменьшить запас выносливости блокирующего врага и сильнее оттолкнуть его.",
+    "translation": "Атаки по блокирующему врагу отнимают у него дополнительно %k выносливости и сильнее отталкивают его.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1005014530,
+    "source": "Hitting an enemy puts a <img gemeffect_stormseye> mark on them for %k. Hitting a <img gemeffect_stormseye> marked enemy sends a lightning bolt to another <img gemeffect_stormseye> marked enemy, dealing %k damage. The attack can chain to more marked enemies. \n\nAfter lightning triggers, the effect has a %k cooldown before it can retrigger from the same enemy. After the cooldown, the <img gemeffect_stormseye> mark is refreshed.",
+    "original": "На врага, получившего урон, на %k с. накладывается <img gemeffect_stormseye> отметка. При ударе по одной <img gemeffect_stormseye> отмеченной цели создается разряд молнии, наносящий другой <img gemeffect_stormseye> отмеченной цели %k ед. урона и потенциально поражающий следующую отмеченную цель.\n\nОдного и того же врага молния может поразить раз в %k с. <img gemeffect_stormseye> Метка обновляется после восстановления эффекта.",
+    "translation": "Попадание по врагу на %k накладывает на него <img gemeffect_stormseye> метку. При ударе по <img gemeffect_stormseye> отмеченному врагу разряд молнии поражает другого <img gemeffect_stormseye> отмеченного врага на %k урона. Молния может по цепочке поразить других отмеченных врагов.\n\nПосле срабатывания этого эффекта, он не может сработать на этом же враге в течение %k. По истечении этого времени, <img gemeffect_stormseye> метка обновляется.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3086888516,
+    "source": "Targeting an enemy for a few seconds while aiming or blocking puts a <img gemeffect_focusedlight> mark on the enemy. Attacking the marked enemy deals %k additional fire damage. The mark can stack up to 3 times by continued targeting, increasing the bonus damage by %k at 2 stacks and %k at 3 stacks.",
+    "original": "При захвате цели во время блокирования или прицеливания на врага накладывается <img gemeffect_focusedlight> метка, в результате чего атаки по нему дополнительно нанесут %k ед. урона от огня. Максимальное количество меток — 3. При 2 метках враг дополнительно получит %k ед. урона, а при 3 — %k ед.",
+    "translation": "При захвате цели на несколько секунд во время блокирования или прицеливания, на врага накладывается <img gemeffect_focusedlight> метка. Атаки по отмеченному врагу дополнительно наносят %k урона от огня. Продолжительный захват цели накладывает дополнительные метки, вплоть до 3. Дополнительный урон при 2 метках увеличивается на %k, а при 3 на %k.",
     "category": "auto",
     "status": "test"
   }

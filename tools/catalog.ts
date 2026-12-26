@@ -1,5 +1,5 @@
 import { category, keenglishCategory } from './categories.ts'
-import type { Link, Item, Perk, Skill, Quest } from './links.ts'
+import type { Link, Item, Perk, Skill, Quest, Buff } from './links.ts'
 import type { Snapshot } from './archive.ts'
 
 const inventory:Record<string,string> = {
@@ -110,11 +110,11 @@ function owner(l:Link) {
   if (p.startsWith('FbUiBundle.')) return p.replace(/(?:Description|Desc)$/,'')
 }
 
-export function catalog(data:Snapshot, links:Link[], items:Item[], perks:Perk[]=[], skills:Skill[]=[], quests:Quest[]=[]) {
+export function catalog(data:Snapshot, links:Link[], items:Item[], perks:Perk[]=[], skills:Skill[]=[], quests:Quest[]=[], buffs:Buff[]=[]) {
   const tags:Record<string,[string,string][]>={}
   const resourcePaths:Record<string,string[]>={}
   const groups=new Map<string,{name:string,fields:{id:number,path:string}[]}>()
-  const questKeys=new Set(quests.map(q=>q.resource+'/'+q.path))
+  const cardKeys=new Set([...quests,...buffs].map(o=>o.resource+'/'+o.path))
   for (const link of links) {
     const {id,path,resource}=link
     if (!Object.hasOwn(data.en,id) && !Object.hasOwn(data.ru,id)) continue
@@ -130,7 +130,7 @@ export function catalog(data:Snapshot, links:Link[], items:Item[], perks:Perk[]=
     const key=owner(link)
     if (!key) continue
     const groupKey=resource+'/'+key
-    if (questKeys.has(groupKey)) continue
+    if (cardKeys.has(groupKey)) continue
     if (!groups.has(groupKey)) groups.set(groupKey,{name:link.template ? link.template+' · '+key.split('.').at(-1) : key,fields:[]})
     const last=path.split('.').at(-1)!.replace(/\[\d+\]/g,'')
     const entry=path.match(/\.entries\[(\d+)\]/)
@@ -145,5 +145,5 @@ export function catalog(data:Snapshot, links:Link[], items:Item[], perks:Perk[]=
   // Show the live journal before its developer copy, retaining both exact paths.
   const dev=(path:string)=>Number(path.startsWith('DevJournalRegistryResource.'))
   for (const paths of Object.values(resourcePaths)) paths.sort((a,b)=>dev(a)-dev(b))
-  return {version:data.version,resourcePaths,tags,inventory,items,perks,skills,quests,groups:[...groups.values()].filter(g=>new Set(g.fields.map(f=>f.id)).size>1)}
+  return {version:data.version,resourcePaths,tags,inventory,items,perks,skills,quests,buffs,groups:[...groups.values()].filter(g=>new Set(g.fields.map(f=>f.id)).size>1)}
 }

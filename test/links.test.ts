@@ -1,6 +1,9 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { makeWalker, type Link, type Item, type Perk, type Skill, type Quest } from '../tools/links.ts'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { makeWalker, readTypes, type Link, type Item, type Perk, type Skill, type Quest, type Buff } from '../tools/links.ts'
 import { classify, category } from '../tools/categories.ts'
 
 test('распознаёт GUID и прямые ID только в полях локализации, включая наследование и варианты', () => {
@@ -125,6 +128,45 @@ test('дерево навыков сохраняет отдельные узлы
     {resource:'tree',path:'SkillTreeResource.nodes[1]',skillId:42,category:'Root',alignment:'Warrior',fields:[{id:7,path:'name'}]}
   ])
   assert.deepEqual(links.map(l=>l.path),skills.flatMap(s=>s.fields.map(f=>s.path+'.'+f.path)))
+})
+
+test('кеш типов EML выбирается по версии словаря для Kiln и обычной установки',t=>{
+  const dir=mkdtempSync(join(tmpdir(),'enshrouded-types-'))
+  t.after(()=>rmSync(dir,{recursive:true,force:true}))
+  const kiln=join(dir,'kiln','eml','cache')
+  mkdirSync(kiln,{recursive:true})
+  mkdirSync(join(dir,'.cache'))
+  writeFileSync(join(kiln,'enshrouded-types.json'),JSON.stringify({version:'2',types:[{name:'New'}]}))
+  writeFileSync(join(dir,'.cache','types.json'),JSON.stringify({version:'1',types:[{name:'Old'}]}))
+  assert.equal(readTypes(dir,'2')[0].name,'New')
+  assert.equal(readTypes(dir,'1')[0].name,'Old')
+  assert.throws(()=>readTypes(dir,'3'),/Версия типов/)
+})
+
+test('массив эффектов сохраняет ID, тип слота, видимость и записи без локализации',()=>{
+  const type=(index:number,name:string,size:number,primitiveType='STRUCT')=>({
+    index,name,size,primitiveType,qualifiedName:'keen::'+name,qualifiedHash:index+100,fieldCount:0
+  })
+  const field=(name:string,type:number,dataOffset:number)=>({name,type,dataOffset})
+  const {scan}=makeWalker([
+    type(0,'LocaTagId',4,'TYPEDEF'),type(1,'ObjectReference<keen::LocaTag>',16,'OBJECT_REFERENCE'),
+    type(2,'BuffTypeId',4,'UINT32'),type(3,'bool',1,'BOOL'),
+    {...type(4,'BuffSlotType',1,'ENUM'),enumFields:{Food:{name:'Food',value:0},Debuff:{name:'Debuff',value:2}}},
+    {...type(5,'BuffType',16),structFields:{buffTypeId:field('buffTypeId',2,0),slot:field('slot',4,4),
+      hideInUi:field('hideInUi',3,5),name:field('name',0,8),description:field('description',0,12)}},
+    {...type(6,'Buffs',8,'BLOB_ARRAY'),innerType:5},
+    {...type(7,'BuffTypeCollectionResource',8),structFields:{buffs:field('buffs',6,0)}}
+  ])
+  const b=Buffer.alloc(40), buffs:Buff[]=[], links:Link[]=[]
+  ;[8,2,3451821184,2,7,8,42].forEach((v,i)=>b.writeUInt32LE(v,i*4))
+  b[29]=1
+  scan(107,'key',b,l=>links.push(l),{buffs})
+  assert.deepEqual(buffs,[
+    {resource:'key',path:'BuffTypeCollectionResource.buffs[0]',buffTypeId:3451821184,category:'Debuff',hideInUi:false,
+      fields:[{id:7,path:'name'},{id:8,path:'description'}]},
+    {resource:'key',path:'BuffTypeCollectionResource.buffs[1]',buffTypeId:42,category:'Food',hideInUi:true,fields:[]}
+  ])
+  assert.deepEqual(links.map(l=>l.path),buffs[0].fields.map(f=>buffs[0].path+'.'+f.path))
 })
 
 test('задание наследует ID журнала, сохраняет пустой этап и не дублируется из DevJournal',()=>{

@@ -6,7 +6,7 @@ import { spawnSync } from 'node:child_process'
 import { isDeepStrictEqual } from 'node:util'
 import { selectEdits, type Edit, type TranslationRow } from './translation.ts'
 import type { Snapshot } from './archive.ts'
-import { reviewNotes } from './review.ts'
+import { reviewData } from './review.ts'
 import { installKiln } from './kiln.ts'
 import { argumentIssue, sameOrder, translationPair } from '../editor/validation.js'
 
@@ -206,7 +206,7 @@ export function makeEditor(dir = root, install = installKiln) {
       }
       if (req.method !== 'GET') throw new Problem('Метод недоступен',405)
       if (route === '/api/data')
-        return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,supportsKiln:true,rows:read(translations),terms:read(glossary),notes:reviewNotes(dir,current()),
+        return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,supportsKiln:true,rows:read(translations),terms:read(glossary),...reviewData(dir,current()),
           catalog:getCatalog(current().version),overrides:overrides(),allowedMatches:allowedMatches()})
       const file = resources.get(route)
       if (!file) throw new Problem('Не найдено',404)

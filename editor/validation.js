@@ -62,6 +62,20 @@ export const sameOrder = (a,b) => a.length===b.length && a.every((v,i)=>argument
 export const statuses = {none:'Без статуса',draft:'Черновик',test:'На тесте',approved:'Утверждено',
   unchanged:'Утверждено без правок',stale:'Устарело'}
 
+// Resolve outstanding issues (including translation matches) before playtesting.
+export function translationQueue(row) {
+  if (row.flags.length) return 'review'
+  return row.status==='test' ? 'test' : null
+}
+
+export function issueCounts(rows) {
+  const counts={}
+  for (const {flags} of rows) {
+    for (const flag of flags) counts[flag]=(counts[flag]??0)+1
+  }
+  return counts
+}
+
 export function savedStatus(data,id,saved) {
   if (!saved) return 'none'
   if (saved.source!==data.en[id] || saved.original!==data.ru[id]) return 'stale'

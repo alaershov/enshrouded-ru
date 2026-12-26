@@ -5,12 +5,18 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { makeEditor } from '../tools/editor.ts'
-import { issues } from '../tools/translation.ts'
-import { indexTranslationMatches, savedStatus, translationPair, translationProgress } from '../editor/validation.js'
+import { generate, issues } from '../tools/translation.ts'
+import { indexTranslationMatches, issueCounts, savedStatus, translationPair, translationProgress } from '../editor/validation.js'
 
 function reviewRow(en:string,ru:string) {
   return {en,ru,flags:[] as string[],missing:false,edit:null as {translation:string}|null}
 }
+
+test('счётчики проблем учитывают каждую причину и пропускают строки без замечаний',()=>{
+  const rows=[{flags:['meaning','variableOrder']},{flags:['meaning']},{flags:[],status:'test'}]
+  assert.deepEqual(issueCounts(rows),{meaning:2,variableOrder:1})
+  assert.deepEqual(issueCounts([]),{})
+})
 
 test('одинаковый перевод отмечается только для разных EN с непустой парой',()=>{
   const a=reviewRow('Use item','Использовать')
@@ -100,6 +106,18 @@ async function fixture(t: import('node:test').TestContext, install?:Parameters<t
 }
 
 const input={version:'1',before:null,id:7,status:'test',category:'skills',translation:'Мощь %k'}
+
+test('редактор и Lua сохраняют неразрывные пробелы в начале строки и после запятых',async t=>{
+  const {post,read,root}=await fixture(t)
+  writeFileSync(join(root,'data/current.json'),JSON.stringify({
+    version:'1',en:{7:'d,h,min,s'},ru:{7:'дни,часы,минуты,секунды'}
+  }))
+  const translation='\u00a0д,\u00a0ч,\u00a0мин,\u00a0с'
+  assert.equal((await post('edit',{...input,translation})).status,200)
+  const rows=read('translations/ru.json')
+  assert.equal(rows[0].translation,translation)
+  assert.ok(generate('-- GENERATED',rows).includes('"'+translation+'"'))
+})
 
 test('установка из редактора принимает только текущую версию и сохранённые правки',async t=>{
   const calls:unknown[]=[]
@@ -256,10 +274,11 @@ test('порядок одинаковых %k проверяется по кон�
   }))
   const note='Урон и время поменялись местами.'
   writeFileSync(join(root,'translations/review.json'),JSON.stringify({
-    variableOrder:[{ids:[7,8,9],en:'damage for',ru:'На %k сек.',note}]
+    variableOrder:[{ids:[7,8,9],en:'damage for',ru:'На %k сек.',note,inGame:'Сверь секунды.'}]
   }))
   const data=await (await fetch(url+'/api/data')).json()
   assert.deepEqual(data.notes,{7:{variableOrder:note}})
+  assert.deepEqual(data.gameChecks,{7:'Сверь секунды.'})
   assert.deepEqual(issues(en,ru,data.notes[7]),['lines','variableOrder'])
   const translation='Урон %k на %k сек.'
   assert.deepEqual(issues(en,translation),[])

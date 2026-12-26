@@ -1,6 +1,6 @@
-import {argumentChoices,argumentIssue,argumentKey,changeArgument,countSlots,indexTranslationMatches,issues,
+import {translationQueue,issueCounts,argumentChoices,argumentIssue,argumentKey,changeArgument,countSlots,indexTranslationMatches,issues,
   missingArguments,sameOrder,savedStatus,sourceParts,statuses,translationPair,translationProgress} from './validation.js'
-import {makeCatalog,catalogView,kinds,none,classifyRow,matchesCategory,norm,clean,indexSearch,matchesSearch,matchingPath} from './catalog.js'
+import {makeCatalog,catalogView,kinds,none,classifyRow,matchesCategory,norm,withoutTags,indexSearch,matchesSearch,matchingPath} from './catalog.js'
 
 const $ = id => document.getElementById(id)
 const icons = {
@@ -9,6 +9,7 @@ const icons = {
   box:'m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5M7.5 4.5l9 5',
   spark:'M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3ZM19 1v7m-3.5-3.5h7',
   tree:'M12 2l3 3-3 3-3-3zM12 8v4m-7 4v-4h14v4M5 16l3 3-3 3-3-3zM19 16l3 3-3 3-3-3z',
+  pulse:'M2 12h5l3-9 4 18 3-9h5',
   scroll:'M5 3h13a3 3 0 0 1 3 3v2h-4M5 3a3 3 0 0 0-3 3v2h4M5 3q2 0 2 3v10m10 5H6a3 3 0 0 1-3-3v-2h11v2a3 3 0 0 0 6 0V8M10 8h4m-4 4h7',
   keyboard:'M2 5h20v14H2ZM6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8',
   sliders:'M3 6h4m4 0h10M3 12h10m4 0h4M3 18h5m4 0h9M7 4h4v4H7zm6 6h4v4h-4zm-5 6h4v4H8z',
@@ -108,7 +109,8 @@ function index(r) {
   r.status=savedStatus(data,r.id,r.saved)
   r.notes=data.notes?.[r.id]??{}
   r.stale=r.status==='stale'
-  r.flags=r.edit ? issues(r.en,r.edit.translation) : r.missing?['missing']:issues(r.en,r.ru,r.notes)
+  r.flags=r.edit ? issues(r.en,r.edit.translation)
+    : r.missing?['missing']:issues(r.en,r.ru,r.notes)
   if (!r.missing && !r.flags.includes('variableOrder') && argumentIssue(data,r.id,r.edit?.argumentOrder))
     r.flags.push('variableOrder')
   if (r.stale) r.flags.push('stale')
@@ -117,18 +119,19 @@ function index(r) {
   indexSearch(r,data)
 }
 const query=()=>norm($('query').value.trim())
-function match(r,q) {
+function match(r,q,criteria=filters) {
   if(!matchesSearch(r,q)) return false
-  if(tab==='edited'&&!r.edit || tab==='review'&&!r.flags.length) return false
-  if(!matchesCategory(r,filters.category,filters.subcategory)) return false
-  if(filters.status && filters.status!==r.status) return false
-  return !filters.issue || r.flags.includes(filters.issue)
+  if(tab==='edited'&&!r.edit || (tab==='review'||tab==='test')&&translationQueue(r)!==tab) return false
+  if(!matchesCategory(r,criteria.category,criteria.subcategory)) return false
+  if(criteria.status && criteria.status!==r.status) return false
+  return !criteria.issue || r.flags.includes(criteria.issue)
 }
+const markSpaces=text=>esc(text).replaceAll('\u00a0','<span class="nbsp" title="Неразрывный пробел">&nbsp;</span>')
 function snippets(text,q,raw=false) {
-  const s=raw?text:clean(text)
-  const i=q?norm(s).indexOf(q):-1
-  if(i===-1)return esc(s.slice(0,120))
-  return (i>20?'…':'')+esc(s.slice(Math.max(i-20,0),i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length,i+q.length+80))
+  const s=raw?text:withoutTags(text).replace(/[^\S\u00a0]+/g,' ')
+  const i=q?norm(s).replaceAll('\u00a0',' ').indexOf(q.replaceAll('\u00a0',' ')):-1
+  if(i===-1)return markSpaces(s.slice(0,120))
+  return (i>20?'…':'')+markSpaces(s.slice(Math.max(i-20,0),i))+'<mark>'+markSpaces(s.slice(i,i+q.length))+'</mark>'+markSpaces(s.slice(i+q.length,i+q.length+80))
 }
 function contextSnippet(r,q) {
   if(!q||r.search.includes(q))return ''
@@ -181,7 +184,7 @@ function filter(keep=false,preserveInput=false) {
   page=Math.max(0,Math.floor(results.indexOf(current)/size))
   $('count').textContent=fmt(rows.length)
   $('edited').textContent=fmt(rows.filter(r=>r.edit).length)
-  $('review').textContent=fmt(rows.filter(r=>r.flags.length).length)
+  for(const queue of ['review','test']) $(queue).textContent=fmt(rows.filter(r=>translationQueue(r)===queue).length)
   renderProgress()
   $('resetFilters').hidden=Object.keys(defaults).every(k=>filters[k]===defaults[k])
   document.querySelectorAll('[data-filter]').forEach(el=>el.classList.toggle('active',el.dataset.filter===tab))
@@ -207,12 +210,22 @@ function showCategory(){
   const label=current.manual?'Вручную':current.auto.length&&!current.paths.length?'По Keenglish':'Авто'
   $('category').innerHTML=icon('tag')+'<span>'+esc(describe(current.tags))+'</span><small>'+label+'</small>'+icon('down')
 }
+// Keep the actual textarea editable and draw only the space markers over it.
+const translation=$('translation'), spaceMarks=$('spaceMarks')
+function syncSpaceMarks(){
+  if(spaceMarks.hidden)return
+  spaceMarks.style.width=translation.clientWidth+'px'
+  spaceMarks.scrollTop=translation.scrollTop
+  spaceMarks.scrollLeft=translation.scrollLeft
+}
+translation.addEventListener('scroll',syncSpaceMarks)
+new ResizeObserver(syncSpaceMarks).observe(translation)
 function showSource(lang,parts=sourceParts(data,current.id,lang)) {
   const args=new Map()
   const field=$(lang)
   const render=({text,token,letter,raw,label})=>{
-    if(!token)return esc(text)
-    if(!letter)return '<span class="token">'+esc(text)+'</span>'
+    if(!token)return markSpaces(text)
+    if(!letter)return '<span class="token">'+markSpaces(text)+'</span>'
     const title=esc([label,raw].filter(Boolean).join(' · '))
     const attr='data-arg="'+esc(letter)+'" title="'+title+'"'
     args.set(letter,'<span class="arg" '+attr+'><b>'+esc(letter)+'</b>'+
@@ -225,6 +238,11 @@ function showSource(lang,parts=sourceParts(data,current.id,lang)) {
   $(lang+'Args').innerHTML=[...args.values()].join('')
 }
 function preview(text,original) {
+  spaceMarks.hidden=!text.includes('\u00a0')
+  if(!spaceMarks.hidden){
+    spaceMarks.innerHTML=markSpaces(text)+(text.endsWith('\n')?'&#8203;':'')
+    syncSpaceMarks()
+  }
   const visible=!!current.edit||!original
   $('previewBlock').hidden=!visible
   let ru=sourceParts(data,current.id,'ru')
@@ -332,6 +350,9 @@ function show() {
   $('id').querySelector('span').textContent='ID '+current.id
   showCategory()
   showContext(current)
+  $('gameHint').textContent=data.gameChecks?.[current.id] ??
+    (data.gameChecks ? null : current.notes.variableOrder) ??
+    'Сверь перевод с тем, что видишь в игре. Проверь, что текст помещается целиком.'
   viewer.connections(current,current.context)
   $('status').value=initialStatus()
   showSource('en')
@@ -366,7 +387,7 @@ function renderMatches(matches,accepted=false){
     matches.map(r=>'<div class="matchLine"><button class="translationMatch" data-row="'+r.id+'"><code>ID '+r.id+'</code>'+
       '<span lang="en">'+esc(r.en)+'</span>'+icon('right')+'</button>'+
       '<button class="matchDecision" data-match="'+r.id+'" '+(saving||hint?'disabled':'')+'>'+
-      (accepted?'Вернуть на проверку':'Допустить')+'</button></div>').join('')+
+      (accepted?'Вернуть в «Проблемы»':'Допустить')+'</button></div>').join('')+
     (hint?'<small>'+hint+'</small>':'')
 }
 function renderChecks(text,original,flags,validOrder){
@@ -411,6 +432,8 @@ function validate(){
   if(document.activeElement.closest('.inputBox')) $('workspace').scrollTop+=$('translation').getBoundingClientRect().top-offset
   const flags=issues(current.en,text,original?current.notes:undefined)
   const pending=dirty()||current.stale
+  $('gameTest').hidden=translationQueue(current)!=='test'
+  $('approveTest').disabled=saving||pending
   const draft=status.value==='draft'
   status.parentElement.className='status '+status.value
   $('changes').textContent=dirty()?'Не сохранено':current.saved?'Сохранено':''
@@ -472,7 +495,7 @@ function decideMatch(other,allow){
     const pair=translationPair(r,other)
     const result=await api('match',{version:data.version,pair,allow})
     data.allowedMatches=result.allowedMatches
-    return allow?'Совпадение отмечено как допустимое':'Совпадение возвращено на проверку'
+    return allow?'Совпадение отмечено как допустимое':'Совпадение возвращено в «Проблемы»'
   },{keepCard:true})
 }
 
@@ -480,7 +503,7 @@ function insert(tag,word) {
   const field=$('translation')
   if (saving) return
   const {selectionStart:a,selectionEnd:b}=field
-  const single=word??({k:'%k',line:'\n'})[tag]
+  const single=word??({k:'%k',nbsp:'\u00a0',line:'\n'})[tag]
   const open=single??'<'+tag+'>'
   const text=single??open+field.value.slice(a,b)+'</'+tag.split('=')[0]+'>'
   field.setRangeText(text,a,b,'end')
@@ -606,14 +629,25 @@ $('returnRow').onclick=$('returnItem').onclick=()=>guard(goBack)
 
 function filterDialog() {
   const opts=(name,label,values)=>'<label>'+label+'<select id="opt-'+name+'">'+options(values,filters[name])+'</select></label>'
+  function problemTypes(status) {
+    const q=query(), criteria={...filters,status,issue:''}
+    const counts=issueCounts(rows.filter(r=>r.flags.length && match(r,q,criteria)))
+    const types={'':'Любой'}
+    for(const [key,label] of Object.entries(messages)) types[key]=label+' · '+fmt(counts[key]??0)
+    return types
+  }
   modal('Фильтры и сортировка',
-    opts('status','Статус',{'':'Все статусы',...statuses})+
-    opts('issue','Причина проверки',{'':'Любая',...messages})+
+    (tab==='test'?'':opts('status','Статус',{'':'Все статусы',...statuses})+
+    opts('issue','Тип проблемы',problemTypes(filters.status)))+
     opts('order','Сортировка',{edits:'Сначала с правками',id:'По ID',alpha:'По оригиналу А–Я'}),
     'Применить',()=>{
-      for(const k of ['status','issue','order'])filters[k]=$('opt-'+k).value
+      for(const k of ['status','issue','order'])if($('opt-'+k))filters[k]=$('opt-'+k).value
       filter()
     },'Отмена')
+  if(tab!=='test') $('opt-status').onchange=()=>{
+    const issue=$('opt-issue')
+    issue.innerHTML=options(problemTypes($('opt-status').value),issue.value)
+  }
 }
 function reset() {
   filters={...defaults}
@@ -671,7 +705,7 @@ function build() {
     },'Отмена')
 }
 function help() {
-  const list=[['Поиск строки','/'],['Предыдущая и следующая','Alt + ↑ / ↓'],['Сохранить','Ctrl + S'],['Жирный шрифт','Ctrl + B'],['Курсив','Ctrl + I'],['Закрыть окно','Esc']]
+  const list=[['Поиск строки','/'],['Предыдущая и следующая','Alt + ↑ / ↓'],['Сохранить','Ctrl + S'],['Жирный шрифт','Ctrl + B'],['Курсив','Ctrl + I'],['Неразрывный пробел','Ctrl + Shift + Пробел'],['Закрыть окно','Esc']]
   modal('Горячие клавиши',list.map(([name,key])=>'<div class="line">'+name+'<kbd>'+key+'</kbd></div>').join('')+
     '<p>Статусы строк</p>'+Object.entries(statuses).map(([v,label])=>'<div class="line '+v+'"><span class="dot"></span><span>'+label+'</span><div class="spacer"></div></div>').join('')+
     '<p>Готовность учитывает оба вида утверждения. Нажми счётчик статуса, чтобы отфильтровать строки. Повторное нажатие снимает фильтр.</p>'+
@@ -770,7 +804,11 @@ $('prev').onclick=()=>select(results[results.indexOf(current)-1])
 $('next').onclick=()=>select(results[results.indexOf(current)+1])
 $('tabs').onclick=e=>{
   const btn=e.target.closest('[data-filter]')
-  if(btn) guard(()=>{tab=btn.dataset.filter;filter()})
+  if(btn) guard(()=>{
+    tab=btn.dataset.filter
+    if(tab==='test') filters.issue=filters.status=''
+    filter()
+  })
 }
 let lastQuery=''
 $('query').oninput=()=>{
@@ -796,6 +834,12 @@ $('problems').onclick=$('allowedList').onclick=e=>{
 $('termsFor').onclick=()=>$('related').hidden=!$('related').hidden
 $('related').onclick=e=>{if(e.target.dataset.term) insert('',e.target.dataset.term)}
 $('save').onclick=()=>write()
+$('approveTest').onclick=()=>{
+  if(saving||dirty()||translationQueue(current)!=='test')return
+  $('status').value='approved'
+  validate()
+  write()
+}
 $('approveRu').onclick=()=>{
   if(!data.supportsUnchanged)return toast('Перезапусти сервер редактора и обнови страницу, чтобы утверждать без правок.')
   $('status').value='unchanged'
@@ -831,8 +875,9 @@ document.addEventListener('keydown',e=>{
   if(!termMode && !catalogMode && e.altKey && ['ArrowDown','ArrowUp'].includes(key)){
     e.preventDefault(); $(key==='ArrowDown'?'next':'prev').click()
   }
-  if(e.ctrlKey && e.target===$('translation') && ['KeyB','KeyI'].includes(key)){
-    e.preventDefault();insert(key==='KeyB'?'b':'i')
+  if(e.ctrlKey && !e.altKey && e.target===$('translation')){
+    const tag=key==='Space' && e.shiftKey ? 'nbsp' : ({KeyB:'b',KeyI:'i'})[key]
+    if(tag){e.preventDefault();insert(tag)}
   }
   if(e.key==='/' && !e.target.matches('input,textarea,select')){
     e.preventDefault()

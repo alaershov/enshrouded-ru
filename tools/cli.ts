@@ -36,12 +36,12 @@ function report(data: Snapshot) {
     for (const flag of flags) counts[flag] = (counts[flag] ?? 0) + 1
   }
   save('data/review.json', {version:data.version, counts, findings})
-  console.log('На проверку:', findings.length, counts)
+  console.log('Проблемы официального перевода:', findings.length, counts)
 }
 
 function updateCatalog(game:string,data:Snapshot) {
-  const {scanned,links,items,perks,skills,quests,argumentInfo}=findLinks(game,data)
-  save('data/catalog.json',{...catalog(data,links,items,perks,skills,quests),argumentInfo})
+  const {scanned,links,items,perks,skills,quests,buffs,argumentInfo}=findLinks(game,data)
+  save('data/catalog.json',{...catalog(data,links,items,perks,skills,quests,buffs),argumentInfo})
   return {scanned,links}
 }
 

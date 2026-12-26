@@ -2,9 +2,21 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readTags, type ArgumentTable } from '../tools/archive.ts'
 import { argumentInfo, type Link } from '../tools/links.ts'
-import { argumentIssue, changeArgument, countSlots, missingArguments, sourceParts, validOrder } from '../editor/validation.js'
+import { translationQueue, argumentIssue, changeArgument, countSlots, missingArguments, sourceParts, validOrder, issues } from '../editor/validation.js'
 import { diffParts } from '../editor/diff.js'
 import { generate, selectEdits, type Edit } from '../tools/translation.ts'
+
+test('исправленная строка переходит из проблем в тест и после утверждения покидает обе очереди',()=>{
+  const en='%k damage for %k seconds'
+  const original=issues(en,'%k секунд урона за %k',{variableOrder:'Сверь урон и время.'})
+  assert.equal(translationQueue({status:'none',flags:original}),'review')
+  const flags=issues(en,'%k урона за %k секунд')
+  assert.equal(translationQueue({status:'test',flags}),'test')
+  for(const status of ['draft','approved','unchanged','none'])
+    assert.equal(translationQueue({status,flags}),null)
+  assert.equal(translationQueue({status:'test',flags:['sameTranslation']}),'review')
+  assert.equal(translationQueue({status:'stale',flags:['stale']}),'review')
+})
 
 test('arguments читаются по относительному смещению, сохраняют порядок, повторы и нулевой ID',()=>{
   const bytes=Buffer.alloc(64)
