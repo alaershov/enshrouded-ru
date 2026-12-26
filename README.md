@@ -8,11 +8,11 @@ Enshrouded RU — клиентский мод для Windows, который и�
 
 ## Установка
 
-Закрой игру. На странице [Releases](https://github.com/alaershov/enshrouded-ru/releases) выбери версию и скачай из **Assets** файл `enshrouded_rus-<версия>.zip`. Для первой беты это `enshrouded_rus-0.1.0-beta.1.zip` в выпуске с пометкой **Pre-release**. Архивы **Source code** содержат пустой шаблон мода.
-
-1. Установи [Kiln Launcher для Windows](https://frostdev.io/kiln/download). Открой лаунчер и установи Kiln в найденную папку Enshrouded.
-2. Перетащи скачанный ZIP в окно Kiln **без распаковки**. Добавь **Enshrouded RU** в активный профиль и включи мод.
-3. Нажми **Play** в Kiln. В главном меню игры открой **Моды** и проверь, что у **Enshrouded RU** стоит **On**.
+1. Закрой игру. Открой [Releases](https://github.com/alaershov/enshrouded-ru/releases) и выбери нужную версию. Беты отмечены **Pre-release**.
+2. В разделе **Assets** скачай `enshrouded_rus-<версия>.zip`. Для первой беты это `enshrouded_rus-0.1.0-beta.1.zip`. Архивы **Source code** для установки не подходят.
+3. Установи [Kiln Launcher для Windows](https://frostdev.io/kiln/download). Открой лаунчер и установи Kiln в найденную папку Enshrouded.
+4. Перетащи скачанный ZIP в окно Kiln **без распаковки**. Добавь **Enshrouded RU** в активный профиль и включи мод.
+5. Нажми **Play** в Kiln. В главном меню игры открой **Моды** и проверь, что у **Enshrouded RU** стоит **On**.
 
 ## Проверка
 
@@ -42,4 +42,4 @@ Enshrouded RU — клиентский мод для Windows, который и�
 
 Версия `0.1.0-beta.1` проверена на Windows с Kiln `0.2.0-dev.33.36` и сборкой игры SVN 1326332. Игра дошла до главного меню. В игровых ресурсах подтверждены все 40 изменений текста и одна правка порядка подстановок. В игровой мир при этой проверке не заходили.
 
-[Редактор переводов и сборка на Windows](DEVELOPMENT.md) · [Подготовка и публикация релиза](RELEASING.md)
+[Редактор переводов и сборка на Windows](DEVELOPMENT.md) · [Как выпустить версию на GitHub](RELEASING.md)
