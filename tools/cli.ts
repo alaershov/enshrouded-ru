@@ -10,6 +10,7 @@ import { classify } from './categories.ts'
 import { catalog } from './catalog.ts'
 import { reviewNotes } from './review.ts'
 import { buildRelease, prepareRelease } from './release.ts'
+import { correctionsMarkdown } from './corrections.ts'
 import { argumentIssue } from '../editor/validation.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -92,21 +93,34 @@ function main() {
       ? prepareRelease(inputs, extract(values.game ?? findGame(), true), tag)
       : JSON.parse(read('release.json'))
     const {lua, mod, edits, svn, beta} = buildRelease(inputs, release, tag)
+    const corrections = correctionsMarkdown(release, edits)
+    if (action === 'package' && (!existsSync(path('CORRECTIONS.md')) ||
+        read('CORRECTIONS.md').replaceAll('\r\n','\n') !== corrections))
+      throw new Error('Обнови CORRECTIONS.md командой node tools/cli.ts prepare ' + release.tag)
     console.log('SVN', svn, 'Правок:', edits.length)
     writeArchive(mod, lua, 'package')
-    if (action === 'prepare') save('release.json', release)
+    if (action === 'prepare') {
+      save('release.json', release)
+      writeFileSync(path('CORRECTIONS.md'), corrections)
+    }
     const notes = [
       'Клиентские исправления русского перевода Enshrouded для Windows.',
       '',
       (beta ? '**Бета-версия.** Включает правки на тестировании. ' : '') +
         'Правок в сборке — ' + edits.length + '. Исходные строки сверены с игрой SVN ' + svn + '.',
       '',
-      '1. Скачайте **' + mod.id + '-' + mod.version + '.zip** из Assets.',
-      '2. Закройте игру. Установите [EML 0.2.0](https://github.com/Brabb3l/kfc-parser/releases/tag/v0.2.0) рядом с enshrouded.exe (dbghelp.dll). Не заменяйте DLL другого загрузчика.',
-      '3. Распакуйте ZIP в папку игры. Проверьте путь `mods/enshrouded_rus/mod.json`.',
-      '4. Выберите русский язык текста в игре. На сервер устанавливать мод не нужно.',
+      '[Исправленные строки](https://github.com/alaershov/enshrouded-ru/blob/' + release.tag + '/CORRECTIONS.md)',
       '',
-      'Для удаления закройте игру, вынесите `mods/enshrouded_rus` за пределы mods и запустите игру с EML.',
+      '### Установка через Kiln',
+      '',
+      '1. Закройте игру и скачайте `' + mod.id + '-' + mod.version + '.zip` из **Assets**. На сервер мод устанавливать не нужно.',
+      '2. Установите [Kiln Launcher для Windows](https://frostdev.io/kiln/download). Откройте лаунчер и установите Kiln в папку Enshrouded.',
+      '3. Перетащите ZIP в окно Kiln **без распаковки** и включите **Enshrouded RU** в активном профиле.',
+      '4. Нажмите **Play**. Выберите **Settings → Game → Language → Russian**.',
+      '',
+      '**Проверка.** В главном меню откройте **Моды** и проверьте, что у **Enshrouded RU** стоит **On**. При первом применении мода в `kiln/logs/kiln.log` появится запись `[enshrouded_rus] applied=' + edits.length + ' skipped=0`.',
+      '',
+      '**Отключение.** Закройте игру, отключите мод в активном профиле и снова запустите игру через Kiln.',
       ''
     ]
     writeFileSync(path('dist', 'notes.md'), notes.join('\n'))

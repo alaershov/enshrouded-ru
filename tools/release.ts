@@ -8,7 +8,7 @@ type Inputs = {
   rows: TranslationRow[]
 }
 
-type Release = {
+export type Release = {
   tag: string, svn: string, sha256: string,
   arguments: { en: ArgumentTable, ru: ArgumentTable }
 }

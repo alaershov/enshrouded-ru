@@ -20,7 +20,7 @@ git push -u origin main
 ## Проверка и публикация
 
 1. В [Actions → Enshrouded RU](https://github.com/alaershov/enshrouded-ru/actions/workflows/release.yml) выбери **Run workflow** на ветке `main`. Вручную запускаются тесты и сборка без публикации. Если Actions отключены, включи их в настройках репозитория.
-2. Скачай артефакт `release-files`. Внутри лежат описание `notes.md` и ZIP для игроков. Установи внутренний ZIP по [инструкции](README.md#установка). Проверь запуск с EML, несколько исправлений в игре и удаление мода. Для первой беты ожидается `applied=41 skipped=0`. Например, найди «Брёвна» и «Призрачный оберег».
+2. Скачай артефакт `release-files`. Внутри лежат описание `notes.md` и ZIP для игроков. Сверь название ZIP и количество правок с `notes.md`. По [инструкции](README.md#установка) импортируй внутренний ZIP в Kiln без распаковки. Проверь статус **On**, журнал `kiln/logs/kiln.log`, несколько исправлений в игре и отключение мода. Для первой беты ожидается `applied=41 skipped=0`. Например, найди «Брёвна» и «Призрачный оберег».
 3. Убедись, что запускаешь команды из того же коммита, который проверил. **Отправка тега автоматически публикует версию.** Для первой беты выполни в корне проекта
 
 ```powershell
@@ -45,7 +45,7 @@ git push origin v0.1.0-beta.1
 $tag = 'v0.1.0-beta.2'
 node tools/cli.ts prepare $tag
 node --test test/*.test.ts
-git add mod/mod.json mod/src/mod.lua translations/ru.json release.json
+git add mod/mod.json mod/src/mod.lua translations/ru.json release.json CORRECTIONS.md
 git diff --cached --stat
 git commit -m "Подготовить $tag"
 git push
@@ -53,7 +53,9 @@ git push
 
 Команда `prepare` сверяет строки с установленной игрой и создаёт ZIP в `dist/`. В `release.json` записываются тег, SVN, аргументы подстановок и контрольная сумма манифеста и Lua с учётом SVN. Если игра установлена в другом месте, добавь `--game "путь к игре"`. После изменений в моде повтори подготовку и зафиксируй обновлённый файл.
 
-Команда `node tools/cli.ts package` воспроизводит сборку без игры и сверяет результат с `release.json`. Её использует GitHub. После проверки ZIP отправь тег отдельной командой.
+При каждой подготовке `prepare` заново создаёт [список исправленных строк](CORRECTIONS.md) из тех же правок, которые вошли в ZIP. Файл содержит полный список для выбранной версии. Редактировать его вручную не нужно. Включи его в коммит вместе с `release.json`. В описании релиза ссылка ведёт на список по тегу этой версии.
+
+Команда `node tools/cli.ts package` воспроизводит сборку без игры и проверяет `release.json` и `CORRECTIONS.md`. Если список устарел или отсутствует, повтори `prepare` и добавь обновлённый файл в коммит. Эту проверку выполняет и GitHub. После проверки ZIP отправь тег отдельной командой.
 
 ```powershell
 git tag -a $tag -m "Enshrouded RU $tag"
@@ -62,8 +64,8 @@ git push origin $tag
 
 ## Карточка мода на Nexus Mods
 
-В **Upload Mod** выбери **Enshrouded**. Пример названия — **Enshrouded RU – Russian Translation Fixes**. В начале описания укажи назначение и зависимость на английском.
+В **Upload Mod** выбери **Enshrouded**. Пример названия — **Enshrouded RU – Russian Translation Fixes**. В начале описания укажи назначение и способ установки на английском.
 
-> Client-side corrections to the official Russian translation of Enshrouded. Requires Enshrouded Mod Loader (EML) by Brabb3l. Install on the player's PC only.
+> Client-side corrections to the official Russian translation of Enshrouded. Install on the player's PC only. Drag the ZIP into Kiln Launcher without extracting it and enable Enshrouded RU in the active profile.
 
-Добавь по-русски примеры правок, 2–3 скриншота до и после, номер сборки игры, ссылку на [EML](https://github.com/Brabb3l/kfc-parser/releases/tag/v0.2.0), инструкцию из `dist/notes.md` и ссылку на [обратную связь](https://github.com/alaershov/enshrouded-ru/issues). Пометь тестовую версию как бету. При обновлении добавь новый файл на существующую страницу и перечисли изменения.
+Добавь по-русски примеры правок, 2–3 скриншота до и после, номер сборки игры, ссылку на [Kiln Launcher](https://frostdev.io/kiln/download), инструкцию из `dist/notes.md` и ссылку на [обратную связь](https://github.com/alaershov/enshrouded-ru/issues). Пометь тестовую версию как бету. При обновлении добавь новый файл на существующую страницу и перечисли изменения.
