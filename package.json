@@ -1,0 +1,12 @@
+{
+  "name": "enshrouded-rus",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "editor": "node tools/editor.ts",
+    "test": "node --test test/*.test.ts",
+    "build": "node tools/cli.ts build",
+    "extract": "node tools/cli.ts extract"
+  }
+}

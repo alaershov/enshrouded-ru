@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Enshrouded · Связи локализации</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f1;color:#182f32;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1260px;margin:auto;padding:32px 4vw}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.035em;margin:4px 0}
+small{color:#466660;letter-spacing:.06em;font-weight:600}
+p{margin:5px 0 20px}
+form,nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;color:inherit;background:white;border:1px solid #bdccc9;border-radius:7px;padding:9px 12px;max-width:100%}
+input{flex:1;min-width:min(100%,285px)}
+nav{margin:16px 0}nav span{margin-right:auto}
+button,summary{cursor:pointer}button:disabled{opacity:.4;cursor:default}
+button:enabled:hover,summary:hover{background:#edf4ed}
+details{background:white;border-bottom:1px solid #d9e3df}
+summary{display:grid;grid-template-columns:116px 1fr 1fr 19%;gap:14px;align-items:baseline;padding:14px;overflow-wrap:anywhere}
+summary::-webkit-details-marker{display:none}
+summary code{color:#316b63}
+summary code:before{content:'＋ ' }details[open] summary code:before{content:'− '}
+summary span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+details[open] summary span{display:block;white-space:pre-wrap}
+summary b{font-size:13px;color:#285f54}
+section{padding:10px 16px 18px;background:#e5eeea;overflow-wrap:anywhere}
+section div{padding:7px 0}section div+div{border-top:1px solid #c9d8d3}
+section code{display:block;font-size:14px}section button{font-size:13px;padding:2px 6px;margin:4px 4px 0 0}
+@media(max-width:750px){summary{grid-template-columns:1fr 1fr;gap:6px}summary span{grid-column:1/-1}summary b{grid-area:1/2;text-align:right}}
+</style>
+<main>
+<small id="version"></small>
+<h1>Связи локализации</h1>
+<p id="stats"></p>
+<form onsubmit="return false">
+<input type="search" id="q" aria-label="Поиск" placeholder="Текст, ID, путь, ресурс или Keenglish">
+<select id="cat" aria-label="Категория"><option value="">Все категории</option></select>
+<select id="mode" aria-label="Число категорий">
+<option value="">Все строки</option><option value="single">Одна категория</option>
+<option value="multiple">Несколько категорий</option><option value="uncertain">Связь без категории</option>
+<option value="unlinked">Без связей</option><option value="inferred">По Keenglish</option>
+<option value="unknown">Без категории</option></select>
+<button type="button" id="clear">Сбросить</button>
+</form>
+<nav><span id="count" aria-live="polite"></span><button id="prev">← Назад</button><button id="next">Вперёд →</button></nav>
+<p>Нажмите на строку, чтобы увидеть поля ресурсов. У предметов можно открыть другие строки того же объекта. Категории предложены автоматически.</p>
+<article id="list"></article>
+</main>
+<script type="application/json" id="source">__LINKS__</script>
+<script>
+const $=id=>document.getElementById(id)
+const {en,ru,keenglish={},version,entries,stats}=JSON.parse($('source').textContent)
+const fmt=n=>n.toLocaleString('ru')
+$('version').textContent='ENSHROUDED   /   SVN '+version.split('|')[0]
+$('stats').textContent=fmt(stats.total)+' строк · '+fmt(stats.linked)+' со связями · '+fmt(stats.multiple)+' с несколькими категориями · '+fmt(stats.unlinked)+' без связей'
+for(const [name,n] of Object.entries(stats.categories)) $('cat').add(new Option(name+' ('+fmt(n)+')',name))
+const items=new Map(), norm=s=>s.toLowerCase().replaceAll('ё','е')
+const rows=Object.entries(entries).map(([id,{categories,links}])=>{
+  const mode=!links.length?'unlinked':!categories.length?'uncertain':categories.length===1?'single':'multiple'
+  for(const l of links)if(l.path.startsWith('ItemInfo.')){
+    if(!items.has(l.resource)) items.set(l.resource,new Set())
+    items.get(l.resource).add(id)
+  }
+  const search=norm([id,en[id],ru[id],keenglish[id],...links.map(l=>[l.path,l.itemCategory,l.template,l.resource].join(' '))].join('\n'))
+  return {id,categories,links,mode,search}
+})
+const add=(el,tag,value='')=>{const n=document.createElement(tag);n.textContent=value;el.append(n);return n}
+let page=0, filtered=rows
+const limit=40
+function render(){
+  $('list').replaceChildren()
+  $('prev').disabled=page===0
+  $('next').disabled=(page+1)*limit>=filtered.length
+  $('count').textContent=filtered.length?fmt(page*limit+1)+'–'+fmt(Math.min(filtered.length,(page+1)*limit))+' из '+fmt(filtered.length):'Совпадений нет'
+  for(const {id,categories,links} of filtered.slice(page*limit,(page+1)*limit)){
+    const d=add($('list'),'details'), s=add(d,'summary')
+    add(s,'code',id);add(s,'span',en[id]);add(s,'span',ru[id])
+    add(s,'b',(categories.join(' · ')||'Без категории')+(!links.length&&categories.length?' · По Keenglish':''))
+    d.ontoggle=()=>{
+      if(!d.open||d.children.length>1)return
+      const box=add(d,'section')
+      if(keenglish[id]?.trim())add(box,'div','Keenglish · '+keenglish[id])
+      if(!links.length)add(box,'div','В проверенных полях нет ссылки на этот ID.')
+      for(const l of links){
+        const row=add(box,'div')
+        add(row,'code',l.path)
+        add(row,'span',[l.via.toUpperCase(),l.itemCategory,l.template,l.tutorial?'Обучение':'',l.resource].filter(Boolean).join(' · '))
+        if(!l.path.startsWith('ItemInfo.'))continue
+        const other=[...items.get(l.resource)].filter(x=>x!==id)
+        if(other.length)add(row,'br')
+        for(const key of other){
+          const button=add(row,'button',key+' · '+ru[key].slice(0,70))
+          button.onclick=()=>{reset(key);window.scrollTo(0,0)}
+        }
+      }
+    }
+  }
+}
+function filter(){
+  const q=norm($('q').value.trim()), c=$('cat').value, m=$('mode').value
+  filtered=rows.filter(r=>(!m||r.mode===m||m==='inferred'&&!r.links.length&&r.categories.length||m==='unknown'&&!r.categories.length)
+    &&(!c||r.categories.includes(c))&&(!q||r.search.includes(q)))
+  page=0;render()
+}
+function reset(q=''){$('q').value=q;$('mode').value=$('cat').value='';filter()}
+$('q').oninput=$('cat').onchange=$('mode').onchange=filter
+$('clear').onclick=()=>reset()
+$('prev').onclick=()=>{page--;render()}
+$('next').onclick=()=>{page++;render()}
+filter()
+</script>
+</html>

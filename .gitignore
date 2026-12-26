@@ -1,0 +1,7 @@
+.references/
+.tools/
+data/
+dist/
+*.log
+node_modules/
+translations/*.tmp

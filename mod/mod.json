@@ -1,0 +1,9 @@
+{
+  "id": "enshrouded_rus",
+  "name": "Enshrouded RU",
+  "version": "0.1.0",
+  "description": "Russian text corrections for Enshrouded",
+  "capabilities": ["patch"],
+  "dependencies": [],
+  "authors": []
+}

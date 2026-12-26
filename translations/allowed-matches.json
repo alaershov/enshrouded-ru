@@ -1,0 +1,68 @@
+[
+  {
+    "ids": [
+      2808286430,
+      3887220598
+    ],
+    "en": [
+      "grappling hook",
+      "the grappling hook"
+    ],
+    "ru": "крюк"
+  },
+  {
+    "ids": [
+      15653583,
+      4142360482
+    ],
+    "en": [
+      "the oasis",
+      "oasis"
+    ],
+    "ru": "оазис"
+  },
+  {
+    "ids": [
+      46957208,
+      2945910956
+    ],
+    "en": [
+      "clear",
+      "cleanse"
+    ],
+    "ru": "очистить"
+  },
+  {
+    "ids": [
+      1512933167,
+      2945910956
+    ],
+    "en": [
+      "clear",
+      "cleanse"
+    ],
+    "ru": "очистить"
+  },
+  {
+    "ids": [
+      163363601,
+      970872192
+    ],
+    "en": [
+      "beginning of the end",
+      "the beginning of the end"
+    ],
+    "ru": "начало конца"
+  },
+  {
+    "ids": [
+      163363601,
+      3963664755
+    ],
+    "en": [
+      "beginning of the end",
+      "the beginning of the end"
+    ],
+    "ru": "начало конца"
+  }
+]

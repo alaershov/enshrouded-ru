@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Переводы · Enshrouded RU</title>
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="/mark.svg" alt="">Enshrouded <b>RU</b></div>
+  <nav>
+    <button id="tTab" class="active"><i data-i="languages"></i>Переводы</button>
+    <button id="iTab"><i data-i="box"></i>Предметы</button>
+    <button id="pTab"><i data-i="spark"></i>Перки</button>
+    <button id="sTab"><i data-i="tree"></i>Навыки</button>
+    <button id="qTab"><i data-i="scroll"></i>Задания</button>
+    <button id="gTab"><i data-i="book"></i>Глоссарий</button>
+  </nav>
+  <div class="spacer"></div><span class="version"><span></span><span id="version">Локально</span></span>
+  <button id="help" class="icon" title="Горячие клавиши" aria-label="Горячие клавиши"><i data-i="keyboard"></i></button>
+  <button id="build" class="gold"><i data-i="box"></i>Собрать мод</button>
+</header>
+<section id="progress" aria-label="Прогресс перевода по всему словарю" hidden>
+  <div class="completion">
+    <div class="line"><b>Готово</b><span id="completed" aria-live="polite"></span><strong id="percent"></strong></div>
+    <progress id="completion" aria-label="Утверждено строк"></progress>
+  </div>
+  <div id="totals" role="group" aria-label="Фильтр по статусу"></div>
+</section>
+<main id="translations">
+  <aside>
+    <div class="asideTop">
+      <div class="line"><h1>Строки</h1><span id="count" class="count">…</span><div class="spacer"></div><button id="filters" class="icon" title="Фильтры и сортировка" aria-label="Фильтры и сортировка"><i data-i="sliders"></i></button></div>
+      <label class="search"><i data-i="search"></i><input type="search" placeholder="Текст, ID, путь, Keenglish" id="query" aria-label="Поиск по тексту, ID, пути ресурса или Keenglish"><kbd>/</kbd></label>
+      <div class="facets"><select id="filterCat" aria-label="Фильтр по категории"></select><select id="filterSub" aria-label="Фильтр по подкатегории"></select></div>
+      <div class="tabs" id="tabs">
+        <button class="active" data-filter="all">Все</button>
+        <button data-filter="edited">Правки <span id="edited"></span></button>
+        <button data-filter="review">На проверку <span id="review"></span></button>
+      </div>
+    </div>
+    <button id="resetFilters" hidden>Сбросить фильтры <i data-i="x"></i></button>
+    <div id="list" aria-label="Список строк"><p>Загрузка словаря…</p></div>
+    <div class="pagebar"><span id="range"></span><div class="spacer"></div><button class="icon" id="pagePrev" title="Предыдущая страница" aria-label="Предыдущая страница"><i data-i="left"></i></button><button class="icon" id="pageNext" title="Следующая страница" aria-label="Следующая страница"><i data-i="right"></i></button></div>
+  </aside>
+  <section id="workspace">
+    <button class="trail" id="returnRow" hidden></button>
+    <div id="empty" hidden><h2>Нет совпадений</h2><p>Измени запрос или сбрось фильтры.</p><button id="reset" class="secondary">Показать все строки</button></div>
+    <div id="detail" hidden>
+      <div class="meta line">
+        <button id="back" class="icon" aria-label="К списку"><i data-i="left"></i></button>
+        <button id="id" class="plain" title="Скопировать ID"><span></span><i data-i="copy"></i></button>
+        <div class="spacer"></div>
+        <span id="position"></span>
+        <button class="border icon" id="prev" aria-label="Предыдущая строка" title="Предыдущая строка (Alt + ↑)"><i data-i="up"></i></button>
+        <button class="border icon" id="next" aria-label="Следующая строка" title="Следующая строка (Alt + ↓)"><i data-i="down"></i></button>
+      </div>
+      <div class="classification"><button id="category" title="Изменить категорию"></button><button id="openItem" hidden></button><button id="openPerk" hidden></button><button id="openSkill" hidden></button><button id="openQuest" hidden></button></div>
+      <div id="stale" class="warning" hidden></div>
+      <details id="rowContext" open>
+        <summary>Контекст</summary>
+        <dl>
+          <dt>Keenglish</dt>
+          <dd id="keenglish" lang="en"></dd>
+          <dt>Ресурс</dt>
+          <dd>
+            <span id="resourcePath"></span>
+            <details id="otherPaths" hidden>
+              <summary></summary>
+              <div id="pathList"></div>
+            </details>
+          </dd>
+        </dl>
+      </details>
+      <div class="originals">
+        <div class="source">
+          <div class="line"><b class="lang">EN</b>Оригинал<button data-copy="en" class="icon" aria-label="Скопировать оригинал" title="Скопировать оригинал"><i data-i="copy"></i></button></div>
+          <div class="text" id="en" lang="en"></div>
+          <div class="arguments" id="enArgs"></div>
+        </div>
+        <div class="source preview" id="previewBlock" hidden>
+          <div class="line"><b class="lang">RU</b>Ваш перевод<button id="copyPreview" class="icon" aria-label="Скопировать свой перевод" title="Скопировать свой перевод"><i data-i="copy"></i></button>
+            <label class="diffToggle"><input type="checkbox" id="diff">Подсветить отличия</label>
+          </div>
+          <div class="text" id="preview"></div>
+          <div class="arguments" id="previewArgs"></div>
+        </div>
+        <div class="source">
+          <div class="line official"><b class="lang">RU</b>Официальный перевод<button data-copy="ru" class="icon" aria-label="Скопировать перевод" title="Скопировать перевод"><i data-i="copy"></i></button>
+            <button id="approveRu" hidden><i data-i="check"></i>Утвердить без правок</button>
+          </div>
+          <div class="text" id="ru"></div>
+          <div class="arguments" id="ruArgs"></div>
+        </div>
+      </div>
+      <div class="line editHead"><h2><i data-i="feather"></i>Ваш перевод</h2><div class="spacer"></div>
+        <label class="status"><span class="dot"></span><select id="status" aria-label="Статус"></select><i data-i="down"></i></label>
+      </div>
+      <div class="inputBox">
+        <div class="toolbar">
+          <button data-insert="b" title="Жирный (Ctrl + B)" aria-label="Жирный"><strong>B</strong></button>
+          <button data-insert="i" title="Курсив (Ctrl + I)" aria-label="Курсив"><em>I</em></button>
+          <span class="divider"></span>
+          <button data-insert="k" title="Переменная">%k</button>
+          <button data-insert="line" title="Перенос строки" aria-label="Перенос строки"><i data-i="return"></i></button>
+          <button id="tags" title="Вставить тег" aria-label="Вставить тег"><i data-i="code"></i></button>
+          <div class="spacer"></div>
+          <button id="useRu"><i data-i="import"></i>Взять из RU</button>
+        </div>
+        <textarea id="translation" lang="ru" placeholder="Введите свой перевод…" aria-label="Ваш перевод"></textarea>
+        <div class="bottomLine"><span id="changes"></span><span id="chars"></span></div>
+        <div id="orderPanel" hidden>
+          <div class="line">Порядок %k <span id="slotCount" aria-live="polite"></span><div class="spacer"></div>
+            <button id="orderEn" class="plain" title="Взять порядок аргументов из EN">Как в EN</button>
+            <button id="orderRu" class="plain" title="Вернуть официальный порядок аргументов">Как в RU</button>
+          </div>
+          <div id="slots"></div>
+          <div id="orderHint" aria-live="polite"></div>
+        </div>
+      </div>
+      <div id="problems" hidden></div>
+      <div class="line checks"><button id="validation" class="plain" aria-controls="passed" aria-expanded="false"><i data-i="shield"></i><span></span><i data-i="down"></i></button><div class="spacer"></div><button id="termsFor" class="plain" hidden></button></div>
+      <div id="passed" hidden></div><div id="related" hidden></div>
+      <details id="allowed" hidden><summary></summary><div id="allowedList"></div></details>
+      <div class="actions line">
+        <button class="plain" id="remove"><i data-i="trash"></i>Удалить правку</button>
+        <div class="spacer"></div>
+        <button class="secondary" id="undo">Отменить</button>
+        <button class="gold" id="save"><i data-i="save"></i>Сохранить <kbd>Ctrl S</kbd></button>
+      </div>
+      <section id="connections" hidden>
+        <div class="line"><h2>Связанные строки</h2><span class="count" id="siblingCount"></span></div>
+        <select id="context" aria-label="Связанный объект"></select>
+        <div id="siblings"></div>
+      </section>
+    </div>
+  </section>
+</main>
+<main id="items" hidden>
+  <aside>
+    <div class="asideTop">
+      <div class="line"><h1 id="catalogTitle"></h1><span id="itemCount" class="count"></span></div>
+      <label class="search"><i data-i="search"></i><input id="itemQuery" type="search" placeholder="Текст, ID, путь, Keenglish" aria-label="Поиск предметов"><kbd>/</kbd></label>
+      <div class="facets"><select id="inventory" aria-label="Тип предмета"></select><select id="itemState" aria-label="Правки предмета"><option value="">Все предметы</option><option value="edited">С правками</option><option value="review">На проверку</option><option value="empty">Без текста</option></select></div>
+    </div>
+    <div id="itemList"></div>
+    <div class="pagebar"><span id="itemRange"></span><div class="spacer"></div><button class="icon" id="itemPrev" aria-label="Предыдущая страница предметов"><i data-i="left"></i></button><button class="icon" id="itemNext" aria-label="Следующая страница предметов"><i data-i="right"></i></button></div>
+  </aside>
+  <section id="itemWorkspace">
+    <div class="itemWrap">
+      <button id="itemBack" class="plain"><i data-i="left"></i>К списку предметов</button>
+      <button class="trail" id="returnItem" hidden></button>
+      <div id="itemDetail"></div>
+    </div>
+  </section>
+</main>
+<section id="glossary" hidden>
+  <div class="glossWrap">
+    <div class="line"><h1>Глоссарий</h1><span class="count" id="termCount"></span><div class="spacer"></div><button class="gold" id="addTerm"><i data-i="plus"></i>Добавить термин</button></div>
+    <p>Подсказки для редактора. Изменение термина не заменяет текст в игре.</p>
+    <label class="search"><i data-i="search"></i><input type="search" id="termQuery" placeholder="Найти термин" aria-label="Найти термин"></label>
+    <div id="terms"></div>
+  </div>
+</section>
+<dialog id="modal"><div class="line"><h2 id="modalTitle"></h2><div class="spacer"></div><button class="icon" aria-label="Закрыть" id="close"><i data-i="x"></i></button></div>
+  <form id="form"><div id="modalBody"></div><div id="dialogError" role="alert"></div><div id="modalBtns"></div></form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

@@ -1,0 +1,840 @@
+import {argumentChoices,argumentIssue,argumentKey,changeArgument,countSlots,indexTranslationMatches,issues,
+  missingArguments,sameOrder,savedStatus,sourceParts,statuses,translationPair,translationProgress} from './validation.js'
+import {makeCatalog,catalogView,kinds,none,classifyRow,matchesCategory,norm,clean,indexSearch,matchesSearch,matchingPath} from './catalog.js'
+
+const $ = id => document.getElementById(id)
+const icons = {
+  languages:'M2 5h13M8 2v3M5 8c2 4 5 7 9 8M12 5c-1 5-4 10-10 13m11 3 4.5-12L22 21m-7-4h5',
+  book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
+  box:'m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5M7.5 4.5l9 5',
+  spark:'M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3ZM19 1v7m-3.5-3.5h7',
+  tree:'M12 2l3 3-3 3-3-3zM12 8v4m-7 4v-4h14v4M5 16l3 3-3 3-3-3zM19 16l3 3-3 3-3-3z',
+  scroll:'M5 3h13a3 3 0 0 1 3 3v2h-4M5 3a3 3 0 0 0-3 3v2h4M5 3q2 0 2 3v10m10 5H6a3 3 0 0 1-3-3v-2h11v2a3 3 0 0 0 6 0V8M10 8h4m-4 4h7',
+  keyboard:'M2 5h20v14H2ZM6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8',
+  sliders:'M3 6h4m4 0h10M3 12h10m4 0h4M3 18h5m4 0h9M7 4h4v4H7zm6 6h4v4h-4zm-5 6h4v4H8z',
+  search:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5',
+  up:'m6 15 6-6 6 6',down:'m6 9 6 6 6-6',left:'m15 6-6 6 6 6',right:'m9 6 6 6-6 6',x:'M6 6l12 12M6 18 18 6',
+  copy:'M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm5-4V3H4Q3 3 3 4v11h1',
+  tag:'M3 3h9l10 10-9 9L3 12ZM8 8h.4v.4H8Z',
+  feather:'M3 21 16 8m-9 9v-6l8-8q6-2 6 4l-1 3-3 3h-4l2 2-2 2Z',
+  return:'M20 5v10H4m5-5-5 5 5 5',code:'m7 6-5 6 5 6m10-12 5 6-5 6m-3-15-4 18',
+  import:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
+  shield:'m12 2 8 3v6q0 7-8 11-8-4-8-11V5Zm-4 10 3 3 5-6',
+  trash:'M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7',
+  save:'M3 3h14l4 4v14H3ZM7 3v6h9V3M7 21v-8h10v8',
+  plus:'M12 4v16M4 12h16',warning:'M12 3 2 21h20ZM12 9v5m0 3v.2',check:'m5 12 5 5L20 6'
+}
+const icon = name => '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[name]+'"/></svg>'
+document.querySelectorAll('[data-i]').forEach(el => el.outerHTML=icon(el.dataset.i))
+const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const fmt = value => value.toLocaleString('ru')
+const checks = {
+  variables:s=>(s.match(/%[a-zA-Z]|%%/g)??[]).join(' ')||'нет',
+  numbers:s=>(s.match(/\d+/g)??[]).join(', ')||'нет',
+  lines:s=>String(s.split('\n').length-1),
+  markup:'сверь теги с EN и проверь их вложенность',
+  text:'нужен непустой текст без повреждённых символов'
+}
+const messages = {
+  variables:'Переменные и %%',markup:'Разметка',numbers:'Числа',lines:'Переносы строк',text:'Текст',
+  variableOrder:'Порядок %k',meaning:'Смысл перевода',terminology:'Терминология',wording:'Русский язык',
+  sameTranslation:'Одинаковый перевод',missing:'Исходные строки',stale:'Изменения после обновления'
+}
+let catalog,viewer,translationMatches,catalogMode
+const trail=[]
+const options = (obj,selected) => Object.entries(obj).map(([id,v])=>'<option value="'+esc(id)+'" '+(selected===id?'selected':'')+'>'+esc(v)+'</option>').join('')
+let data, rows=[], current, results=[], terms=[], tab='all', termMode=false, page=0, saving=false
+let order=[], enOrder=[], ruOrder=[], diffParts
+const savedOrder=()=>current.edit?.argumentOrder??ruOrder
+const size=60
+const defaults={category:'',subcategory:'',status:'',issue:'',order:'edits'}
+let filters={...defaults}
+let timer
+function toast(message) {
+  clearTimeout(timer)
+  $('toast').textContent=message
+  $('toast').hidden=false
+  timer=setTimeout(()=>$('toast').hidden=true,4200)
+}
+async function api(url,payload) {
+  const r=await fetch('/api/'+url,payload?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}:{})
+  const json=await r.json()
+  if (!r.ok) throw Error(json.error)
+  return json
+}
+
+function modal(title,html,submit,action,cancel='',danger=false) {
+  $('modalTitle').textContent=title
+  $('modalBody').innerHTML=html
+  $('dialogError').textContent=''
+  $('modalBtns').innerHTML=(cancel?'<button type="button" class="secondary" id="cancel">'+esc(cancel)+'</button>':'')+
+    (submit?'<button class="'+(danger?'danger':'gold')+'">'+esc(submit)+'</button>':'')
+  if (cancel) $('cancel').onclick=()=>$('modal').close()
+  $('form').onsubmit=async e=>{
+    e.preventDefault()
+    if (!action || e.submitter?.disabled) return
+    const btn=e.submitter
+    if (btn) btn.disabled=true
+    try {
+      const keep=await action()
+      if (!keep) $('modal').close()
+    } catch(error) { $('dialogError').textContent=error.message }
+    finally { if(btn) btn.disabled=false }
+  }
+  $('modal').showModal()
+}
+$('close').onclick=()=>$('modal').close()
+const initialStatus=()=>current.edit?.status??(current.status==='unchanged'?'unchanged':'none')
+function dirty() {
+  if (!current || $('detail').hidden) return false
+  const edit=current.edit
+  return $('translation').value !== (edit?.translation ?? current.ru).replace(/\r\n?/g,'\n') ||
+    !sameOrder(order,savedOrder()) ||
+    $('status').value !== initialStatus()
+}
+function guard(action) {
+  if (saving) return
+  if (!dirty()) return action()
+  modal('Несохранённый перевод','<p>При переходе изменения этой строки будут потеряны.</p>','Не сохранять',()=>{
+    $('modal').close()
+    action()
+    return true
+  },'Остаться',true)
+}
+window.addEventListener('beforeunload',e=>{ if(dirty()||saving){e.preventDefault();e.returnValue=true} })
+
+function index(r) {
+  r.edit=r.saved?.status==='unchanged'?null:r.saved
+  r.status=savedStatus(data,r.id,r.saved)
+  r.notes=data.notes?.[r.id]??{}
+  r.stale=r.status==='stale'
+  r.flags=r.edit ? issues(r.en,r.edit.translation) : r.missing?['missing']:issues(r.en,r.ru,r.notes)
+  if (!r.missing && !r.flags.includes('variableOrder') && argumentIssue(data,r.id,r.edit?.argumentOrder))
+    r.flags.push('variableOrder')
+  if (r.stale) r.flags.push('stale')
+  if (r.missing && !r.flags.includes('missing')) r.flags.push('missing')
+  if (r.status==='unchanged') r.flags=[]
+  indexSearch(r,data)
+}
+const query=()=>norm($('query').value.trim())
+function match(r,q) {
+  if(!matchesSearch(r,q)) return false
+  if(tab==='edited'&&!r.edit || tab==='review'&&!r.flags.length) return false
+  if(!matchesCategory(r,filters.category,filters.subcategory)) return false
+  if(filters.status && filters.status!==r.status) return false
+  return !filters.issue || r.flags.includes(filters.issue)
+}
+function snippets(text,q,raw=false) {
+  const s=raw?text:clean(text)
+  const i=q?norm(s).indexOf(q):-1
+  if(i===-1)return esc(s.slice(0,120))
+  return (i>20?'…':'')+esc(s.slice(Math.max(i-20,0),i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length,i+q.length+80))
+}
+function contextSnippet(r,q) {
+  if(!q||r.search.includes(q))return ''
+  const at=matchingPath(r,q)
+  const label=at>=0?'Ресурс':'Keenglish'
+  const value=at>=0?r.paths[at]:r.keenglish
+  return '<small class="contextMatch">'+label+' · '+snippets(value,q,norm(value).includes(q))+'</small>'
+}
+function renderList() {
+  const q=query()
+  $('list').innerHTML=results.slice(page*size,(page+1)*size).map(r=>{
+    const status=r.status
+    const badge=status!=='none'?'<span class="dot '+status+'" title="'+statuses[status]+'" aria-label="'+statuses[status]+'"></span>':''
+    const flag=r.flags.length?'<span class="alert" title="'+r.flags.map(f=>messages[f]).join(', ')+'">'+icon('warning')+'</span>':''
+    return '<button class="row" data-id="'+r.id+'" aria-current="'+(r===current)+'"><strong>'+snippets(r.en||'ID '+r.id,q)+'</strong><small>'+snippets(r.edit?.translation||r.ru||'—',q)+'</small>'+contextSnippet(r,q)+'<span class="badges">'+badge+flag+'</span></button>'
+  }).join('')||'<p>Строки не найдены</p>'
+  $('range').textContent=results.length?fmt(page*size+1)+'–'+fmt(Math.min(results.length,(page+1)*size))+' из '+fmt(results.length):'0 строк'
+  $('pagePrev').disabled=page===0
+  $('pageNext').disabled=(page+1)*size>=results.length
+  $('list').scrollTop=0
+}
+function renderProgress(){
+  const {counts,done,total}=translationProgress(rows)
+  $('completed').textContent=fmt(done)+' из '+fmt(total)
+  $('percent').textContent=(total?done/total:0).toLocaleString('ru',{style:'percent',maximumFractionDigits:3})
+  $('completion').max=total||1
+  $('completion').value=done
+  for(const button of $('totals').children){
+    const status=button.dataset.status
+    button.hidden=status==='stale'&&!counts.stale&&filters.status!==status
+    button.querySelector('b').textContent=fmt(counts[status])
+    button.setAttribute('aria-pressed',String(filters.status===status))
+  }
+  $('progress').hidden=!!catalogMode||termMode
+}
+function filter(keep=false,preserveInput=false) {
+  facets()
+  lastQuery=$('query').value
+  const q=query()
+  results=rows.filter(r=>match(r,q))
+  if (filters.order==='edits') results.sort((a,b)=>Number(!!b.edit)-Number(!!a.edit))
+  if (filters.order==='alpha') results.sort((a,b)=>a.en.localeCompare(b.en,'en'))
+  if (filters.order==='id') results.sort((a,b)=>a.id-b.id)
+  if (q) {
+    const rank=r=>String(r.id)===q?0:[r.en,r.ru,r.edit?.translation||''].some(s=>norm(s)===q)?1:
+      r.pathSearch.includes(q)||norm(r.keenglish)===q?2:r.search.includes(q)?3:4
+    results.sort((a,b)=>rank(a)-rank(b))
+  }
+  if(!keep || !results.includes(current)) current=results[0]
+  page=Math.max(0,Math.floor(results.indexOf(current)/size))
+  $('count').textContent=fmt(rows.length)
+  $('edited').textContent=fmt(rows.filter(r=>r.edit).length)
+  $('review').textContent=fmt(rows.filter(r=>r.flags.length).length)
+  renderProgress()
+  $('resetFilters').hidden=Object.keys(defaults).every(k=>filters[k]===defaults[k])
+  document.querySelectorAll('[data-filter]').forEach(el=>el.classList.toggle('active',el.dataset.filter===tab))
+  renderList()
+  if(preserveInput&&current){
+    $('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})
+    $('position').textContent=fmt(results.indexOf(current)+1)+' из '+fmt(results.length)
+    $('prev').disabled=current===results[0]
+    $('next').disabled=current===results.at(-1)
+    showCategory()
+  }else show()
+}
+function select(r) {
+  if(!r || current===r) return
+  guard(()=>{
+    current=r
+    const newPage=Math.floor(results.indexOf(r)/size)
+    if(newPage!==page){page=newPage;renderList()}
+    show()
+  })
+}
+function showCategory(){
+  const label=current.manual?'Вручную':current.auto.length&&!current.paths.length?'По Keenglish':'Авто'
+  $('category').innerHTML=icon('tag')+'<span>'+esc(describe(current.tags))+'</span><small>'+label+'</small>'+icon('down')
+}
+function showSource(lang,parts=sourceParts(data,current.id,lang)) {
+  const args=new Map()
+  const field=$(lang)
+  const render=({text,token,letter,raw,label})=>{
+    if(!token)return esc(text)
+    if(!letter)return '<span class="token">'+esc(text)+'</span>'
+    const title=esc([label,raw].filter(Boolean).join(' · '))
+    const attr='data-arg="'+esc(letter)+'" title="'+title+'"'
+    args.set(letter,'<span class="arg" '+attr+'><b>'+esc(letter)+'</b>'+
+      (label?'<span>'+esc(label)+'</span>':'')+(raw?'<code>'+esc(raw)+'</code>':'')+'</span>')
+    return '<span class="token slot" '+attr+' aria-label="%k '+esc(letter)+' '+title+'">%k</span>'
+  }
+  field.innerHTML=parts.map(p=>p.changed?'<mark class="difference">'+render(p)+'</mark>':render(p)).join('')||'—'
+  const text=lang==='preview'?$('translation').value:current[lang]
+  field.parentElement.classList.toggle('long',args.size>0||text.length>68||text.includes('\n'))
+  $(lang+'Args').innerHTML=[...args.values()].join('')
+}
+function preview(text,original) {
+  const visible=!!current.edit||!original
+  $('previewBlock').hidden=!visible
+  let ru=sourceParts(data,current.id,'ru')
+  if(visible){
+    let mine=sourceParts(data,current.id,'ru',text,order)
+    if(diffParts&&$('diff').checked) [ru,mine]=diffParts(ru,mine)
+    showSource('preview',mine)
+  }
+  showSource('ru',ru)
+}
+try { $('diff').checked=localStorage.getItem('highlightDiff')==='true' } catch {}
+$('diff').onchange=()=>{
+  try { localStorage.setItem('highlightDiff',String($('diff').checked)) } catch {}
+  validate()
+}
+function showOrder() {
+  const choices=argumentChoices(data,current.id)
+  $('orderPanel').hidden=!data.supportsArgumentOrder||(!choices.size&&!order.length&&!countSlots(current.en))
+  if($('orderPanel').hidden)return
+  const available=new Map(enOrder.map(a=>[argumentKey(a),a]))
+  const labels=Object.fromEntries([...available.keys()].map(key=>{
+    const a=choices.get(key)
+    return [key,a.letter+' · '+(a.label||a.raw)]
+  }))
+  $('slots').innerHTML=enOrder.map((_,i)=>{
+    const key=order.length===enOrder.length?argumentKey(order[i]):''
+    const missing=available.has(key)?'':'<option selected disabled>Выбери аргумент EN</option>'
+    return '<label>'+(i+1)+'<select aria-label="Аргумент '+(i+1)+'" title="'+esc(labels[key]??key)+'">'+
+      missing+options(labels,key)+'</select></label>'
+  }).join('')
+  $('slots').querySelectorAll('select').forEach((select,i)=>{
+    select.onchange=()=>{
+      const arg=available.get(select.value)
+      setOrder(changeArgument(data,current.id,order,i,arg),i)
+    }
+  })
+}
+function setOrder(next,focusIndex) {
+  if(saving)return
+  order=next
+  showOrder()
+  if(focusIndex!==undefined) $('slots').querySelectorAll('select')[focusIndex].focus({preventScroll:true})
+  validate()
+}
+$('orderEn').onclick=()=>setOrder(enOrder)
+$('orderRu').onclick=()=>setOrder(ruOrder)
+function checkOrder(text,custom) {
+  if($('orderPanel').hidden)return true
+  $('orderEn').disabled=saving||!enOrder.length||sameOrder(order,enOrder)
+  $('orderRu').disabled=saving||sameOrder(order,ruOrder)
+  for(const select of $('slots').querySelectorAll('select')) select.disabled=saving
+  const count=countSlots(text), expected=countSlots(current.en)
+  const invalid=argumentIssue(data,current.id,custom?order:undefined)
+  const mismatch=count!==expected
+  $('slotCount').textContent=count+' из '+expected
+  $('slotCount').classList.toggle('bad',mismatch)
+  const hints=[]
+  if(mismatch) hints.push('Количество %k в переводе должно совпадать с EN.')
+  if(enOrder.length!==expected) hints.push('Проверь словарь аргументов EN и обнови данные игры.')
+  else if(order.length!==enOrder.length) hints.push('Число аргументов отличается от EN. Выбери «Как в EN» или задай первую привязку, остальные заполнятся по EN.')
+  else if(invalid) {
+    const choices=argumentChoices(data,current.id)
+    const letters=args=>args.map(a=>choices.get(argumentKey(a))?.letter??'?').join(', ')
+    hints.push('Не хватает '+letters(missingArguments(enOrder,order))+'. Лишние привязки — '+letters(missingArguments(order,enOrder))+'.')
+  }
+  $('orderHint').classList.toggle('bad',!!hints.length)
+  $('orderHint').textContent=hints.join(' ')||'Нумерация %k слева направо. Выбери занятый аргумент, чтобы поменять две позиции местами.'
+  return !invalid && (!mismatch||$('status').value==='draft')
+}
+const originals=document.querySelector('.originals')
+originals.addEventListener('pointerover',e=>{
+  const letter=e.target.closest('[data-arg]')?.dataset.arg
+  for(const el of originals.querySelectorAll('[data-arg]')) el.classList.toggle('paired',el.dataset.arg===letter)
+})
+originals.addEventListener('pointerleave',()=>{
+  for(const el of originals.querySelectorAll('.paired')) el.classList.remove('paired')
+})
+function showContext(row) {
+  const text=row.keenglish
+  const at=matchingPath(row,query())
+  const paths=at>0?[row.paths[at],...row.paths.toSpliced(at,1)]:row.paths
+  $('keenglish').textContent=text?.trim()?text:data.keenglish?'Нет текста':'Словарь не загружен'
+  $('keenglish').scrollTop=0
+  $('resourcePath').textContent=paths[0]??(data.catalog?.resourcePaths?'Связь не найдена':'Каталог не загружен')
+  const more=$('otherPaths')
+  more.hidden=paths.length<2
+  more.open=false
+  more.querySelector('summary').textContent='Ещё '+fmt(Math.max(0,paths.length-1))
+  $('pathList').textContent=paths.slice(1).join('\n')
+  $('pathList').scrollTop=0
+}
+
+function show() {
+  $('empty').hidden=!!current
+  $('detail').hidden=!current
+  if(!current) return
+  const at=results.indexOf(current)
+  $('list').querySelector('[aria-current=true]')?.setAttribute('aria-current','false')
+  const button=$('list').querySelector('[data-id="'+current.id+'"]')
+  button?.setAttribute('aria-current','true')
+  button?.scrollIntoView({block:'nearest'})
+  $('prev').disabled=at===0
+  $('next').disabled=at===results.length-1
+  $('position').textContent=fmt(at+1)+' из '+fmt(results.length)
+  $('id').querySelector('span').textContent='ID '+current.id
+  showCategory()
+  showContext(current)
+  viewer.connections(current,current.context)
+  $('status').value=initialStatus()
+  showSource('en')
+  enOrder=data.arguments?.en?.[current.id]??[]
+  ruOrder=data.arguments?.ru?.[current.id]??[]
+  order=savedOrder()
+  showOrder()
+  $('stale').hidden=!current.stale&&!current.missing
+  $('stale').textContent=current.missing?'Строки больше нет в игре. Можно удалить сохранённую запись.':
+    current.stale?(current.edit?'Игра обновилась. Проверь новые оригиналы выше поля перевода. Сохранение привяжет правку к ним.':
+      'Утверждение устарело. Проверь текст и порядок %k перед повторным утверждением.')+
+      '\nБыло EN — '+current.saved.source+'\nБыло RU — '+current.saved.original:''
+  $('translation').value=current.edit?.translation??current.ru
+  $('translation').rows=Math.min(14,Math.max(3,Math.ceil($('translation').value.length/75)+($('translation').value.match(/\n/g)||[]).length))
+  $('remove').hidden=!current.saved
+  const removeLabel=current.edit?'Удалить правку':'Снять утверждение'
+  $('remove').innerHTML=icon(current.edit?'trash':'x')+removeLabel
+  $('remove').title=removeLabel
+  $('passed').hidden=true
+  $('validation').setAttribute('aria-expanded','false')
+  $('allowed').open=false
+  $('related').hidden=true
+  related()
+  validate()
+  $('workspace').scrollTop=0
+}
+function renderMatches(matches,accepted=false){
+  if(!matches.length)return ''
+  const hint=!data.allowedMatches?'Перезапусти сервер редактора и обнови страницу, чтобы отмечать совпадения.':
+    dirty()?'Сохрани или отмени правку, чтобы изменить отметку.':''
+  return (accepted?'':'<div class="bad">'+icon('warning')+'Одинаковый перевод у разных оригиналов</div>')+
+    matches.map(r=>'<div class="matchLine"><button class="translationMatch" data-row="'+r.id+'"><code>ID '+r.id+'</code>'+
+      '<span lang="en">'+esc(r.en)+'</span>'+icon('right')+'</button>'+
+      '<button class="matchDecision" data-match="'+r.id+'" '+(saving||hint?'disabled':'')+'>'+
+      (accepted?'Вернуть на проверку':'Допустить')+'</button></div>').join('')+
+    (hint?'<small>'+hint+'</small>':'')
+}
+function renderChecks(text,original,flags,validOrder){
+  const matches=translationMatches(current,text)
+  const accepted=translationMatches(current,text,true)
+  const failed=[],passed=[]
+  for(const [key,check] of Object.entries(checks)){
+    if(flags.includes(key)){
+      const reason=typeof check==='string'?check:'EN — '+check(current.en)+' · RU — '+check(text)
+      failed.push('<div class="bad">'+icon('warning')+messages[key]+' · '+esc(reason)+'</div>')
+    }else passed.push('<div class="ok">'+icon('check')+messages[key]+'</div>')
+  }
+  for(const [key,note] of Object.entries(current.notes)){
+    const label='Официальный RU · '+esc(messages[key])+' — '+esc(note)
+    if(original) failed.push('<div class="bad">'+icon('warning')+label+'</div>')
+    else passed.push('<div>'+icon('book')+label+'</div>')
+  }
+  $('problems').hidden=!failed.length&&!matches.length
+  $('problems').innerHTML=failed.join('')+renderMatches(matches)
+  $('validation').hidden=!passed.length
+  $('validation').querySelector('span').textContent=(!original&&Object.keys(current.notes).length)?
+    'Пройденные проверки и замечания к оригиналу':failed.length||matches.length||current.stale||current.missing||!validOrder?
+    'Пройденные проверки · '+passed.length:'Проверка пройдена'
+  $('passed').innerHTML=passed.join('')
+  $('allowed').hidden=!accepted.length
+  $('allowed').querySelector('summary').textContent='Допустимые совпадения · '+accepted.length
+  $('allowedList').innerHTML=renderMatches(accepted,true)
+}
+function validate(){
+  const text=$('translation').value
+  const custom=!sameOrder(order,ruOrder)
+  const original=text===current.ru.replace(/\r\n?/g,'\n')&&!custom
+  const status=$('status')
+  status.querySelector('[value="unchanged"]').disabled=!original||current.missing||!data.supportsUnchanged
+  status.querySelector('[value="none"]').disabled=!original||!!current.saved
+  if(!original && ['none','unchanged'].includes(status.value)) status.value='draft'
+  if(original && !current.edit && status.value==='draft') status.value=initialStatus()
+  const approving=status.value==='unchanged'
+  const valid=checkOrder(text,custom)
+  const offset=$('translation').getBoundingClientRect().top
+  preview(text,original)
+  if(document.activeElement.closest('.inputBox')) $('workspace').scrollTop+=$('translation').getBoundingClientRect().top-offset
+  const flags=issues(current.en,text,original?current.notes:undefined)
+  const pending=dirty()||current.stale
+  const draft=status.value==='draft'
+  status.parentElement.className='status '+status.value
+  $('changes').textContent=dirty()?'Не сохранено':current.saved?'Сохранено':''
+  $('chars').textContent=fmt([...text].length)+' симв.'
+  renderChecks(text,original,flags,valid)
+  $('approveRu').hidden=!!current.edit||current.missing||current.status==='unchanged'||!original
+  $('approveRu').disabled=saving
+  $('save').disabled=saving||!pending||current.missing||(original?!approving:!valid||!!flags.length&&!draft)
+  $('undo').disabled=!dirty()||saving
+  $('remove').disabled=saving
+  $('save').title=approving?'Утвердить официальный перевод':original?'Выбери «Утверждено без правок»':!valid?'Проверь порядок %k':flags.length&&!draft?'Исправь замечания или выбери черновик':'Сохранить в translations/ru.json'
+}
+function related() {
+  if(!current)return
+  const matches=terms.filter(t=>norm(current.en).includes(norm(t.en)))
+  $('termsFor').hidden=!matches.length
+  $('termsFor').innerHTML=icon('book')+'Термины · '+matches.length+icon('down')
+  $('related').innerHTML=matches.map(t=>'<button data-term="'+esc(t.ru)+'">'+esc(t.en)+' → '+esc(t.ru)+'</button>').join('')
+}
+async function updateRow(action,{keepCard=false}={}) {
+  if(saving)return
+  saving=true
+  validate()
+  const inputs=['category','status','translation','query']
+  inputs.forEach(id=>$(id).disabled=true)
+  try{
+    const message=await action(current)
+    translationMatches=indexTranslationMatches(rows,data.allowedMatches)
+    const y=$('list').scrollTop, q=query()
+    const stays=match(current,q)
+    if(!stays){
+      const i=results.indexOf(current)
+      current=results.slice(i+1).find(r=>match(r,q))??results.slice(0,i).findLast(r=>match(r,q))
+    }
+    filter(true,keepCard&&stays)
+    $('list').scrollTop=y
+    $('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})
+    toast(message)
+  }catch(error){toast(error.message)}
+  finally {saving=false;inputs.forEach(id=>$(id).disabled=false);if(current)validate()}
+}
+function write(remove=false) {
+  if(!remove && $('save').disabled)return
+  return updateRow(async r=>{
+    const approval=$('status').value==='unchanged'
+    const removed=r.edit?'Правка удалена':'Утверждение снято'
+    const {row}=await api('edit',{version:data.version,id:r.id,before:r.saved??null,remove,
+      argumentOrder:sameOrder(order,ruOrder)?null:order,
+      translation:approval?r.ru:$('translation').value,status:$('status').value,category:r.edit?.category??'auto'})
+    r.saved=row
+    index(r)
+    classifyRow(r,data.overrides)
+    return remove?removed:approval?'Утверждено без правок':'Перевод сохранён'
+  })
+}
+function decideMatch(other,allow){
+  if(dirty())return
+  return updateRow(async r=>{
+    const pair=translationPair(r,other)
+    const result=await api('match',{version:data.version,pair,allow})
+    data.allowedMatches=result.allowedMatches
+    return allow?'Совпадение отмечено как допустимое':'Совпадение возвращено на проверку'
+  },{keepCard:true})
+}
+
+function insert(tag,word) {
+  const field=$('translation')
+  if (saving) return
+  const {selectionStart:a,selectionEnd:b}=field
+  const single=word??({k:'%k',line:'\n'})[tag]
+  const open=single??'<'+tag+'>'
+  const text=single??open+field.value.slice(a,b)+'</'+tag.split('=')[0]+'>'
+  field.setRangeText(text,a,b,'end')
+  field.focus()
+  if (single===undefined) field.setSelectionRange(a+open.length,b+open.length)
+  validate()
+}
+const taxonomy=new Map()
+const describe=pairs=>pairs.map(p=>p.filter(Boolean).join(' / ')).join(' · ')||none
+function updateTaxonomy(){
+  taxonomy.clear()
+  taxonomy.set(none,new Set())
+  for(const cat of catalog.baseCategories)taxonomy.set(cat,new Set())
+  for(const row of rows)for(const [cat,sub] of [...row.auto,...row.tags]){
+    if(!taxonomy.has(cat))taxonomy.set(cat,new Set())
+    if(sub)taxonomy.get(cat).add(sub)
+  }
+  for(const label of Object.values(catalog.inventory))taxonomy.get('Предметы')?.add(label)
+  if(!taxonomy.has(filters.category))filters.category=filters.subcategory=''
+  if(!taxonomy.get(filters.category)?.has(filters.subcategory))filters.subcategory=''
+}
+function choices(set,all,selected){
+  const sorted=[...(set??[])].sort((a,b)=>a.localeCompare(b,'ru'))
+  return options(Object.fromEntries([['',all],...sorted.map(c=>[c,c])]),selected)
+}
+function facets(){
+  $('filterCat').innerHTML=choices(taxonomy.keys(),'Все категории',filters.category)
+  const subs=taxonomy.get(filters.category)
+  $('filterSub').disabled=!subs?.size
+  $('filterSub').innerHTML=choices(subs,'Все подкатегории',filters.subcategory)
+}
+for(const [id,key] of [['filterCat','category'],['filterSub','subcategory']]){
+  $(id).onchange=()=>{
+    const next=$(id).value
+    $(id).value=filters[key]
+    guard(()=>{
+      filters[key]=next
+      if(key==='category')filters.subcategory=''
+      filter()
+    })
+  }
+}
+function categoryDialog(){
+  const r=current
+  modal('Категория строки','<p>Автоматически · '+esc(describe(r.auto))+'</p>'+
+    '<label>Категория<select id="manualCat">'+choices(taxonomy.keys(),'Определять автоматически',r.manual?r.tags[0][0]:'')+'</select></label>'+
+    '<label>Подкатегория<select id="manualSub"></select></label><p>Назначение сохраняется отдельно от перевода.</p>',
+    'Сохранить',async()=>{
+      const category=$('manualCat').value,subcategory=$('manualSub').value
+      const {value}=await api('category',{id:r.id,version:data.version,before:data.overrides[r.id]??null,category,subcategory})
+      data.overrides[r.id]=value
+      classifyRow(r,data.overrides)
+      updateTaxonomy()
+      if(!matchesCategory(r,filters.category,filters.subcategory))filters.category=filters.subcategory=''
+      filter(true,true)
+      toast(category?'Категория сохранена':'Включено автоматическое назначение')
+    },'Отмена')
+  const refresh=value=>{
+    const subs=taxonomy.get($('manualCat').value)
+    $('manualSub').innerHTML=choices(subs,'Автоматически',value)
+    $('manualSub').disabled=!subs?.size
+  }
+  $('manualCat').onchange=()=>refresh('')
+  refresh(data.overrides[r.id]?.subcategory)
+}
+function remember(){
+  if(catalogMode)trail.push({resource:viewer.state()})
+  else trail.push({row:current,filters:{...filters},query:$('query').value,tab,
+    scroll:$('workspace').scrollTop,list:$('list').scrollTop,context:current.context})
+  if(trail.length>50)trail.shift()
+}
+function showTrail(){
+  const previous=trail.at(-1)
+  for(const id of ['returnItem','returnRow']){
+    $(id).hidden=!previous
+    if(previous)$(id).innerHTML=icon('left')+esc(previous.resource?
+      'Назад '+kinds[previous.resource.kind].to.toLowerCase():'Назад к строке '+previous.row.id)
+  }
+}
+function goRow(row){
+  if(!row)return
+  guard(()=>{
+    remember()
+    switchMode(false)
+    $('translations').classList.add('opened')
+    filters={...defaults}
+    tab='all'
+    $('query').value=String(row.id)
+    const source=trail.at(-1)
+    row.context=source.resource?.selected??source.context
+    current=row
+    filter(true)
+  })
+}
+function goResource(item,focusId){
+  guard(()=>{
+    if(dirty())show()
+    if(trail.at(-1)?.resource?.selected===item)return goBack()
+    remember()
+    switchMode(false,item.kind,{selected:item,focusId})
+  })
+}
+function goBack(){
+  const state=trail.pop()
+  if(!state)return
+  if(state.resource){
+    if(dirty())show()
+    switchMode(false,state.resource.kind,state.resource)
+  }else{
+    switchMode(false)
+    filters=state.filters
+    tab=state.tab
+    $('query').value=state.query
+    current=state.row
+    current.context=state.context
+    $('translations').classList.add('opened')
+    filter(true)
+    $('workspace').scrollTop=state.scroll
+    $('list').scrollTop=state.list
+  }
+}
+$('returnRow').onclick=$('returnItem').onclick=()=>guard(goBack)
+
+function filterDialog() {
+  const opts=(name,label,values)=>'<label>'+label+'<select id="opt-'+name+'">'+options(values,filters[name])+'</select></label>'
+  modal('Фильтры и сортировка',
+    opts('status','Статус',{'':'Все статусы',...statuses})+
+    opts('issue','Причина проверки',{'':'Любая',...messages})+
+    opts('order','Сортировка',{edits:'Сначала с правками',id:'По ID',alpha:'По оригиналу А–Я'}),
+    'Применить',()=>{
+      for(const k of ['status','issue','order'])filters[k]=$('opt-'+k).value
+      filter()
+    },'Отмена')
+}
+function reset() {
+  filters={...defaults}
+  tab='all'
+  $('query').value=''
+  filter()
+}
+function build() {
+  if (dirty() || saving) return toast('Сначала сохрани или отмени изменения')
+  const count=status=>rows.filter(r=>r.edit?.status===status).length
+  modal('Собрать мод','<p>В архив войдут сохранённые правки. Черновики и метка [RU TEST] исключены. Установленные файлы игры останутся без изменений.</p>'+
+    '<label>Состав ZIP<select id="variant">'+options({test:'Тестовая · '+(count('test')+count('approved'))+' (на тесте и утверждённые)',release:'Релиз · '+count('approved')+' (только утверждённые)'},'test')+'</select></label>',
+    'Собрать ZIP',async()=>{
+      const variant=$('variant').value
+      const result=await api('build',{version:data.version,variant})
+      $('modalTitle').textContent='Мод собран'
+      $('modalBody').innerHTML='<p>Архив сохранён в папке проекта.</p><code>'+esc(result.archive)+'</code>'
+      $('modalBtns').innerHTML='<button class="gold" id="done" type="button">Готово</button>'
+      $('done').onclick=()=>$('modal').close()
+      $('dialogError').textContent=''
+      return true
+    },'Отмена')
+}
+function help() {
+  const list=[['Поиск строки','/'],['Предыдущая и следующая','Alt + ↑ / ↓'],['Сохранить','Ctrl + S'],['Жирный шрифт','Ctrl + B'],['Курсив','Ctrl + I'],['Закрыть окно','Esc']]
+  modal('Горячие клавиши',list.map(([name,key])=>'<div class="line">'+name+'<kbd>'+key+'</kbd></div>').join('')+
+    '<p>Статусы строк</p>'+Object.entries(statuses).map(([v,label])=>'<div class="line '+v+'"><span class="dot"></span><span>'+label+'</span><div class="spacer"></div></div>').join('')+
+    '<p>Готовность учитывает оба вида утверждения. Нажми счётчик статуса, чтобы отфильтровать строки. Повторное нажатие снимает фильтр.</p>'+
+    '<p>Треугольник отмечает расхождение с оригиналом. Такие строки требуют просмотра, но расхождение не всегда означает ошибку.</p>')
+}
+function switchMode(glossary,kind,selection) {
+  if(catalogMode)viewer.save()
+  termMode=glossary
+  catalogMode=kind
+  $('glossary').hidden=!glossary
+  $('items').hidden=!kind
+  $('translations').hidden=glossary||!!kind
+  $('progress').hidden=glossary||!!kind||!viewer
+  $('tTab').classList.toggle('active',!glossary&&!kind)
+  for(const [key,meta] of Object.entries(kinds))$(meta.tab).classList.toggle('active',kind===key)
+  $('gTab').classList.toggle('active',glossary)
+  showTrail()
+  if(glossary) renderTerms()
+  else if(kind) viewer.open(kind,selection)
+  else related()
+  document.title=document.querySelector('nav button.active').textContent+' · Enshrouded RU'
+}
+function renderTerms() {
+  $('termCount').textContent=fmt(terms.length)
+  const q=norm($('termQuery').value.trim())
+  const btn=(i,op,name,label)=>'<button type="button" class="icon" data-op="'+op+'" data-index="'+i+'" title="'+label+'" aria-label="'+label+'">'+icon(name)+'</button>'
+  $('terms').innerHTML=terms.map((t,i)=>({...t,i})).filter(t=>norm(t.en+' '+t.ru).includes(q))
+    .sort((a,b)=>a.en.localeCompare(b.en,'en')).map(t=>'<div class="term"><b>'+esc(t.en)+'</b><span>'+esc(t.ru)+'</span>'+
+      btn(t.i,'find','search','Найти строки')+btn(t.i,'edit','feather','Изменить термин')+btn(t.i,'remove','trash','Удалить термин')+'</div>').join('')||'<p>Нет терминов</p>'
+}
+function termDialog(before=null,remove=false) {
+  const fields='<label>Английский термин<input id="enTerm" maxlength="250" required value="'+esc(before?.en??'')+'"></label><label>Русский перевод<input id="ruTerm" maxlength="250" required value="'+esc(before?.ru??'')+'"></label>'
+  modal(remove?'Удалить термин?':before?'Изменить термин':'Добавить термин',
+    remove?'<p>'+esc(before.en)+' → '+esc(before.ru)+'</p>':fields,remove?'Удалить':'Сохранить',async()=>{
+      const result=await api('term',{before,remove,en:$('enTerm')?.value,ru:$('ruTerm')?.value})
+      terms=result.terms
+      renderTerms()
+      related()
+      toast(remove?'Термин удалён':'Термин сохранён')
+    },'Отмена',remove)
+}
+$('terms').onclick=e=>{
+  const b=e.target.closest('[data-op]')
+  if(!b)return
+  const term=terms[b.dataset.index]
+  if (b.dataset.op==='find') guard(()=>{
+    switchMode(false)
+    filters={...defaults}; tab='all'
+    $('query').value=term.en
+    $('translations').classList.remove('opened')
+    filter()
+  })
+  else termDialog(term,b.dataset.op==='remove')
+}
+$('termQuery').oninput=renderTerms
+$('addTerm').onclick=()=>termDialog()
+$('gTab').onclick=()=>switchMode(true)
+for(const [kind,meta] of Object.entries(kinds))$(meta.tab).onclick=()=>guard(()=>{
+  if(!viewer)return
+  if(catalogMode===kind){$('items').classList.remove('opened');return}
+  if(dirty())show()
+  if(trail.at(-1)?.resource?.kind===kind)return goBack()
+  trail.length=0
+  switchMode(false,kind)
+})
+$('tTab').onclick=()=>{
+  if(catalogMode&&trail.at(-1)?.row)return goBack()
+  switchMode(false)
+}
+$('build').onclick=build
+$('help').onclick=help
+$('filters').onclick=()=>guard(filterDialog)
+$('totals').onclick=e=>{
+  const button=e.target.closest('[data-status]')
+  if(!button)return
+  guard(()=>{
+    filters.status=filters.status===button.dataset.status?'':button.dataset.status
+    tab='all'
+    $('translations').classList.remove('opened')
+    filter()
+  })
+}
+$('resetFilters').onclick=()=>guard(()=>{filters={...defaults};filter()})
+$('reset').onclick=()=>guard(reset)
+$('list').onclick=e=>{
+  const b=e.target.closest('[data-id]')
+  if(!b)return
+  select(results.find(r=>r.id===Number(b.dataset.id)))
+  $('translations').classList.add('opened')
+}
+$('back').onclick=()=>$('translations').classList.remove('opened')
+$('pagePrev').onclick=()=>select(results[(page-1)*size])
+$('pageNext').onclick=()=>select(results[(page+1)*size])
+$('prev').onclick=()=>select(results[results.indexOf(current)-1])
+$('next').onclick=()=>select(results[results.indexOf(current)+1])
+$('tabs').onclick=e=>{
+  const btn=e.target.closest('[data-filter]')
+  if(btn) guard(()=>{tab=btn.dataset.filter;filter()})
+}
+let lastQuery=''
+$('query').oninput=()=>{
+  if(dirty()) {
+    const next=$('query').value
+    $('query').value=lastQuery
+    guard(()=>{ $('query').value=next;lastQuery=next;filter();$('query').focus() })
+  } else {lastQuery=$('query').value;filter()}
+}
+$('translation').oninput=validate
+$('category').onclick=()=>{if(!saving&&!current.missing)categoryDialog()}
+$('status').onchange=validate
+$('validation').onclick=()=>{
+  $('passed').hidden=!$('passed').hidden
+  $('validation').setAttribute('aria-expanded',String(!$('passed').hidden))
+}
+$('problems').onclick=$('allowedList').onclick=e=>{
+  const button=e.target.closest('button')
+  if(!button)return
+  if(button.dataset.row)goRow(catalog.byId.get(Number(button.dataset.row)))
+  else if(button.dataset.match)decideMatch(catalog.byId.get(Number(button.dataset.match)),e.currentTarget===$('problems'))
+}
+$('termsFor').onclick=()=>$('related').hidden=!$('related').hidden
+$('related').onclick=e=>{if(e.target.dataset.term) insert('',e.target.dataset.term)}
+$('save').onclick=()=>write()
+$('approveRu').onclick=()=>{
+  if(!data.supportsUnchanged)return toast('Перезапусти сервер редактора и обнови страницу, чтобы утверждать без правок.')
+  $('status').value='unchanged'
+  validate()
+  write()
+}
+$('undo').onclick=show
+$('remove').onclick=()=>current.edit?
+  modal('Удалить правку?','<p>Для ID '+current.id+' останется официальный перевод. Изменение попадёт в следующую сборку.</p>','Удалить',()=>write(true),'Отмена',true):
+  modal('Снять утверждение?','<p>Строка '+current.id+' вернётся в список без статуса.</p>','Снять',()=>write(true),'Отмена',true)
+$('useRu').onclick=()=>{if(!saving){$('translation').value=current.ru;$('translation').focus();setOrder(ruOrder)}}
+document.querySelectorAll('[data-insert]').forEach(b=>b.onclick=()=>insert(b.dataset.insert))
+$('tags').onclick=()=>{
+  const tags=[...new Set([...(current.en.match(/<[^/<>][^<>]*>/g)??[]),'<b>','<i>','<location>','<npc>','<keyitem>','<craftingstation>','<lorename>'])]
+  modal('Вставить тег',tags.map((s,i)=>'<button type="button" class="tagBtn" data-n="'+i+'">'+esc(s)+'</button>').join(''))
+  document.querySelectorAll('.tagBtn').forEach(b=>b.onclick=()=>{
+    const tag=tags[b.dataset.n]
+    $('modal').close()
+    insert(tag.slice(1,-1),/^<(img |u\+)/.test(tag)?tag:undefined)
+  })
+}
+async function copy(value) {
+  try{await navigator.clipboard.writeText(value);toast('Скопировано')}
+  catch{toast('Буфер обмена недоступен')}
+}
+$('id').onclick=()=>copy(String(current.id))
+$('copyPreview').onclick=()=>copy($('translation').value)
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copy(current[b.dataset.copy]))
+document.addEventListener('keydown',e=>{
+  if ($('modal').open || !data) return
+  const key=e.code
+  if(e.ctrlKey && key==='KeyS'){e.preventDefault();if(current&&!termMode&&!catalogMode)write();return}
+  if(!termMode && !catalogMode && e.altKey && ['ArrowDown','ArrowUp'].includes(key)){
+    e.preventDefault(); $(key==='ArrowDown'?'next':'prev').click()
+  }
+  if(e.ctrlKey && e.target===$('translation') && ['KeyB','KeyI'].includes(key)){
+    e.preventDefault();insert(key==='KeyB'?'b':'i')
+  }
+  if(e.key==='/' && !e.target.matches('input,textarea,select')){
+    e.preventDefault()
+    $('translations').classList.remove('opened')
+    $('items').classList.remove('opened')
+    $(termMode?'termQuery':catalogMode?'itemQuery':'query').focus()
+  }
+})
+async function start() {
+  data=await api('data')
+  // Servers started before the update cannot save custom argument orders.
+  if(data.supportsArgumentOrder) {
+    diffParts=(await import('./diff.js')).diffParts
+  } else {
+    $('diff').parentElement.hidden=true
+    toast('Для изменения порядка %k и подсветки отличий перезапусти сервер редактора и обнови страницу.')
+  }
+  terms=data.terms
+  const {stale,...selectable}=statuses
+  $('status').innerHTML=options(selectable)
+  $('totals').innerHTML=Object.entries(statuses).map(([status,label])=>
+    '<button class="'+status+'" data-status="'+status+'"><span class="dot"></span>'+label+' <b></b></button>').join('')
+  const saved=new Map(data.rows.map(row=>[row.id,row]))
+  const edits=data.rows.filter(r=>r.status!=='unchanged').map(r=>r.id)
+  const ids=new Set([...edits,...Object.keys(data.en).map(Number),...Object.keys(data.ru).map(Number),...saved.keys()])
+  rows=Array.from(ids,id=>{
+    const row={id, en:data.en[id]??'',ru:data.ru[id]??'',saved:saved.get(id),missing:data.en[id]==null||data.ru[id]==null}
+    index(row)
+    return row
+  })
+  translationMatches=indexTranslationMatches(rows,data.allowedMatches)
+  $('version').textContent='Сборка '+data.version.split('|')[0]
+  catalog=makeCatalog(data,rows)
+  viewer=catalogView(catalog,{$,esc,icon,fmt,options,statuses,goRow,goResource})
+  updateTaxonomy()
+  if(!data.catalog?.resourcePaths||!data.keenglish)toast('Для обновления контекста выполни node tools/cli.ts extract.')
+  filter()
+}
+start().catch(error=>{$('list').textContent=error.message;toast(error.message)})

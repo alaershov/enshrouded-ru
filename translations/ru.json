@@ -1,0 +1,628 @@
+[
+  {
+    "id": 1425447622,
+    "source": "Wood Logs",
+    "original": "Бревна",
+    "translation": "Брёвна",
+    "category": "items",
+    "status": "test"
+  },
+  {
+    "id": 2514906880,
+    "source": "Ghostly Ward",
+    "original": "Призрачный жезл",
+    "translation": "Призрачный оберег",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3984095609,
+    "source": "Spectral Ward",
+    "original": "Призрачный оберег",
+    "translation": "Фантомный оберег",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4245854444,
+    "source": "Fire Resistance",
+    "original": "Огнестойкость",
+    "translation": "Сопротивление огню",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2466727648,
+    "source": "Transcendental Ward",
+    "original": "Мистический оберег",
+    "translation": "Запредельный оберег",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 723135905,
+    "source": "Wand",
+    "original": "Палочка",
+    "translation": "Жезл",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3217735775,
+    "source": "Cosmetic",
+    "original": "Спецпредметы",
+    "translation": "Наряды",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3698888758,
+    "source": "Cosmetic",
+    "original": "Спецпредметы",
+    "translation": "Наряды",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 104875176,
+    "source": "Cosmetic Hats",
+    "original": "Спецшляпы",
+    "translation": "Головные уборы",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 111008723,
+    "source": "Finding The Cosmetic Winterly Set",
+    "original": "Поиск зимнего комплекта",
+    "translation": "Поиск зимнего наряда",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 253872839,
+    "source": "The Cosmetic Hunter Outfit",
+    "original": "Спецодежда охотника",
+    "translation": "Наряд охотника",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 643300679,
+    "source": "Upper Body Cosmetic",
+    "original": "Спецпредмет: верхняя часть тела",
+    "translation": "Наряд: торс",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1860725233,
+    "source": "Arm Cosmetic",
+    "original": "Спецпредмет: руки",
+    "translation": "Наряд: руки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2221958356,
+    "source": "Head Cosmetic",
+    "original": "Спецпредмет: голова",
+    "translation": "Наряд: голова",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2615459346,
+    "source": "<img vanity> Cosmetics",
+    "original": "<img vanity> Спецпредметы",
+    "translation": "<img vanity> Наряды",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2796807827,
+    "source": "Lower Body Cosmetic",
+    "original": "Спецпредмет: нижняя часть тела",
+    "translation": "Наряд: ноги",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2847193869,
+    "source": "Used for cosmetic purposes only",
+    "original": "Только для персонализации",
+    "translation": "Только для изменения внешнего вида",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3720269682,
+    "source": "Foot Cosmetic",
+    "original": "Спецпредмет: обувь",
+    "translation": "Наряд: ступни",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 52545612,
+    "source": "Defeating an enemy at night has a %k chance to spawn a Lunar Orb. Collecting a Lunar Orb grants %k Health and %k Mana as well as a special food buff that grants %k max Health, %k max Mana, %k max Stamina and %k melee damage for %k.",
+    "original": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k ед. здоровья и %k ед. маны. Также на %k с. максимальный запас здоровья увеличится на %k ед., максимальный запас маны – на %k ед., максимальный запас выносливости – на %k, а урон в ближнем бою – на %k ед.",
+    "translation": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k ед. здоровья и %k ед. маны. Также на %k с. максимальный запас здоровья увеличится на %k ед., максимальный запас маны – на %k ед., максимальный запас выносливости – на %k, а урон в ближнем бою – на %k ед.",
+    "category": "auto",
+    "status": "test",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 3873308466
+      },
+      {
+        "type": 2,
+        "id": 2433146344
+      },
+      {
+        "type": 2,
+        "id": 3818255048
+      },
+      {
+        "type": 2,
+        "id": 3384989681
+      },
+      {
+        "type": 2,
+        "id": 1986484213
+      },
+      {
+        "type": 2,
+        "id": 3817825337
+      },
+      {
+        "type": 2,
+        "id": 893974534
+      },
+      {
+        "type": 2,
+        "id": 2508806332
+      }
+    ]
+  },
+  {
+    "id": 1305053940,
+    "source": "Gold Fell Critter Queen Trophy",
+    "original": "Золотой трофей алой королевы особей павших",
+    "translation": "Золотой трофей королевы особей павших",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2667052593,
+    "source": "Tiny Backpack",
+    "original": "Маленький заплечный мешок",
+    "translation": "Крошечный заплечный мешок",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2543687365,
+    "source": "An extension to your backpack that enlarges your inventory by four rows.",
+    "original": "Позволяет увеличить вместительность заплечного мешка на четыре ряда.",
+    "translation": "Увеличивает вместительность заплечного мешка на четыре ряда.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1189563819,
+    "source": "An extension to your backpack that enlarges your inventory by three rows.",
+    "original": "Позволяет увеличить вместительность заплечного мешка на три ряда.",
+    "translation": "Увеличивает вместительность заплечного мешка на три ряда.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3868154543,
+    "source": "An extension to your backpack that enlarges your inventory by two rows.",
+    "original": "Позволяет увеличить вместительность заплечного мешка на два ряда.",
+    "translation": "Увеличивает вместительность заплечного мешка на два ряда.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3919801355,
+    "source": "An extension to your backpack that enlarges your inventory by one row.",
+    "original": "Позволяет увеличить вместительность заплечного мешка на один ряд.",
+    "translation": "Увеличивает вместительность заплечного мешка на один ряд.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1532346137,
+    "source": "<craftingstation>Forge</craftingstation>",
+    "original": "Кузница",
+    "translation": "<craftingstation>Кузница</craftingstation>",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1510940570,
+    "source": "Wand Special",
+    "original": "Жезл: особ. способность",
+    "translation": "Особый приём жезла",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3298081679,
+    "source": "Axe",
+    "original": "Каменный топор лесоруба",
+    "translation": "Топор",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 912389721,
+    "source": "Scrappy Axe",
+    "original": "Грубый топор лесоруба",
+    "translation": "Грубый топор",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2370446978,
+    "source": "Bronze Axe",
+    "original": "Бронзовый топор лесоруба",
+    "translation": "Бронзовый топор",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 972566172,
+    "source": "Copper Axe",
+    "original": "Медный топор лесоруба",
+    "translation": "Медный топор",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3252673239,
+    "source": "Iron Axe",
+    "original": "Железный топор лесоруба",
+    "translation": "Железный топор",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 648650658,
+    "source": "Pickaxe",
+    "original": "Каменная кирка",
+    "translation": "Кирка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 20501193,
+    "source": "Vukah Outpost",
+    "original": "Лагерь вука",
+    "translation": "Аванпост вука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 371782285,
+    "source": "A burning hot, meaty stew. Increases your resistance against extreme cold and improves your health and health regeneration.",
+    "original": "Обжигающе горячее мясное рагу, позволяющее увеличить сопротивление холоду и запас здоровья, а также восполнить ОЗ.",
+    "translation": "Обжигающе горячее мясное рагу, позволяющее увеличить сопротивление холоду, запас здоровья и скорость его восстановления.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1986158167,
+    "source": "Increases Physical Resistance. ",
+    "original": "Физическое сопротивление уменьшается.",
+    "translation": "Увеличивает физическое сопротивление.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2612244293,
+    "source": "Please enter in the following format: [IPv4-Address]:[Query-Port] or [Domain]",
+    "original": "Введите IPv4-адрес + порт или домен",
+    "translation": "Введите адрес в формате [IPv4-адрес]:[порт] или [домен]",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2679233870,
+    "source": "Halt & refund",
+    "original": "Материалы для остановки и возврата",
+    "translation": "Остановить и вернуть материалы",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 4246576943,
+    "source": "Open Ranger Weapon Chest",
+    "original": "Открыть сундук с доспехами следопыта",
+    "translation": "Открыть сундук с оружием следопыта",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 861039262,
+    "source": "Open Ranger Armor Chest",
+    "original": "Открыть сундук с оружием следопыта",
+    "translation": "Открыть сундук с бронёй следопыта",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2497929223,
+    "source": "A <b>Grappling Hook</b> is vital for exploration. It can be used to swing across chasms or reach elevated locations. Look for Grappling Hook Pull Anchors in the world once you have crafted your Grappling Hook to use it.\n\nYou can craft the Grappling Hook at a <b><craftingstation>Workbench</craftingstation></b>. The Grappling Hook is needed to climb the Ancient Spire!",
+    "original": "Для разведки жизненно необходим <b>крюк</b>. С его помощью можно перемахнуть через пропасть или добраться до возвышенности. После создания крюка ищите в мире точки подъема, чтобы использовать его.\n\nВы можете изготовить крюк на <b>верстаке</b>. Крюк нужен для того, чтобы забраться на древний шпиль!",
+    "translation": "Для разведки жизненно необходим <b>крюк</b>. С его помощью можно перемахнуть через пропасть или добраться до возвышенности. После создания крюка ищите в мире точки подъема, чтобы использовать его.\n\nВы можете изготовить крюк на <b><craftingstation>верстаке</craftingstation></b>. Крюк нужен для того, чтобы забраться на древний шпиль!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 540212036,
+    "source": "Flame Altar",
+    "original": "Алтарь Пламени",
+    "status": "unchanged"
+  },
+  {
+    "id": 3073046300,
+    "source": "Strengthen the Flame",
+    "original": "Усилить пламя",
+    "translation": "Усилить Пламя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 146897323,
+    "source": "Building Area",
+    "original": "Область строительства",
+    "status": "unchanged"
+  },
+  {
+    "id": 3457866933,
+    "source": "Attack Speed",
+    "original": "Скорость атаки",
+    "status": "unchanged"
+  },
+  {
+    "id": 1748353866,
+    "source": "Mana Regeneration",
+    "original": "Восстановление маны",
+    "status": "unchanged"
+  },
+  {
+    "id": 2317109482,
+    "source": "This wand practically vibrates with warmth and destructive energy. It becomes restless and twitchy when dormant for too long.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Этот жезл источает тепло и разрушительную энергию. Если надолго оставить его в покое, он начнет «вздрагивать» сам по себе.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Этот жезл источает тепло и разрушительную энергию. Беспокойно дрожит, если долго остаётся без дела.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1485730355,
+    "source": "Increases your <b>Fire Resistance</b> by <b>%k</b>, which reduces the amount of <b>Fire</b> damage received. ",
+    "original": "<b>Сопротивление огню</b> увеличивается на <b>%k</b>, и получаемый урон от <b>огня</b> снижается.",
+    "translation": "<b>Сопротивление огню</b> увеличивается на <b>%k</b>, что снижает получаемый урон от <b>огня</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 218758,
+    "source": "Fire Resistance",
+    "original": "Сопротивление огню",
+    "status": "unchanged"
+  },
+  {
+    "id": 1528369841,
+    "source": "<b>%k</b> Resistance per level",
+    "original": "<b>%k</b> сопротивления за уровень",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 2259947478,
+    "source": "Spark",
+    "original": "Искра",
+    "status": "unchanged"
+  },
+  {
+    "id": 3987333697,
+    "source": "Allows you to revive yourself at the Flame Altar.",
+    "original": "Позволяет возрождаться у алтаря Пламени.",
+    "status": "unchanged"
+  },
+  {
+    "id": 514772092,
+    "source": "The base duration for the Rested buff is increased by <b>%k</b> minutes.\n\n<b>Rested</b>\nThe Rested buff increases your Stamina Maximum and Regeneration significantly.\n\nIt requires <b>shelter, sitting or sleeping,</b> as well as <b>warmth</b> from a heat source.\n\nThe buff can be refreshed <b>anywhere.</b>\n\nSurrounding comfort items further increase its duration.",
+    "original": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость ее восстановления.\n\nДля его получения требуется <b>посидеть или поспать в убежище</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия позволят дополнительно продлить действие эффекта.",
+    "translation": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость ее восстановления.\n\nДля его получения требуется <b>находиться в убежище, посидеть или поспать</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия увеличивают длительность эффекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3479465379,
+    "source": "Wand Mastery",
+    "original": "Мастер жезлов",
+    "status": "unchanged"
+  },
+  {
+    "id": 605842036,
+    "source": "Wand damage is increased by <b>%k</b>.",
+    "original": "Урон, наносимый жезлами, увеличивается на <b>%k</b>.",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 1466091116,
+    "source": "Eternal Spark",
+    "original": "Вечная искра",
+    "status": "unchanged"
+  },
+  {
+    "id": 2418135834,
+    "source": "Dealing damage with Wand projectiles has a <b>%k</b> chance to restore <b>1</b> durability to that weapon. ",
+    "original": "При нанесении урона снарядами жезлов с вероятностью <b>%k</b> восстанавливается <b>1</b> ед. прочности оружия.",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      }
+    ]
+  },
+  {
+    "id": 1164059941,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      }
+    ]
+  },
+  {
+    "id": 1492387235,
+    "source": "Wizard",
+    "original": "Волшебник",
+    "status": "unchanged"
+  },
+  {
+    "id": 274759538,
+    "source": "Critical Strike chance with Wands and Staves is increased by <b>%k</b>.",
+    "original": "Вероятность критического удара при использовании жезлов и посохов увеличивается на <b>%k</b>.",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 2253906018,
+    "source": "<b>%k</b> Critical Strike chance per level",
+    "original": "<b>%k</b> вероятности критического удара за уровень",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 3430180887,
+    "source": "Merciless Attack",
+    "original": "Жестокая атака",
+    "translation": "Беспощадная атака",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 795770250,
+    "source": "Sudden Slaughter",
+    "original": "Беспощадная атака",
+    "translation": "Беспощадная резня",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 3838659445,
+    "source": "Perform a <b>Merciless Attack</b> by pressing <b>%k</b> to deal <b>%k</b> damage to an <b>overpowered</b> enemy. \n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks. \n\nWands, Staves and Bows cannot perform Merciless Attacks.",
+    "original": "С помощью <b>%k</b> можно провести <b>жестокую атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.\n\n\nЖестокие атаки недоступны при использовании жезлов, посохов и луков.",
+    "translation": "С помощью <b>%k</b> можно провести <b>беспощадную атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги открыты для беспощадной атаки.\n\nБеспощадную атаку нельзя совершить жезлом, посохом или луком.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 803504262,
+    "source": "Modified to increase the mana control, this wand shoots ice projectiles with a bit more force.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Позволяет лучше контролировать затраты маны и выпускать усиленные ледяные снаряды.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Позволяет лучше контролировать затраты маны и выпускать усиленные ледяные снаряды.\n\n<b>Перегрузка:</b>\nЭтот жезл с определённой вероятностью наносит больше урона — в пределах процента <i>перегрузки</i>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2690723132,
+    "source": "<craftingstation>Loom</craftingstation> For The <npc>Hunter</npc>",
+    "original": "Ткацкий станок для охотницы",
+    "translation": "<craftingstation>Ткацкий станок</craftingstation> для <npc>охотницы</npc>",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2394521219,
+    "source": "Place The <craftingstation>Loom</craftingstation>",
+    "original": "Разместите ткацкий станок",
+    "translation": "Разместите <craftingstation>ткацкий станок</craftingstation>",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1799531400,
+    "source": "The <craftingstation>Loom</craftingstation> was retrieved. It should be placed in the base to unlock padding kits for better armor.",
+    "original": "Ткацкий станок нашелся. Когда он окажется в ставке, мы сможем изготавливать более качественную броню.",
+    "translation": "<craftingstation>Ткацкий станок</craftingstation> нашелся. Нужно разместить его в ставке, чтобы изготавливать более качественную броню.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1727251319,
+    "source": "Shroud Nexus",
+    "original": "Ядро Пелены",
+    "translation": "Сгусток Пелены",
+    "category": "auto",
+    "status": "test"
+  }
+]
