@@ -7,6 +7,7 @@ import { isDeepStrictEqual } from 'node:util'
 import { selectEdits, type Edit, type TranslationRow } from './translation.ts'
 import type { Snapshot } from './archive.ts'
 import { reviewNotes } from './review.ts'
+import { installKiln } from './kiln.ts'
 import { argumentIssue, sameOrder, translationPair } from '../editor/validation.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -69,7 +70,7 @@ function translationRow(data: Snapshot, input: any, previous?: TranslationRow): 
   return row
 }
 
-export function makeEditor(dir = root) {
+export function makeEditor(dir = root, install = installKiln) {
   const translations = join(dir,'translations','ru.json')
   const glossary = join(dir,'translations','glossary.json')
   const snapshot = join(dir,'data','current.json')
@@ -170,6 +171,10 @@ export function makeEditor(dir = root) {
       replace(translations,rows)
       return {row}
     }
+    if (route === '/api/install') {
+      try { return install(dir,data.version,rows) }
+      catch (error) { throw new Problem((error as Error).message) }
+    }
     if (route === '/api/build') {
       if (!['test','release'].includes(input.variant)) throw new Problem('Выбери вариант сборки')
       const test = input.variant === 'test'
@@ -201,7 +206,7 @@ export function makeEditor(dir = root) {
       }
       if (req.method !== 'GET') throw new Problem('Метод недоступен',405)
       if (route === '/api/data')
-        return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,rows:read(translations),terms:read(glossary),notes:reviewNotes(dir,current()),
+        return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,supportsKiln:true,rows:read(translations),terms:read(glossary),notes:reviewNotes(dir,current()),
           catalog:getCatalog(current().version),overrides:overrides(),allowedMatches:allowedMatches()})
       const file = resources.get(route)
       if (!file) throw new Problem('Не найдено',404)

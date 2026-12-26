@@ -21,7 +21,10 @@
   </nav>
   <div class="spacer"></div><span class="version"><span></span><span id="version">Локально</span></span>
   <button id="help" class="icon" title="Горячие клавиши" aria-label="Горячие клавиши"><i data-i="keyboard"></i></button>
-  <button id="build" class="gold"><i data-i="box"></i>Собрать мод</button>
+  <div class="buildActions">
+    <button id="build" class="secondary" title="Собрать мод" aria-label="Собрать мод"><i data-i="box"></i><span>Собрать мод</span></button>
+    <button id="install" class="gold" title="Установить тестовую сборку в Kiln" aria-label="Установить в Kiln" disabled><i data-i="import"></i><span>Установить в Kiln</span></button>
+  </div>
 </header>
 <section id="progress" aria-label="Прогресс перевода по всему словарю" hidden>
   <div class="completion">

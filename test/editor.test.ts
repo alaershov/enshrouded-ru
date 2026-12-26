@@ -73,9 +73,9 @@ test('допуск симметричен, касается только выб�
   assert.deepEqual(indexTranslationMatches([a,b],[])(a,a.ru),[b])
 })
 
-async function fixture(t: import('node:test').TestContext) {
+async function fixture(t: import('node:test').TestContext, install?:Parameters<typeof makeEditor>[1]) {
   const root = mkdtempSync(join(tmpdir(),'enshrouded-editor-'))
-  const server = makeEditor(root)
+  const server = makeEditor(root,install)
   t.after(async () => {
     await new Promise<void>(resolve=>server.close(()=>resolve()))
     rmSync(root,{recursive:true,force:true})
@@ -100,6 +100,21 @@ async function fixture(t: import('node:test').TestContext) {
 }
 
 const input={version:'1',before:null,id:7,status:'test',category:'skills',translation:'Мощь %k'}
+
+test('установка из редактора принимает только текущую версию и сохранённые правки',async t=>{
+  const calls:unknown[]=[]
+  const {post,root,read}=await fixture(t,(dir,version,rows)=>{
+    calls.push([dir,version,rows])
+    throw new Error('Закрой Enshrouded')
+  })
+  assert.equal((await post('install',{version:'1'},'https://example.org')).status,403)
+  assert.equal((await post('install',{version:'2'})).status,409)
+  assert.equal((await post('edit',input)).status,200)
+  const response=await post('install',{version:'1',rows:[],target:'elsewhere'})
+  assert.equal(response.status,400)
+  assert.deepEqual(await response.json(),{error:'Закрой Enshrouded'})
+  assert.deepEqual(calls,[[root,'1',read('translations/ru.json')]])
+})
 
 test('контекст выдаётся по ID и не использует пути от другой версии игры',async t=>{
   const {root,url,read}=await fixture(t)

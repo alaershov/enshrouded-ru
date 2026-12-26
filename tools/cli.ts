@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
 import { execFileSync } from 'node:child_process'
+import { findGame } from './game.ts'
 import { extract, type Snapshot } from './archive.ts'
 import { compare, generate, issues, selectEdits, type TranslationRow } from './translation.ts'
 import { findLinks } from './links.ts'
@@ -19,23 +20,6 @@ const read = (name: string) => readFileSync(path(name), 'utf8')
 const save = (name: string, value: unknown) => {
   mkdirSync(dirname(path(name)), {recursive:true})
   writeFileSync(path(name), JSON.stringify(value, null, 2) + '\n')
-}
-
-function findGame() {
-  if (process.env.ENSHROUDED_DIR) return process.env.ENSHROUDED_DIR
-  const steam = join(process.env['ProgramFiles(x86)'] ?? 'C:\\Program Files (x86)', 'Steam')
-  const locations = [steam]
-  const vdf = join(steam, 'steamapps', 'libraryfolders.vdf')
-  if (existsSync(vdf)) {
-    for (const entry of readFileSync(vdf, 'utf8').matchAll(/"path"\s+"([^"]+)"/g)) {
-      locations.push(entry[1].replaceAll('\\\\', '\\'))
-    }
-  }
-  for (const location of locations) {
-    const dir = join(location, 'steamapps', 'common', 'Enshrouded')
-    if (existsSync(join(dir, 'enshrouded.kfc'))) return dir
-  }
-  throw new Error('Укажи папку игры через --game')
 }
 
 function report(data: Snapshot) {

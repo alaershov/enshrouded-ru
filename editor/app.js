@@ -621,6 +621,39 @@ function reset() {
   $('query').value=''
   filter()
 }
+async function install() {
+  if (!data.supportsKiln) return toast('Для установки в Kiln перезапусти сервер редактора и обнови страницу.')
+  if (dirty() || saving) return toast('Сначала сохрани или отмени изменения')
+  const dialog=$('modal')
+  const button=$('install')
+  button.disabled=true
+  modal('Установка в Kiln','<p>Проверяю профиль, игру и сохранённые правки…</p>')
+  $('close').disabled=true
+  dialog.oncancel=e=>e.preventDefault()
+  try {
+    const result=await api('install',{version:data.version})
+    $('modalTitle').textContent=result.changed?'Мод установлен в Kiln':'Эта сборка уже установлена'
+    $('modalBody').innerHTML='<p>Профиль «'+esc(result.profile)+'»</p>'+
+      '<p>Версия '+esc(result.version)+' · SVN '+esc(result.svn)+' · Правок '+fmt(result.count)+'</p>'+
+      '<code>'+esc(result.target)+'</code><p>Нажми Play в Kiln и проверь перевод в игре.</p>'
+    $('modalBtns').innerHTML='<button type="button" class="gold" id="done">Готово</button>'
+    $('done').onclick=()=>dialog.close()
+    $('done').focus()
+  } catch (error) {
+    $('modalTitle').textContent='Не удалось установить мод'
+    $('modalBody').textContent=''
+    $('dialogError').textContent=error.message
+    $('modalBtns').innerHTML='<button type="button" class="secondary" id="cancel">Закрыть</button>'+
+      '<button type="button" class="gold" id="retry">Повторить</button>'
+    $('cancel').onclick=()=>dialog.close()
+    $('retry').onclick=()=>{dialog.close();install()}
+    $('retry').focus()
+  } finally {
+    dialog.oncancel=null
+    $('close').disabled=false
+    button.disabled=false
+  }
+}
 function build() {
   if (dirty() || saving) return toast('Сначала сохрани или отмени изменения')
   const count=status=>rows.filter(r=>r.edit?.status===status).length
@@ -709,6 +742,7 @@ $('tTab').onclick=()=>{
   switchMode(false)
 }
 $('build').onclick=build
+$('install').onclick=install
 $('help').onclick=help
 $('filters').onclick=()=>guard(filterDialog)
 $('totals').onclick=e=>{
@@ -834,6 +868,7 @@ async function start() {
   catalog=makeCatalog(data,rows)
   viewer=catalogView(catalog,{$,esc,icon,fmt,options,statuses,goRow,goResource})
   updateTaxonomy()
+  $('install').disabled=false
   if(!data.catalog?.resourcePaths||!data.keenglish)toast('Для обновления контекста выполни node tools/cli.ts extract.')
   filter()
 }

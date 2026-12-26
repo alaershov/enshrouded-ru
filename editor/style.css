@@ -208,6 +208,7 @@ p{color:var(--muted);font-size:14px;margin:12px 0 19px}
 dialog{width:min(465px,95vw);background:#19222d;color:var(--ink);border:1px solid #3c4956;padding:23px 26px;border-radius:14px;box-shadow:0 25px 100px #0007;overflow-wrap:anywhere}
 dialog::backdrop{background:#080c12bb;backdrop-filter:blur(3px)}
 #modalBody{margin:20px 0}
+#modalBody code{display:block;margin:14px 0;padding:10px;background:var(--bg);color:var(--gold);border-radius:6px;font-size:13px;user-select:all}
 #modalBody .line{justify-content:space-between;margin:12px 0;font-size:14px}
 #modalBody label{font-size:14px;color:#c3ccd7;display:block;margin:16px 0}
 #modalBody input,#modalBody select{display:block;padding:11px;width:100%;border:1px solid #3a4757;border-radius:7px;background:#101821;margin-top:7px;color:var(--ink);appearance:auto}
@@ -295,11 +296,18 @@ dialog::backdrop{background:#080c12bb;backdrop-filter:blur(3px)}
 .pair span:first-child{color:#bacce0}
 .pair small{display:block;margin-top:6px;color:var(--color,var(--muted))}
 .fieldLabels{padding:0 20px;margin-bottom:10px;color:var(--muted);font-size:13px}
-@media(max-width:1480px){header nav{gap:18px;margin-left:0}}
-@media(max-width:1360px){header .version{display:none}}
-@media(max-width:1180px){header .brand b,header #help,header nav svg{display:none}header nav{gap:14px}}
+.buildActions{display:flex;gap:8px;flex:none}
+@media(max-width:1660px){header nav{gap:18px;margin-left:0}body header{gap:14px;padding-inline:18px}}
+@media(max-width:1510px){header .version{display:none}}
+@media(max-width:1360px){header .brand b,header #help,header nav svg{display:none}header nav{gap:14px}}
+@media(max-width:1160px){#build span{display:none}header .buildActions #build{padding-inline:10px}}
+@media(min-width:721px) and (max-width:1050px){header .brand{font-size:0;gap:0}header .buildActions #install{padding-inline:10px}}
+@media(min-width:721px) and (max-width:900px){header .brand{display:none}#install svg{display:none}header .spacer{display:none}header nav{flex:1;justify-content:space-between}}
+@media(min-width:721px) and (max-width:820px){header #install{font-size:13px}body header nav button{font-size:13px}}
+@media(max-width:720px){body header{gap:0 8px;padding-inline:10px}#install{font-size:13px}}
+@media(max-width:420px){header #install svg{display:none}header .brand img{display:none}}
+@media(max-width:355px){header .brand{font-size:0}header .brand img{display:block}}
 @media(min-width:721px) and (max-width:960px){body header{padding-inline:12px;gap:10px}header nav{gap:10px}header nav button{font-size:14px}header .brand img{display:none}header #build{padding-inline:12px}}
-@media(min-width:721px) and (max-width:780px){header #build svg{display:none}body header nav button{font-size:13px}}
 @media(max-width:470px){body header nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 6px;height:70px}.stageJumps{margin:0}}
 @media(max-width:1020px){.itemWrap .editHead{flex-wrap:wrap}}
 @media(max-width:720px){#itemWorkspace{height:100%}main:not(.opened) #itemWorkspace{display:none}#itemBack{display:flex;margin-top:16px}header nav{justify-content:space-between;gap:6px}header nav button{font-size:14px}.pair{gap:12px;font-size:14px}.itemField{padding:12px}.itemHero{padding:16px}.itemHero h1{font-size:24px}}
