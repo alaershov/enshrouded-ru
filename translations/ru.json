@@ -77,7 +77,7 @@
     "original": "Поиск зимнего комплекта",
     "translation": "Поиск зимнего наряда",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 253872839,
@@ -793,7 +793,7 @@
     "id": 1911932788,
     "source": "Critical Strikes with Cutting damage cause <img gemeffect_bleeding> bleeding on the enemy, dealing %k damage per second for %k. ",
     "original": "У врага, которому нанесли критический режущий удар, возникает <img gemeffect_bleeding> кровотечение: в течение %k с. он будет получать %k ед. урона в секунду. ",
-    "translation": "Критический удар режущим оружием вызывает у врага <img gemeffect_bleeding> кровотечение: в течение %k он будет получать %k урона в секунду.",
+    "translation": "Критический рубящий удар вызывает у врага <img gemeffect_bleeding> кровотечение: в течение %k он будет получать %k урона в секунду.",
     "category": "auto",
     "status": "test"
   },
@@ -953,7 +953,7 @@
     "id": 4051581448,
     "source": "Blocking or aiming for a short time grants %k physical and %k magical resistance, but slows the movement by %k. Getting hit or attacking while buffed creates an ice explosion that deals %k ice damage and slows enemies, after which the buff gets removed.",
     "original": "При блокировании или прицеливании физическое сопротивление ненадолго увеличивается на %k, а магическое — на %k. В то же время скорость перемещения снижается на %k. Проведение атаки или получение урона в ходе действия усиления приведет к взрыву, который нанесет %k ед. урона ото льда и замедлит врагов, после чего усиление деактивируется.",
-    "translation": "Блокирование или прицеливание увеличивает сопротивление физическому урону на %k, и магическому на %k. При этом скорость передвижения снижается на %k. Проведение атаки или получение урона во время действия этого усиления приведет к ледяному взрыву, который наносит %k урона ото льда и замедляет врагов, после чего усиление пропадает.",
+    "translation": "Если некоторое время удерживать блок или целиться, сопротивление физическому урону увеличивается на %k, а магическому — на %k. При этом скорость передвижения снижается на %k. Атака или получение урона во время действия усиления вызывает ледяной взрыв, который наносит %k урона ото льда и замедляет врагов. После взрыва усиление пропадает.",
     "category": "auto",
     "status": "test"
   },
@@ -985,7 +985,7 @@
     "id": 1005014530,
     "source": "Hitting an enemy puts a <img gemeffect_stormseye> mark on them for %k. Hitting a <img gemeffect_stormseye> marked enemy sends a lightning bolt to another <img gemeffect_stormseye> marked enemy, dealing %k damage. The attack can chain to more marked enemies. \n\nAfter lightning triggers, the effect has a %k cooldown before it can retrigger from the same enemy. After the cooldown, the <img gemeffect_stormseye> mark is refreshed.",
     "original": "На врага, получившего урон, на %k с. накладывается <img gemeffect_stormseye> отметка. При ударе по одной <img gemeffect_stormseye> отмеченной цели создается разряд молнии, наносящий другой <img gemeffect_stormseye> отмеченной цели %k ед. урона и потенциально поражающий следующую отмеченную цель.\n\nОдного и того же врага молния может поразить раз в %k с. <img gemeffect_stormseye> Метка обновляется после восстановления эффекта.",
-    "translation": "Попадание по врагу на %k накладывает на него <img gemeffect_stormseye> метку. При ударе по <img gemeffect_stormseye> отмеченному врагу разряд молнии поражает другого <img gemeffect_stormseye> отмеченного врага на %k урона. Молния может по цепочке поразить других отмеченных врагов.\n\nПосле срабатывания этого эффекта, он не может сработать на этом же враге в течение %k. По истечении этого времени, <img gemeffect_stormseye> метка обновляется.",
+    "translation": "Попадание по врагу на %k накладывает на него <img gemeffect_stormseye> метку. При ударе по <img gemeffect_stormseye> отмеченному врагу разряд молнии поражает другого <img gemeffect_stormseye> отмеченного врага, нанося %k урона. Молния может по цепочке поразить других отмеченных врагов.\n\nПосле срабатывания эффекта этот же враг не может быть источником молнии в течение %k. По истечении этого времени <img gemeffect_stormseye> метка обновляется.",
     "category": "auto",
     "status": "test"
   },
@@ -1089,7 +1089,7 @@
     "id": 2852613187,
     "source": "<b>Skillshot</b> damage is increased by <b>%k</b>.\n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute. ",
     "original": "Урон от <b>точного выстрела</b> увеличивается на <b>%k</b>.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела». ",
-    "translation": "Урон от <b>меткого выстрела</b> увеличивается на <b>%k</b>.\n\n<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела». ",
+    "translation": "Урон от <b>меткого выстрела</b> увеличивается на <b>%k</b>.\n\n<b>Меткий выстрел</b>\nПопадание стрелой в уязвимое место врага, например в голову, считается метким выстрелом.\n\nМеткий выстрел наносит врагу без шлема на 100%% больше базового урона, а врагу в шлеме — на 50%%. \nТакже его увеличивает характеристика «Урон от меткого выстрела». ",
     "category": "auto",
     "status": "test"
   },
@@ -1097,7 +1097,7 @@
     "id": 2525142775,
     "source": "Further increases the base Skillshot damage. \n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
     "original": "Базовый урон точных выстрелов дополнительно увеличивается.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
-    "translation": "Увеличивает урон от меткого выстрела.\n\n<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела». ",
+    "translation": "Дополнительно увеличивает базовый урон от меткого выстрела.\n\n<b>Меткий выстрел</b>\nПопадание стрелой в уязвимое место врага, например в голову, считается метким выстрелом.\n\nМеткий выстрел наносит врагу без шлема на 100%% больше базового урона, а врагу в шлеме — на 50%%. \nТакже его увеличивает характеристика «Урон от меткого выстрела». ",
     "category": "auto",
     "status": "test"
   },
@@ -1105,7 +1105,7 @@
     "id": 979477019,
     "source": "<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
     "original": "<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
-    "translation": "<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела».",
+    "translation": "<b>Меткий выстрел</b>\nПопадание стрелой в уязвимое место врага, например в голову, считается метким выстрелом.\n\nМеткий выстрел наносит врагу без шлема на 100%% больше базового урона, а врагу в шлеме — на 50%%. \nТакже его увеличивает характеристика «Урон от меткого выстрела».",
     "category": "auto",
     "status": "test"
   },
@@ -1113,7 +1113,7 @@
     "id": 47433040,
     "source": "After defeating a <b>Fell</b> enemy with a <b>Skillshot</b>, your group gains an additional <b>%k</b> Experience Points.\n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
     "original": "За убийство <b>павшего</b> врага <b>точным выстрелом</b> группа союзников дополнительно получает <b>%k</b> очк. опыта.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
-    "translation": "За убийство <b>павшего</b> врага <b>меткимвыстрелом</b> группа союзников дополнительно получает <b>%k</b> очков опыта.\n\n<b>Меткий выстрел</b>\nВыстрел из лука в уязвимое место – например, в голову – считается метким.\n\nМеткий выстрел наносят врагу без шлема на 100%% больше урона, а врагу в шлеме на 50%%. \nЭто значение можно увеличить, улучшая характеристику «Урон от меткого выстрела».",
+    "translation": "За убийство <b>павшего</b> врага <b>метким выстрелом</b> группа союзников дополнительно получает <b>%k</b> очков опыта.\n\n<b>Меткий выстрел</b>\nПопадание стрелой в уязвимое место врага, например в голову, считается метким выстрелом.\n\nМеткий выстрел наносит врагу без шлема на 100%% больше базового урона, а врагу в шлеме — на 50%%. \nТакже его увеличивает характеристика «Урон от меткого выстрела».",
     "category": "auto",
     "status": "test"
   },
@@ -1153,7 +1153,7 @@
     "id": 4100069647,
     "source": "After sprinting for a short time, attacks deal %k bonus cutting damage for %k. The duration refreshes every time damage is dealt.",
     "original": "В течение %k с. атаки после спринта дополнительно наносят %k ед. режущего урона. Эффект обновляется при каждом нанесении урона.",
-    "translation": "В течение %k после спринта атаки дополнительно наносят %k рубящего урона. Эффект обновляется при каждом нанесении урона.",
+    "translation": "В течение %k после короткого спринта атаки дополнительно наносят %k рубящего урона. При каждом нанесении урона длительность эффекта обновляется.",
     "category": "auto",
     "status": "test"
   },
@@ -1282,6 +1282,1056 @@
     "source": "These lovers sought refuge in the Flame, but it warms them no longer. Offer its Spark at the Flame Altar in your home.",
     "original": "Они искали укрытия в Пламени, но оно больше не дарит им свое тепло. Их искру стоит оставить у алтаря Пламени в ставке.",
     "translation": "Они искали укрытия в Пламени, но оно больше не дарит им свое тепло. Принесите эту искру в качестве подношения на свой алтарь Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1173825618,
+    "source": "Activate Personal Progression",
+    "original": "Включить одиночный режим",
+    "translation": "Включить личный прогресс",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 1294731129,
+    "source": "Deactivate Personal Progression",
+    "original": "Выключить одиночный режим",
+    "translation": "Выключить личный прогресс",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 3254401378,
+    "source": "Toggle Personal Progression",
+    "original": "Режим одиночного прохождения",
+    "translation": "Переключить личный прогресс",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 207045032,
+    "source": "You are currently repeating a World Quest. Some map markers won't be visible until you discover them or leave the personal progression mode.",
+    "original": "Вы повторно выполняете задание в мире. Некоторые метки на карте будут недоступны, пока вы не осмотрите те же места или не покинете одиночный режим.",
+    "translation": "Вы повторно выполняете задание мира. Некоторые метки на карте скрыты, пока вы не обнаружите их или не выключите режим личного прогресса.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 1929833791,
+    "source": "This section contains Missed Quests. These are Quests that have been completed on this world, but not by you.\n\nActivating a Missed Quest will temporarily reset your quest goals and map markers to your personal knowledge state. This means that you will only see markers on your map that you've discovered yourself.\n\nActivating a Main or Side Quest instead of a Missed Quest will re-add the knowledge state of the world, its markers, and quests.\n<b>If no Missed Quests are available, you've caught up</b> with the quest progression of the server.",
+    "original": "В этом разделе собраны пропущенные задания. Таковыми считаются задания, которые уже были выполнены в этом игровом мире, но не вами.\n\nПри активации пропущенного задания текущие цели и метки на карте, доступные лично вам, будут временно сброшены: вы сможете увидеть на карте лишь те метки, которые сумели отыскать самостоятельно.\n\nАктивация сюжетного или побочного задания вместо пропущенного восстановит для вас текущее состояние мира — в том числе метки и задания.\n<b>Если доступных пропущенных заданий нет, это означает, что вы достигли того же прогресса</b>, что и на сервере.",
+    "translation": "В этом разделе собраны пропущенные задания — те, которые в этом игровом мире уже выполнил другой персонаж, но не ваш.\n\nПри активации пропущенного задания вы будете видеть только те цели и метки на карте, которые открыли самостоятельно.\n\nЧтобы вернуться к прогрессу мира и снова видеть общие метки и задания, активируйте сюжетное или побочное задание.\n<b>Если пропущенных заданий нет, ваш личный прогресс совпадает</b> с прогрессом мира.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 799320233,
+    "source": "This section contains completed World Quests. \nYou can replay them to experience the storylines by yourself and receive the rewards these quests grant.\n\nActivating a missed World Quest will temporarily reset your quest goals and map markers to your personal knowledge state. \nActivate a World Quest or deactivate the missed World Quests to return to the server knowledge state.\n\n<b> If no missed quests are available, you've caught up</b> with the quest progression of the server. <b>Activate a regular World Quest</b> to switch back to the server knowledge state or <b>do Player Quests</b> to proceed.",
+    "original": "В этом разделе собраны выполненные задания в мире.\nИх можно завершить повторно, чтобы самостоятельно ознакомиться с сюжетной линией и получить соответствующие награды.\n\nПри активации пропущенного задания в мире временно сбросятся текущие цели и метки на карте. Доступны останутся только разблокированные лично вами.\nАктивация задания в мире или деактивация пропущенного позволит вернуться к текущему состоянию сервера.\n\n<b>Отсутствие пропущенных заданий означает, что ваш прогресс соответствует</b> прогрессу заданий сервера. Для продолжения <b>активируйте любое доступное задание в мире</b> или <b>начните задание для игрока</b>.",
+    "translation": "В этом разделе собраны выполненные задания мира.\nИх можно пройти повторно, чтобы самостоятельно познакомиться с сюжетом и получить награды.\n\nПри активации пропущенного задания мира вы будете видеть только те цели и метки на карте, которые открыли самостоятельно.\nЧтобы вернуться к прогрессу мира, активируйте обычное задание мира или отключите пропущенные задания мира.\n\n<b>Если пропущенных заданий нет, ваш личный прогресс совпадает</b> с прогрессом мира. <b>Активируйте обычное задание мира</b>, чтобы вернуться к прогрессу мира, или продолжайте <b>выполнять личные задания</b>.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 4027879087,
+    "source": "World Progress",
+    "original": "Прогресс: мир",
+    "translation": "Прогресс мира",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 1165247070,
+    "source": "Personal Knowledge",
+    "original": "Знания",
+    "translation": "Личные знания",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 4112971216,
+    "source": "World Quests",
+    "original": "Задания в мире",
+    "translation": "Задания мира",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 2927753015,
+    "source": "Missed World Quests",
+    "original": "Пропущенные задания в мире",
+    "translation": "Пропущенные задания мира",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 1951655628,
+    "source": "Player Quests",
+    "original": "Задания для игрока",
+    "translation": "Личные задания",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 217638908,
+    "source": "World Quest - Completed once per world.",
+    "original": "Задание в мире — выполняется только один раз в каждом мире.",
+    "translation": "Задание мира — выполняется один раз на весь игровой мир.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 2706153338,
+    "source": "World Quest - Has already been completed by another character in this world. ",
+    "original": "Задание в мире — уже было выполнено в этом мире другим персонажем.",
+    "translation": "Задание мира — уже выполнено другим персонажем.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 3989985425,
+    "source": "Personal Quest - Completed once per character.",
+    "original": "Персональное задание — выполняется только один раз на персонажа.",
+    "translation": "Личное задание — может выполнить каждый персонаж.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 3166414647,
+    "source": "Missed World Quests are active",
+    "original": "Пропущенные задания в мире активны",
+    "translation": "Пропущенные задания мира активны",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 2765756057,
+    "source": "World Quests represent the progression of the server. \n\nComplete World Quests to unlock new stories, crafting recipes, and materials for everyone! World Quests are the same for all players on the server.",
+    "original": "Задания в мире — ваш общий прогресс на сервере.\n\nВыполняйте их, чтобы разблокировать части сюжета, новые схемы и материалы для всех участников! Такие задания являются общими для игроков на сервере.",
+    "translation": "Задания мира отражают общий прогресс на сервере.\n\nВыполняйте их, чтобы открыть новые сюжетные линии, схемы и материалы для всех игроков! Задания мира одинаковы для всех игроков на сервере.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 1245723465,
+    "source": "All missed World Quests completed",
+    "original": "Все пропущенные задания в мире выполнены",
+    "translation": "Все пропущенные задания мира выполнены",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 3078248018,
+    "source": "You currently don't have any unfinished Player Quests",
+    "original": "В настоящий момент нет незавершенных заданий для игрока",
+    "translation": "У вас нет незавершённых личных заданий",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 953523858,
+    "source": "These are your personal Player Quests. They can lead you to hidden treasures or places in the world!",
+    "original": "Здесь собраны персональные задания для игрока. Благодаря им вы сможете изучить окружающий мир и отыскать потаенные сокровища!",
+    "translation": "Здесь собраны ваши личные задания. Они помогут вам найти спрятанные сокровища или открыть тайные уголки мира!",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 673369734,
+    "source": "The Shroud springs forth from Elixir Wells throughout Embervale. Fell the Shroud Root at their depths to receive <b>skill points</b> for all nearby Flameborn. \n\nFlameborn who have harvested a Shroud Root once cannot gain additional skill points from the same root after it respawns. \n\n<b>Elixir Wells are always enshrouded and challenging. Prepare yourself accordingly.</b>",
+    "original": "Пелена распространяется из Колодцев Эликсира по всему Эмбервэйлу. Свалите Корень Пелены в их глубинах, чтобы получить <b>очки навыков</b> за каждого находящегося поблизости Отпрыска Пламени. \n\nОтпрыски Пламени, которые собрали Корень Пелены один раз, не могут получить дополнительные очки навыков с того же корня после его повторного появления. \n\n<b>Окутанные туманом Колодцы Эликсира всегда бросают вызов. Подготовьтесь соответствующим образом.</b>",
+    "translation": "Пелену источают колодцы Эликсира по всему Эмбервэйлу. Срубите корень Пелены в глубине колодца, и все отпрыски Пламени поблизости получат <b>очки навыков</b>. \n\nКаждый отпрыск Пламени может получить очки навыков за один и тот же корень лишь раз, даже если корень вырастет снова.\n\n<b>Колодцы Эликсира всегда окутаны Пеленой и весьма опасны. Будьте готовы ко всему.</b>",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 335515413,
+    "source": "Two-Handed Special",
+    "original": "Двуруч. оружие: особ. способность",
+    "translation": "Особый приём двуручного оружия",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1825710717,
+    "source": "Dagger Special",
+    "original": "Кинжал: особ. способность",
+    "translation": "Особый прием кинжала",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1853306720,
+    "source": "Pickaxe Special",
+    "original": "Кирка: особ. способность",
+    "translation": "Особый прием кирки",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1703887068,
+    "source": "Character attributes can be observed in the character menu. The primary attributes are <b>Constitution for more Health, Spirit which affects Mana, and Endurance which provides Stamina.</b>\n\nStrength affects Melee Damage, Dexterity affects Ranged & Dagger Damage, and Intelligence relates to Magic Damage.\n\nThe character screen lists your <b>resistances, Shroud Passage Level and Time in the Shroud</b> in the Shroud. Hover over the attributes to learn more.",
+    "original": "С характеристиками можно ознакомиться в меню персонажа. Основные из них – <b>телосложение (определяет запас здоровья), дух (определяет запас маны) и стойкость (определяет запас выносливости)</b>.\n\nСила влияет на урон в ближнем бою. Ловкость влияет на урон в дальнем бою. Интеллект влияет на магический урон.\n\nНа экране персонажа также указаны <b>показатели сопротивления (в том числе Пелене), а заодно и продолжительность пребывания в опасном тумане</b>. Чтобы узнать все подробности, наведите указатель на характеристику.",
+    "translation": "С характеристиками можно ознакомиться в меню персонажа. <b>Телосложение определяет запас здоровья, дух — запас маны, а стойкость — запас выносливости</b>.\n\nСила влияет на урон в ближнем бою. Ловкость влияет на урон кинжалов и дальнобойного оружия. Интеллект влияет на магический урон.\n\nНа экране персонажа также указаны <b>показатели сопротивления урону, уровень сопротивления Пелене и время пребывания в Пелене</b>. Чтобы узнать больше, наведите указатель на характеристику.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3225554412,
+    "source": "Skill Shot",
+    "original": "Точный выстрел",
+    "translation": "Меткий выстрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3564497226,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2779895156,
+    "source": "Skill Shot",
+    "original": "Точный выстрел",
+    "translation": "Меткий выстрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3120679113,
+    "source": "Increases the skill level of Skill Shot",
+    "original": "Уровень навыка «Точный выстрел» увеличивается",
+    "translation": "Уровень навыка «Меткий выстрел» увеличивается",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 19344817,
+    "source": "Skillshot Damage",
+    "original": "Урон от точного выстрела",
+    "translation": "Урон от меткого выстрела",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3827022370,
+    "source": "Skillshot Damage",
+    "original": "Урон от точного выстрела",
+    "translation": "Урон от меткого выстрела",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2298204525,
+    "source": "Item Level",
+    "original": "Уровень предмета",
+    "status": "unchanged"
+  },
+  {
+    "id": 2863019681,
+    "source": "Skillshots restore Stamina",
+    "original": "Точные выстрелы восстанавливают запас выносливости",
+    "translation": "Меткие выстрелы восстанавливают выносливость",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1640932545,
+    "source": "Stamina",
+    "original": "Выносливость",
+    "status": "unchanged"
+  },
+  {
+    "id": 2996271277,
+    "source": "Skillshot",
+    "original": "Точный выстрел",
+    "translation": "Меткий выстрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1969174301,
+    "source": "Unyielding and unbroken, this staff resembles the realm's last bastion of hope.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Этот жезл – как последний оплот надежды: позволяет не уступать и никогда не сдаваться.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Этот посох олицетворяет последний оплот надежды: несгибаемый, несломленный.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1113404862,
+    "source": "Cast spell",
+    "original": "Наколдовать заклинание",
+    "translation": "Сотворить заклинание",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3888068431,
+    "source": "A staff that absorbs energy from the soil. It's brimming with potential.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, который впитывает энергию земли и буквально сияет силой.",
+    "translation": "Посох, который впитывает энергию земли и буквально сияет силой.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1398483917,
+    "source": "A majestic staff topped with an ouroboros ornament made from green jade. It's perfect for honoring the year of the snake.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Величественный посох с нефритовым наконечником в виде уробороса. Идеальный аксессуар для празднования наступающего года Змеи.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Величественный посох с нефритовым наконечником в виде уробороса. Идеальный аксессуар для празднования наступающего года Змеи.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2159546440,
+    "source": "A magical staff that gleams with hope, able to unleash powerful magical attacks.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Магический посох, дарующий свет надежды. Позволяет проводить мощные магические атаки.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Магический посох, дарующий свет надежды. Позволяет проводить мощные магические атаки.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2955738573,
+    "source": "A potent staff capable of guiding those who would otherwise be without protection.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Могучий посох, который позволит беззащитным найти свой путь.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Могучий посох, который позволит беззащитным найти свой путь.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3265506130,
+    "source": "A staff that awakes slumbering anger inside the wielder. The protruding amethyst spikes help to channel the emotion towards enemies.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, пробуждающий во владельце скрытую ярость. Выступающие аметистовые шипы позволяют направить ее в сторону врагов.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, пробуждающий во владельце скрытую ярость. Выступающие аметистовые шипы позволяют направить её в сторону врагов.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 888320051,
+    "source": "Every apprentice knows that the Blackened Staff hides dark secrets. Trying to uncover them leads to migraines, nausea, and paranoia.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Всякому адепту магии известно, что почернелый посох таит в себе множество темных загадок. Попытки раскрыть их приводят к мигреням, тошноте и паранойе.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Всякому адепту магии известно, что почернелый посох таит в себе множество тёмных загадок. Попытки раскрыть их приводят к мигреням, тошноте и паранойе.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 757923124,
+    "source": "The weapon of choice for the deceitful.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Лучшее оружия для вероломных.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Лучшее оружие для вероломных.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2447302735,
+    "source": "A ceremonial staff, used in part to melt frozen lakes into clear, drinkable water. \n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Церемониальный посох, с помощью которого в прежние времена топили лед замерзшего озера, чтобы получить питьевую воду.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Церемониальный посох, с помощью которого в прежние времена топили лёд замёрзшего озера, чтобы получить питьевую воду.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3727122698,
+    "source": "A wild and withered staff, able to unleash the power of the earth.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Рассохшийся посох странного вида. Позволяет использовать силу земли.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Рассохшийся посох странного вида. Позволяет использовать силу земли.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 182212632,
+    "source": "A magical staff, utilizing the power of darkness to cast stronger magic spells. A mighty tool feared by every sorcerer.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Магический посох, позволяющий усиливать заклинания с помощью энергии тьмы. Исключительно грозный инструмент.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Магический посох, позволяющий усиливать заклинания с помощью энергии тьмы. Исключительно грозный инструмент.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1885488974,
+    "source": "A blood-red gem hovers above the staff, exposed and splintered. The era of dragons has long passed. One day, the Dawn Age, the age of mankind, will end, too.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Над посохом покоится кроваво-красный самоцвет. Он обнажен и расколот. Эпоха драконов давно завершилась. Однажды пройдет и эпоха Зари — пора человечества.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Над посохом покоится кроваво-красный самоцвет. Он обнажён и расколот. Эпоха драконов давно завершилась. Однажды пройдёт и эпоха Зари — пора человечества.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2520882505,
+    "source": "A magical staff, brimming with the power of its former owner. Legend has it that the elder's soul is linked to it, sometimes humming at night.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Магический посох, в котором все еще чувствуется сила предыдущего владельца. Согласно легенде, это оружие связано с душой старейшины, которая порой тихо шепчет в ночи.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Магический посох, в котором всё ещё чувствуется сила предыдущего владельца. Согласно легенде, это оружие связано с душой старейшины, которая порой тихо шепчет в ночи.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3107386475,
+    "source": "A sublime staff that carries an eerie visage and blank stare. Its face seems as if it were looking up at you from beneath the motionless surface of a black moor.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Смотришь на этот великолепный посох — и видишь кого-то мрачного и бесчувственного, наблюдающего из-под неподвижной поверхности черной топи.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Смотришь на этот великолепный посох — и видишь кого-то мрачного и бесчувственного, наблюдающего из-под неподвижной поверхности чёрной топи.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2839972784,
+    "source": "A staff that reigns with superior intellectual prowess, ingenuity, and near-boundless energy. It can only be wielded by the brightest minds of our time — or those who deem themselves such.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, излучающий непревзойденную интеллектуальную мощь, изобретательность и почти неисчерпаемую энергию. Овладеть им могут только самые просветленные умы нашего поколения... или же считающие себя таковыми.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, излучающий непревзойдённую интеллектуальную мощь, изобретательность и почти неисчерпаемую энергию. Овладеть им могут только самые просветлённые умы нашего поколения... или же считающие себя таковыми.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 351769886,
+    "source": "The staff's material is engraved with countless labyrinthine lines reminiscent of the chaotic flow of battle. However, a metal halo encircles the negative space within, preserving a sense of calm, as if one were inside the eye of a storm.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "На этом посохе выгравировано множество переплетающихся линий, напоминающих хаос битвы. Впрочем, металлический ореол надежно сдерживает внутреннюю силу бездны, внушая владельцу посоха ощущение спокойствия, словно тот находится в самом эпицентре бури.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "На этом посохе выгравировано множество переплетающихся линий, напоминающих хаос битвы. Металлический ореол надёжно окружает пустую середину, внушая владельцу посоха ощущение спокойствия, словно тот находится в самом эпицентре бури.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 721988669,
+    "source": "Use this staff to burn a path for your herd through the frozen wastes and help them conquer the iciest rivulets and rockiest cliffs.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Этот посох позволит осветить путь сквозь замерзшие пустоши, чтобы подопечные смогли преодолеть обледенелые потоки и скалистые утесы.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Этот посох позволит осветить путь сквозь замёрзшие пустоши, чтобы подопечные смогли преодолеть обледенелые потоки и скалистые утёсы.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1480241028,
+    "source": "A horned staff that has been embellished with alabaster fur. It is soft to the touch.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, украшенный рогами и бежевым мехом. Мягкий на ощупь.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, украшенный рогами и белым мехом. Мягкий на ощупь.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2549852873,
+    "source": "This staff was made from the roots of an age-old tree. Wisdom and calm flow through it.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, созданный из корней старого дерева. Источает мудрость и спокойствие.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, созданный из корней векового дерева. Источает мудрость и спокойствие.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 682431860,
+    "source": "A staff that imbues the wielder with the ability to melt ice caps and frozen streams. The resulting fresh water is considered exceptionally pure and healing.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, наделяющий владельца способностью растапливать ледники и замерзшие ручьи. Добытая таким путем пресная вода обладает невероятной чистотой и целебными свойствами.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, наделяющий владельца способностью растапливать ледники и замёрзшие ручьи. Добытая таким путём пресная вода обладает невероятной чистотой и целебными свойствами.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3723162190,
+    "source": "Spikes disrupt the smooth surface and jut forward like razor blades. They spring from within a center of calm, from the storm's eye, as devastating violet rain on a thunderous night — after which all weakness will be cleansed, and only the strongest may rise from the submerged lands. According to folklore, this symbolizes the origin of the drakian Broodmother Vesztah.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Гладкая поверхность этого посоха испещрена острейшими шипами. Они тянутся из сердцевины, ока бури — разрушительные, словно лиловый ливень в грозовую ночь. Ему суждено смыть всех слабых, чтобы сильные смогли восстать. Согласно преданиям, именно так на свет появилась легендарная прародительница дракков Везта.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Гладкая поверхность этого посоха испещрена острейшими шипами. Они тянутся из сердцевины, ока бури — разрушительные, словно лиловый ливень в грозовую ночь. Ему суждено смыть всех слабых, чтобы сильные смогли восстать. Согласно преданиям, именно так на свет появилась легендарная прародительница дракков Везта.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4051333394,
+    "source": "A staff that harnesses the power of the eclipsed sun. It functions best when only a crescent of light is left.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, направляющий силу солнечного затмения. Наилучшего эффекта можно добиться под светом полумесяца.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, направляющий силу солнечного затмения. Наивысшая мощь проявляется, когда от солнца остаётся лишь тонкий серп.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3818880060,
+    "source": "A wooden staff from which bioluminescent mushrooms sprout. In the hands of the Vukah, it holds the power to command beasts.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Деревянный посох, проросший светящимися грибами. Шаманам вука он дает способность повелевать зверями.\n\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Деревянный посох, проросший светящимися грибами. Шаманам вука он даёт способность повелевать зверями.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 465858241,
+    "source": "A ritualistic staff that was cleansed in a still rivulet under a crescent moon. It serves the wielder to guide the undead back to the beyond.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Ритуальный посох, омытый в ручье под покровом полумесяца. Позволяет направлять нежить обратно в загробный мир.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Ритуальный посох, омытый в ручье под покровом полумесяца. Позволяет направлять нежить обратно в загробный мир.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 645543665,
+    "source": "A simple magical staff made from calcified bone. Rudimentary, but effective.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Простой магический посох, изготовленный из окаменелой кости: примитивный, но вполне эффективный.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Простой магический посох, изготовленный из окаменелой кости: примитивный, но вполне эффективный.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2528500664,
+    "source": "A withered staff that's been worn down by the tide. It is crowned with a sandy scallop shell.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Старый посох, повидавший немало приливов. На верхушке восседает песочная ракушка морского гребешка.\n\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Старый посох, повидавший немало приливов. На верхушке восседает песочная ракушка морского гребешка.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3171498015,
+    "source": "A malicious staff that effortlessly intertwines the strings of fate with the Shroud.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Зловещий посох, позволяющий вплести Пелену в нити судьбы.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Зловещий посох, позволяющий вплести Пелену в нити судьбы.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 272522599,
+    "source": "All hope is fickle, a mirage on the horizon. This staff makes its bearer reject all convictions to walk into the abyss.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Надежда мертва, на горизонте маячат лишь миражи. Этот посох наделит своего владельца решимостью шагнуть в бездну.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Надежда переменчива, словно мираж на горизонте. Этот посох наделит своего владельца решимостью шагнуть в бездну.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3485065950,
+    "source": "The mandibles of the staff open towards the skies like a snapjaw's maw, looking to drag prey down to the depths of the moor... Powerful magic cast through this weapon can damn anyone to darkness.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Жвалы этого посоха раскрыты подобно челюстям зубохвата, готового мигом утащить зазевавшуюся жертву на дно топи. Могущественная магия, пронизывающая это оружие, может отправить любого врага во тьму.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Жвалы этого посоха раскрыты подобно челюстям зубохвата, готового мигом утащить зазевавшуюся жертву на дно топи. Могущественная магия, пронизывающая это оружие, может отправить любого врага во тьму.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2008760363,
+    "source": "<i>\"A staff of my own design. The dome that encapsulates the tip can contain highly concentrated bolts of energy before releasing them into the spell of my choosing. The quilted leather along the hilt adds a refined touch, I believe.\"</i>\n\n- Eldermere, Chief Engineer\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "<i>«Посох моей собственной разработки. Купол, охватывающий наконечник, позволяет создавать сверхмощные заряды энергии, а после высвободить их в виде выбранного мной заклинания. Покрытая стеганой кожей рукоять придает немного изысканности».</i>\n\n— Эльдермер, главный инженер\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "<i>«Посох моей собственной разработки. Купол, охватывающий наконечник, позволяет создавать сверхмощные заряды энергии, а после высвободить их в виде выбранного мной заклинания. Покрытая стёганой кожей рукоять придаёт немного изысканности».</i>\n\n— Эльдермер, главный инженер\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1217601385,
+    "source": "A mighty relic, able to provide solace amidst chaos. The previous owner might have been a retired hero. \n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Могучий артефакт, несущий покой среди хаоса. Его предыдущим владельцем, возможно, был герой в отставке.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Могучий артефакт, несущий покой среди хаоса. Его предыдущим владельцем, возможно, был герой в отставке.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 299056728,
+    "source": "<i>\"Gaze into the orb,\"</i> the Oracle said, eyes fixated on her staff. <i>\"It shows the past, the present, and the future — and they're all veiled in blue rot\".</i>\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "<i>«Вглядись в сферу</i>, – приказала прорицательница, не спуская глаз со своего посоха. – <i>В ней ты увидишь прошлое, настоящее и будущее, пронизанные синим гниением».</i>\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "<i>«Вглядись в сферу</i>, – приказала прорицательница, не спуская глаз со своего посоха. – <i>В ней ты увидишь прошлое, настоящее и будущее, пронизанные синим гниением».</i>\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 420375616,
+    "source": "A basic magical staff that is powered by the wielder's spirituality.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Простой магический посох, сила которого зависит от владельца.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Простой магический посох, сила которого зависит от силы духа его обладателя.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1495573432,
+    "source": "A sequence of words is etched along the handle. They feel vaguely familiar to you. \n\n<i>I fly so high, I may never come down\nI dance on the sun, whole body ablaze\nMy cup's always full, I'd drink till I drown\nIn liquid light and limerence, until I feel dazed</i>\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "На рукояти выгравирована надпись, которая кажется смутно знакомой:\n\n<i>Я взлетаю так высоко, что, может, уже не спущусь.\nЯ танцую на солнце, все тело объято сияньем.\nМоя чаша вечно полна, я пью, пока не напьюсь\nЖидкого света любви — и не потеряю сознанье.</i>\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "На рукояти выгравирована надпись, которая кажется смутно знакомой:\n\n<i>Я взлетаю так высоко, что, может, уже не спущусь.\nЯ танцую на солнце, всё тело объято сияньем.\nМоя чаша вечно полна, я пью, пока не напьюсь\nЖидкого света любви — и не потеряю сознанье.</i>\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2462307050,
+    "source": "A staff that was used by magical torchbearers of bygone days. They'd illuminate uncharted caves to claim even the furthest corners of the Albaneve Summits as parts of the northern empire. The scouting went well until the Cyclopes learned that the torchbearers were feeble mages whose light could be snuffed out easily with a decisive boulder toss.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Посох, подобные которому использовали маги-факелоносцы былой эпохи, чтобы освещать неизведанные пещеры в самых дальних уголках Альбаневских вершин и провозглашать их частью северной империи. Все шло хорошо, пока циклопы не выяснили, что маги при всей их мощи плохо переносят прямое попадание валуном.\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Посох, подобные которому использовали маги-факелоносцы былой эпохи, чтобы освещать неизведанные пещеры в самых дальних уголках Альбаневских вершин и провозглашать их частью северной империи. Всё шло хорошо, пока циклопы не выяснили, что маги при всей их мощи плохо переносят прямое попадание валуном.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 80567700,
+    "source": "This staff is powered by an orb that attracts lightning during thunderstorms. It stores the captured electricity and can unleash it again at a later point.\n\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "Этот посох содержит внутри сферу, которая впитывает молнии во время грозы. Это позволяет накапливать энергию электричества, чтобы затем обрушивать ее на врагов.\n\n\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Этот посох содержит внутри сферу, которая впитывает молнии во время грозы. Это позволяет накапливать энергию электричества, чтобы затем обрушивать её на врагов.\n\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4068018102,
+    "source": "\n<b>Spellcasting:</b> \nEquip a <b>Staff and Spell Charges</b>, then use <b>Mana</b> to cast.",
+    "original": "\n<b>Произнесение заклинаний:</b> \nВыберите <b>посох и заряд</b> и произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "\n<b>Сотворение заклинаний:</b>\nЭкипируйте <b>посох и заряды заклинаний</b>. Сотворение заклинаний расходует <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 586327163,
+    "source": "Charge",
+    "original": "Подготовить",
+    "translation": "Выбрать заклинание",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3999685665,
+    "source": "Root Staff",
+    "original": "Корнепосох",
+    "status": "unchanged"
+  },
+  {
+    "id": 2427697673,
+    "source": "Summons rescued survivors into your bases around a Flame Altar.",
+    "original": "Отправляет спасенных выживших к алтарю Пламени в вашей ставке.",
+    "translation": "Отправляет спасённых выживших к алтарю Пламени в вашей ставке.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3564499425,
+    "source": "Dark Staff",
+    "original": "Темный посох",
+    "translation": "Тёмный посох",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2004299465,
+    "source": "Staff Of The Serpent",
+    "original": "Посох Змея",
+    "status": "unchanged"
+  },
+  {
+    "id": 685626748,
+    "source": "Gleaming Staff",
+    "original": "Сияющий посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 1018964376,
+    "source": "Shepherd's Staff",
+    "original": "Посох пастыря",
+    "status": "unchanged"
+  },
+  {
+    "id": 1785973408,
+    "source": "Staff of the Taurus",
+    "original": "Посох тельца",
+    "status": "unchanged"
+  },
+  {
+    "id": 2301772761,
+    "source": "Blackened Staff",
+    "original": "Почернелый посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 976574044,
+    "source": "Hopeful Glimmer",
+    "original": "Проблеск надежды",
+    "status": "unchanged"
+  },
+  {
+    "id": 2007285243,
+    "source": "Deceiving Staff",
+    "original": "Посох обмана",
+    "status": "unchanged"
+  },
+  {
+    "id": 98015022,
+    "source": "Clearwater Staff",
+    "original": "Посох чистой воды",
+    "status": "unchanged"
+  },
+  {
+    "id": 1927054710,
+    "source": "Vaporous Staff",
+    "original": "Непонятный посох",
+    "translation": "Туманный посох",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 959079868,
+    "source": "Summoning Staff",
+    "original": "Посох призыва",
+    "status": "unchanged"
+  },
+  {
+    "id": 4068616609,
+    "source": "Elder's Staff",
+    "original": "Посох старейшины",
+    "status": "unchanged"
+  },
+  {
+    "id": 1606327052,
+    "source": "Staff Of The Moor",
+    "original": "Болотный посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 41537577,
+    "source": "Luminary Staff",
+    "original": "Посох-светоч",
+    "status": "unchanged"
+  },
+  {
+    "id": 4146239606,
+    "source": "Stormbound Staff",
+    "original": "Штормовой посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 4251037847,
+    "source": "Staff of Guidance",
+    "original": "Путеводный посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 484195116,
+    "source": "Staff of the Ram",
+    "original": "Посох овна",
+    "status": "unchanged"
+  },
+  {
+    "id": 2552545351,
+    "source": "Crystalwater Staff",
+    "original": "Посох хрустальной воды",
+    "status": "unchanged"
+  },
+  {
+    "id": 2370486177,
+    "source": "Violet Storm",
+    "original": "Лиловая буря",
+    "status": "unchanged"
+  },
+  {
+    "id": 294131948,
+    "source": "Darya's Staff",
+    "original": "Посох Дарьи",
+    "status": "unchanged"
+  },
+  {
+    "id": 2774967732,
+    "source": "Beastmaster Shaman Staff",
+    "original": "Посох шамана-укротителя",
+    "status": "unchanged"
+  },
+  {
+    "id": 3398636824,
+    "source": "Sinister Crescent Staff",
+    "original": "Посох зловещего полумесяца",
+    "status": "unchanged"
+  },
+  {
+    "id": 4115686962,
+    "source": "Staff",
+    "original": "Посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 2380695473,
+    "source": "Shellcrown Staff",
+    "original": "Моллюсковый посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 1820350753,
+    "source": "Shroud Weaver",
+    "original": "Ткач Пелены",
+    "status": "unchanged"
+  },
+  {
+    "id": 2855674236,
+    "source": "Mirage",
+    "original": "Мираж",
+    "status": "unchanged"
+  },
+  {
+    "id": 4248114409,
+    "source": "Staff Of Reeds",
+    "original": "Камышовый посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 2708384127,
+    "source": "Eldermere's Staff",
+    "original": "Посох Эльдермера",
+    "status": "unchanged"
+  },
+  {
+    "id": 3314177815,
+    "source": "Undergrowth Staff",
+    "original": "Посох подлеска",
+    "status": "unchanged"
+  },
+  {
+    "id": 3392694132,
+    "source": "Shepherd's Lightning",
+    "original": "Молния пастыря",
+    "status": "unchanged"
+  },
+  {
+    "id": 4192671611,
+    "source": "Spiritual Cane",
+    "original": "Трость духа",
+    "status": "unchanged"
+  },
+  {
+    "id": 115169303,
+    "source": "Ony's Staff",
+    "original": "Посох Они",
+    "status": "unchanged"
+  },
+  {
+    "id": 626552450,
+    "source": "Torchlight Staff",
+    "original": "Факельный посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 3434372534,
+    "source": "Lightning Shaman Staff",
+    "original": "Посох электрошамана",
+    "status": "unchanged"
+  },
+  {
+    "id": 588371596,
+    "source": "Dragoncore Staff",
+    "original": "Посох драконьего духа",
+    "status": "unchanged"
+  },
+  {
+    "id": 605436158,
+    "source": "Oracle's Everblue",
+    "original": "Синева прорицательницы",
+    "status": "unchanged"
+  },
+  {
+    "id": 3021072948,
+    "source": "Enshrouded",
+    "original": "Под покровом Пелены",
+    "translation": "Пелена",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2460757849,
+    "source": "In Deadly Shroud",
+    "original": "В смертоносной Пелене",
+    "translation": "Смертоносная Пелена",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 610357958,
+    "source": "Search this area",
+    "original": "Исследуйте эту область",
+    "status": "unchanged"
+  },
+  {
+    "id": 815506144,
+    "source": "Location below",
+    "original": "Место ниже",
+    "status": "unchanged"
+  },
+  {
+    "id": 2344821301,
+    "source": "Location above",
+    "original": "Место выше",
+    "status": "unchanged"
+  },
+  {
+    "id": 2152398522,
+    "source": "Leave now!",
+    "original": "Живо назад!",
+    "status": "unchanged"
+  },
+  {
+    "id": 1269524269,
+    "source": "Waypoint reached",
+    "original": "Путевая точка достигнута",
+    "status": "unchanged"
+  },
+  {
+    "id": 1077149706,
+    "source": "Caution",
+    "original": "Внимание",
+    "translation": "Осторожно",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 166902427,
+    "source": "In Deadly Shroud",
+    "original": "В смертоносной Пелене",
+    "translation": "Смертоносная Пелена",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2034014687,
+    "source": "Enshrouded",
+    "original": "Под покровом Пелены",
+    "translation": "Пелена",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2732427573,
+    "source": "Enshrouded",
+    "original": "Enshrouded",
+    "status": "unchanged"
+  },
+  {
+    "id": 500866020,
+    "source": "Shoot down beehives from trees to retrieve honey and wax. Be careful! The hives are usually protected by their swarm.",
+    "original": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мед и воск. Будьте осторожен! Обычно ульи находятся под защитой своего роя.",
+    "translation": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мед и воск. Осторожно! Обычно ульи находятся под защитой своего роя.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1314644360,
+    "source": "How close you currently are to suffering Hypothermia.",
+    "original": "Насколько ты сейчас близок к тому, чтобы страдать Переохлаждение.",
+    "translation": "Насколько вы близки к Переохлаждению.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 3981827201,
+    "source": "A rugged-looking stone road material made from jagged rocks. Be careful where you step!",
+    "original": "Прочный на вид материал каменной дороги, сделанный из зазубренных камней. Будь осторожен, куда ступаешь!",
+    "translation": "Прочный на вид материал каменной дороги, сделанный из зазубренных камней. Смотрите под ноги!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2766790054,
+    "source": "A robust, small sea lily fossil. No matter how you turn it, you're always greeted by a tendril or imprint.\n\nThis collectible is found in the Nomad Highlands.",
+    "original": "Крепкая, небольшая окаменелость морской лилии. Как бы ты его ни повернул, тебя всегда встретит усик или отпечаток.\n\nЭтот коллекционный предмет можно найти в Нагорья кочевников.",
+    "translation": "Крепкая, небольшая окаменелость морской лилии. Как ни поверни, увидишь усик или отпечаток.\n\nЭтот коллекционный предмет можно найти в Нагорья кочевников.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 495471184,
+    "source": "The four-way cage around the mace's core forms an outward radiating crown when raised above the wielder's head. This serves as a final fanfare to victims before they're crushed at their ruler's feet.\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "Когда эту булаву поднимают над головой, четырехсторонняя рама вокруг сердцевины оружия напоминает корону... и служит врагам предзнаменованием грядущей гибели.\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "Когда эту булаву поднимают над головой, четырехсторонняя рама вокруг сердцевины оружия напоминает корону... и служит врагам предзнаменованием грядущей гибели.\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 531208364,
+    "source": "A heavy blade that's split alongside the central ridge. Caution is advised, as some believe it to be a forked-tongued omen that taints the wielder's heart with lies.\n<i>Yet, their caution spells weakness, and their words drip with envy... They would wield it if they could. Why shouldn't you?</i>\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "Тяжелый клинок, раздвоенный вдоль ребра жесткости. Обращаться с этим оружием следует крайне осторожно. Многие полагают, что этот двуязычный убийца отравляет сердце владельца ложью.\n<i>Впрочем, осторожность означает слабость... и зависть. Любой с удовольствием взялся бы за рукоять этого меча — так почему бы это не сделать вам?</i>\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "Тяжелый клинок, раздвоенный вдоль ребра жесткости. Обращаться с этим оружием следует крайне осторожно. Многие полагают, что этот двуязычный убийца отравляет сердце владельца ложью.\n<i>Впрочем, осторожность означает слабость... и зависть. Любой с удовольствием взялся бы за рукоять этого меча — так почему бы это не сделать вам?</i>\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 1012220082,
+    "source": "Step only where you remain unseen, strike those whose eyes are blinded by your glint in the half-light.\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.\n\n<b>Riposte Kick:</b>\nAllows you to perform a <b>Kick</b> attack shortly after parrying an enemy. \nIt also deals <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. ",
+    "original": "Ступайте лишь там, где вас никто не увидит. Поражайте тех, чьи глаза ослеплены вашим блеском в полумраке.\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Пинок-рипост:</b>\nПозволяет выполнить <b>пинок</b> вскоре после парирования.\nЭта атака вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению вражеской <i>шкалы оглушения</i>. ",
+    "translation": "Ступайте лишь там, где вас никто не увидит. Поражайте тех, чьи глаза ослеплены вашим блеском в полумраке.\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Пинок-рипост:</b>\nПозволяет выполнить <b>пинок</b> вскоре после парирования.\nЭта атака вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению вражеской <i>шкалы оглушения</i>. ",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2076591462,
+    "source": "<b>Shroud Imbued</b>:\nThis weapon has been enshrouded. It can only be found inside Shroud Lairs.",
+    "original": "<b>Окутанное оружие</b>:\nЭто оружие окутано Пеленой. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2178456289,
+    "source": "The arrow's shadow darts across the battlefield. Its presence is swift and fleeting, a daydream carried by a gust of wind — but its impact is precisely devastating.\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "По полю битвы проносится тень стрелы, чье присутствие мимолетно и подобно унесенному ветром дневному сну... но ваша цель ее непременно почувствует.\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "По полю битвы проносится тень стрелы, чье присутствие мимолетно и подобно унесенному ветром дневному сну... но ваша цель ее непременно почувствует.\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2327903934,
+    "source": "Rays of steel stretch outward from the sword handle's guard. They resemble the final light of the sun before an eclipse.\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "Из гарды этого меча тянутся стальные лучи, которые напоминающие последний отблеск солнца перед затмением.\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "Из гарды этого меча тянутся стальные лучи, которые напоминающие последний отблеск солнца перед затмением.\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2641348633,
+    "source": "A decisive strike, freshly spilled blood, and a silence that follows — such are the impressions of a fleeting rush.\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "Решительный удар, свежая кровь, а после – тишина. Таков результат удара этим оружием.\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "Решительный удар, свежая кровь, а после – тишина. Таков результат удара этим оружием.\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 2951031707,
+    "source": "<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3602969065,
+    "source": "A heavy weapon, fit for descending any abyss — both literally and figuratively.\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.",
+    "original": "Тяжелое оружие, с которым нестрашно пасть на самое дно – как в прямом, так и переносном смысле.\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "translation": "Тяжелое оружие, с которым нестрашно пасть на самое дно – как в прямом, так и переносном смысле.\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 3658899268,
+    "source": "A Shroud-tainted wand which radiates darkness. You feel that using it will widen a hidden void beneath Embervale, slowly growing in obscurity, swallowing all around... but perhaps using it once or twice won't hurt?\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Оскверненный Пеленой жезл, источающий тьму. Взявший его в руки ощутит присутствие под Эмбервэйлом незримой пустоты, что медленно растет и поглощает все вокруг. Впрочем, взмахнуть этим жезлом раз-другой вряд ли будет опасно, правда?\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Оскверненный Пеленой жезл, источающий тьму. Взявший его в руки ощутит присутствие под Эмбервэйлом незримой пустоты, что медленно растет и поглощает все вокруг. Впрочем, взмахнуть этим жезлом раз-другой вряд ли будет опасно, правда?\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "category": "auto",
+    "status": "draft"
+  },
+  {
+    "id": 649377813,
+    "source": "Remain keen-eyed as a hawk with this eerie hood.",
+    "original": "Оставайтесь зорким, как ястреб, с этим жутким капюшоном.",
+    "translation": "В этом жутком капюшоне вы не уступите ястребу в зоркости.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1705407368,
+    "source": "Remain unseen and strike from the shadows with this formidable archer's hood.",
+    "original": "Оставайтесь незамеченным и наносите удары из тени благодаря этому грозному капюшону лучника.",
+    "translation": "В этом грозном капюшоне лучника легко скрываться от врагов и наносить удары из тени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2028005643,
+    "source": "<b>Crafting a Glider</b> will allow you to reach distant locations or to cross enshrouded valleys unharmed. It can be crafted at a <b><craftingstation>Workbench</craftingstation></b> from <b>Shroud Wood</b>. \n\nYou can acquire Shroud Wood by venturing beneath the Shroud.\n\nBe wary of consuming <b>Stamina</b> while using the <b>Glider</b> to reach new locations.",
+    "original": "<b>Изготовление планера</b> позволит добраться до отдалённых мест или невредимым пересечь покрытые Пеленой долины. Его можно изготовить на <b>верстаке</b> из <b>дерева Пелены</b>. \n\nЭтот тип дерева вы можете найти, исследуя Пелену.\n\nОбращайте внимание на расход <b>выносливости</b>, когда используете <b>планер</b>, чтобы добираться до новых мест.",
+    "translation": "<b>Смастерите планер</b>, чтобы добираться до далёких мест и безопасно перелетать через долины, окутанные Пеленой. Планер можно изготовить на <b><craftingstation>верстаке</craftingstation></b> из <b>запеленённого дерева</b>.\n\nТакую древесину можно найти в Пелене.\n\nСледите за запасом <b>выносливости</b> во время полёта на <b>планере</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2965303956,
+    "source": "This sturdy Mercenary Helmet protects your eyes and hides your expression, making you appear fearless and intimidating.",
+    "original": "Этот прочный шлем защищает глаза и скрывает выражение лица, заставляя вас казаться неустрашимым и пугающим.",
+    "translation": "Этот прочный шлем защищает глаза и скрывает выражение лица. В нём вы выглядите грозно и бесстрашно.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1343971588,
+    "source": "You need a Construction Hammer to build <b>shelter</b>.\n\n<b>Craft a Construction Hammer</b> in the Manual Crafting tab. Select the desired blocks and blueprints to build while using the Construction Hammer.\n\nYou can craft building blocks at the <craftingstation>Workbench</craftingstation>.",
+    "original": "Для возведения <b>убежища</b> тебе понадобится строительный молот.\n\n<b>Изготовить его</b> можно во вкладке «Создание вручную». Выберите нужные для строительства блоки и чертежи с помощью молота.\n\nВы можете изготавливать строительные блоки на верстаке.",
+    "translation": "Чтобы построить <b>убежище</b>, вам понадобится строительный молот.\n\n<b>Изготовьте молот</b> на вкладке «Создание вручную». Возьмите его в руки и выберите нужные блоки и чертежи.\n\nСтроительные блоки можно изготовить на <craftingstation>верстаке</craftingstation>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2490005773,
+    "source": "<b>Craft and place a factory</b> in your base to use it. If multiple crafting recipes are available or possible, select the desired recipe in the factory menu at the top with <b>\"browse recipes\"</b> before crafting.\n\nSelect the items needed for processing and <b>place them into the factory inventory</b>. The factory will <b>process</b> the raw materials into higher quality ingredients or items once it receives the correct item input.\n\nCheck your factory again after <b>time</b> has passed to retrieve the final product from the factory inventory.",
+    "original": "<b>Создай и размести ремесленный объект</b> в своей ставке, чтобы получить доступ к нему. Если располагаешь несколькими чертежами, <b>просмотри их</b> и выберите нужный в меню ремесленного объекта в верхней части экрана.\n\nВыдели предметы, которые хочешь использовать в производстве, и <b>перемести их в меню ремесленного объекта</b>. Когда наберется достаточное количество сырья, оно будет <b>преобразовано</b> в более качественные материалы или предметы.\n\nПроцесс требует <b>времени</b>: чтобы забрать результат производства, придется подождать.",
+    "translation": "<b>Создайте и разместите ремесленный объект</b> в своей ставке. Если доступно несколько чертежей, <b>просмотрите их</b> и выберите нужный в верхней части меню ремесленного объекта.\n\nВыберите сырьё для переработки и <b>переместите его в инвентарь ремесленного объекта</b>. Когда сырья будет достаточно, ремесленный объект <b>переработает</b> его в материалы более высокого качества или готовые предметы.\n\nПереработка требует <b>времени</b>. Вернитесь позже и заберите готовые материалы или предметы из инвентаря ремесленного объекта.",
     "category": "auto",
     "status": "test"
   }

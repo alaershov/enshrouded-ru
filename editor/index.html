@@ -19,7 +19,6 @@
     <button id="bTab"><i data-i="pulse"></i>Эффекты</button>
     <button id="qTab"><i data-i="scroll"></i>Задания</button>
     <button id="lTab"><i data-i="note"></i>Записки</button>
-    <button id="gTab"><i data-i="book"></i>Глоссарий</button>
   </nav>
   <div class="spacer"></div><span class="version"><span></span><span id="version">Локально</span></span>
   <button id="help" class="icon" title="Горячие клавиши" aria-label="Горячие клавиши"><i data-i="keyboard"></i></button>
@@ -106,6 +105,8 @@
           <span class="divider"></span>
           <button data-insert="k" title="Переменная">%k</button>
           <button data-insert="nbsp" title="Неразрывный пробел (Ctrl + Shift + Пробел)" aria-label="Неразрывный пробел" aria-keyshortcuts="Control+Shift+Space"><span class="nbsp" aria-hidden="true">&nbsp;</span>NBSP</button>
+          <button data-insert="dash" title="Длинное тире" aria-label="Длинное тире">—</button>
+          <button data-insert="quotes" title="Кавычки-ёлочки" aria-label="Кавычки-ёлочки">«»</button>
           <button data-insert="line" title="Перенос строки" aria-label="Перенос строки"><i data-i="return"></i></button>
           <button id="tags" title="Вставить тег" aria-label="Вставить тег"><i data-i="code"></i></button>
           <div class="spacer"></div>
@@ -144,8 +145,8 @@
         <div id="orderHint" aria-live="polite"></div>
       </div>
       <div id="problems" hidden></div>
-      <div class="line checks"><button id="validation" class="plain" aria-controls="passed" aria-expanded="false"><i data-i="shield"></i><span></span><i data-i="down"></i></button><div class="spacer"></div><button id="termsFor" class="plain" hidden></button></div>
-      <div id="passed" hidden></div><div id="related" hidden></div>
+      <div class="line checks"><button id="validation" class="plain" aria-controls="passed" aria-expanded="false"><i data-i="shield"></i><span></span><i data-i="down"></i></button></div>
+      <div id="passed" hidden></div>
       <details id="allowed" hidden><summary></summary><div id="allowedList"></div></details>
       <div class="actions line">
         <button class="plain" id="remove"><i data-i="trash"></i>Удалить правку</button>
@@ -181,14 +182,6 @@
     </div>
   </section>
 </main>
-<section id="glossary" hidden>
-  <div class="glossWrap">
-    <div class="line"><h1>Глоссарий</h1><span class="count" id="termCount"></span><div class="spacer"></div><button class="gold" id="addTerm"><i data-i="plus"></i>Добавить термин</button></div>
-    <p>Подсказки для редактора. Изменение термина не заменяет текст в игре.</p>
-    <label class="search"><i data-i="search"></i><input type="search" id="termQuery" placeholder="Найти термин" aria-label="Найти термин"></label>
-    <div id="terms"></div>
-  </div>
-</section>
 <dialog id="modal" aria-labelledby="modalTitle"><div class="line"><h2 id="modalTitle"></h2><div class="spacer"></div><button class="icon" aria-label="Закрыть" id="close"><i data-i="x"></i></button></div>
   <form id="form"><div id="modalBody"></div><div id="dialogError" role="alert"></div><div id="modalBtns"></div></form>
 </dialog>

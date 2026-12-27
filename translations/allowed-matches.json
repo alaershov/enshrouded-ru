@@ -75,5 +75,93 @@
       "nomad highlands"
     ],
     "ru": "нагорья кочевников"
+  },
+  {
+    "ids": [
+      2996271277,
+      3225554412
+    ],
+    "en": [
+      "skillshot",
+      "skill shot"
+    ],
+    "ru": "меткий выстрел"
+  },
+  {
+    "ids": [
+      2779895156,
+      2996271277
+    ],
+    "en": [
+      "skill shot",
+      "skillshot"
+    ],
+    "ru": "меткий выстрел"
+  },
+  {
+    "ids": [
+      302477978,
+      3021072948
+    ],
+    "en": [
+      "shroud",
+      "enshrouded"
+    ],
+    "ru": "пелена"
+  },
+  {
+    "ids": [
+      1353252917,
+      3021072948
+    ],
+    "en": [
+      "the shroud",
+      "enshrouded"
+    ],
+    "ru": "пелена"
+  },
+  {
+    "ids": [
+      1589890446,
+      3021072948
+    ],
+    "en": [
+      "shroud",
+      "enshrouded"
+    ],
+    "ru": "пелена"
+  },
+  {
+    "ids": [
+      1855278674,
+      3021072948
+    ],
+    "en": [
+      "shroud",
+      "enshrouded"
+    ],
+    "ru": "пелена"
+  },
+  {
+    "ids": [
+      3021072948,
+      3866483624
+    ],
+    "en": [
+      "enshrouded",
+      "shroud"
+    ],
+    "ru": "пелена"
+  },
+  {
+    "ids": [
+      2076591462,
+      2951031707
+    ],
+    "en": [
+      "<b>shroud imbued</b>: this weapon has been enshrouded. it can only be found inside shroud lairs.",
+      "<b>shroud imbued</b>: this weapon has been enshrouded and deals heavy shroud damage. it can only be found inside shroud lairs."
+    ],
+    "ru": "<b>сила пелены:</b> оружие пропитано силой пелены и наносит большой урон от пелены. подобные предметы встречаются только в логовищах пелены."
   }
 ]

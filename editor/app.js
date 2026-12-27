@@ -26,7 +26,7 @@ const icons = {
   shield:'m12 2 8 3v6q0 7-8 11-8-4-8-11V5Zm-4 10 3 3 5-6',
   trash:'M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7',
   save:'M3 3h14l4 4v14H3ZM7 3v6h9V3M7 21v-8h10v8',
-  plus:'M12 4v16M4 12h16',warning:'M12 3 2 21h20ZM12 9v5m0 3v.2',check:'m5 12 5 5L20 6'
+  warning:'M12 3 2 21h20ZM12 9v5m0 3v.2',check:'m5 12 5 5L20 6'
 }
 const icon = name => '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[name]+'"/></svg>'
 document.querySelectorAll('[data-i]').forEach(el => el.outerHTML=icon(el.dataset.i))
@@ -47,7 +47,7 @@ const messages = {
 let catalog,viewer,translationMatches,catalogMode
 const trail=[]
 const options = (obj,selected) => Object.entries(obj).map(([id,v])=>'<option value="'+esc(id)+'" '+(selected===id?'selected':'')+'>'+esc(v)+'</option>').join('')
-let data, rows=[], current, terms=[], tab='all', termMode=false, saving=false
+let data, rows=[], current, tab='all', saving=false
 let order=[], enOrder=[], ruOrder=[], diffParts
 const savedOrder=()=>current.edit?.argumentOrder??ruOrder
 const size=60
@@ -182,7 +182,7 @@ function renderProgress(){
     button.querySelector('b').textContent=fmt(counts[status])
     button.setAttribute('aria-pressed',String(filters.status===status))
   }
-  $('progress').hidden=!!catalogMode||termMode
+  $('progress').hidden=!!catalogMode
 }
 function showCategoryProgress(){
   if(saving)return
@@ -502,8 +502,6 @@ function show() {
   $('passed').hidden=true
   $('validation').setAttribute('aria-expanded','false')
   $('allowed').open=false
-  $('related').hidden=true
-  related()
   validate()
   $('workspace').scrollTop=0
 }
@@ -573,13 +571,6 @@ function validate(){
   $('remove').disabled=saving
   $('save').title=approving?'Утвердить официальный перевод':original?'Выбери «Утверждено без правок»':!valid?'Проверь порядок %k':flags.length&&!draft?'Исправь замечания или выбери черновик':'Сохранить в translations/ru.json'
 }
-function related() {
-  if(!current)return
-  const matches=terms.filter(t=>norm(current.en).includes(norm(t.en)))
-  $('termsFor').hidden=!matches.length
-  $('termsFor').innerHTML=icon('book')+'Термины · '+matches.length+icon('down')
-  $('related').innerHTML=matches.map(t=>'<button data-term="'+esc(t.ru)+'">'+esc(t.en)+' → '+esc(t.ru)+'</button>').join('')
-}
 async function updateRow(action,{keepCard=false,advance=false}={}) {
   if(saving)return
   const editing=document.activeElement===translation
@@ -634,9 +625,9 @@ function insert(tag,word) {
   const field=$('translation')
   if (saving) return
   const {selectionStart:a,selectionEnd:b}=field
-  const single=word??({k:'%k',nbsp:'\u00a0',line:'\n'})[tag]
-  const open=single??'<'+tag+'>'
-  const text=single??open+field.value.slice(a,b)+'</'+tag.split('=')[0]+'>'
+  const single=word??({k:'%k',nbsp:'\u00a0',dash:'—',line:'\n'})[tag]
+  const [open,close]=tag==='quotes'?['«','»']:['<'+tag+'>','</'+tag.split('=')[0]+'>']
+  const text=single??open+field.value.slice(a,b)+close
   field.setRangeText(text,a,b,'end')
   field.focus()
   if (single===undefined) field.setSelectionRange(a+open.length,b+open.length)
@@ -722,7 +713,7 @@ function goRow(row){
   if(!row)return
   guard(()=>{
     remember()
-    switchMode(false)
+    switchMode()
     $('translations').classList.add('opened')
     filters={...defaults}
     tab='all'
@@ -738,7 +729,7 @@ function goResource(item,focusId){
     if(dirty())show()
     if(trail.at(-1)?.resource?.selected===item)return goBack()
     remember()
-    switchMode(false,item.kind,{selected:item,focusId})
+    switchMode(item.kind,{selected:item,focusId})
   })
 }
 function goBack(){
@@ -746,9 +737,9 @@ function goBack(){
   if(!state)return
   if(state.resource){
     if(dirty())show()
-    switchMode(false,state.resource.kind,state.resource)
+    switchMode(state.resource.kind,state.resource)
   }else{
-    switchMode(false)
+    switchMode()
     filters=state.filters
     tab=state.tab
     $('query').value=state.query
@@ -875,69 +866,29 @@ function help() {
     '<p>Готовность учитывает оба вида утверждения. Нажми счётчик статуса, чтобы отфильтровать строки. Повторное нажатие снимает фильтр.</p>'+
     '<p>П1–П5 показывают приоритет проверки. Сначала проверь П1. Нажми на приоритет в карточке, чтобы изменить его. Замечание не всегда означает ошибку.</p>')
 }
-function switchMode(glossary,kind,selection) {
+function switchMode(kind,selection) {
   if(catalogMode)viewer.save()
-  termMode=glossary
   catalogMode=kind
-  $('glossary').hidden=!glossary
   $('items').hidden=!kind
-  $('translations').hidden=glossary||!!kind
-  $('progress').hidden=glossary||!!kind||!viewer
-  $('tTab').classList.toggle('active',!glossary&&!kind)
+  $('translations').hidden=!!kind
+  $('progress').hidden=!!kind||!viewer
+  $('tTab').classList.toggle('active',!kind)
   for(const [key,meta] of Object.entries(kinds))$(meta.tab).classList.toggle('active',kind===key)
-  $('gTab').classList.toggle('active',glossary)
   showTrail()
-  if(glossary) renderTerms()
-  else if(kind) viewer.open(kind,selection)
-  else related()
+  if(kind) viewer.open(kind,selection)
   document.title=document.querySelector('nav button.active').textContent+' · Enshrouded RU'
 }
-function renderTerms() {
-  $('termCount').textContent=fmt(terms.length)
-  const q=norm($('termQuery').value.trim())
-  const btn=(i,op,name,label)=>'<button type="button" class="icon" data-op="'+op+'" data-index="'+i+'" title="'+label+'" aria-label="'+label+'">'+icon(name)+'</button>'
-  $('terms').innerHTML=terms.map((t,i)=>({...t,i})).filter(t=>norm(t.en+' '+t.ru).includes(q))
-    .sort((a,b)=>a.en.localeCompare(b.en,'en')).map(t=>'<div class="term"><b>'+esc(t.en)+'</b><span>'+esc(t.ru)+'</span>'+
-      btn(t.i,'find','search','Найти строки')+btn(t.i,'edit','feather','Изменить термин')+btn(t.i,'remove','trash','Удалить термин')+'</div>').join('')||'<p>Нет терминов</p>'
-}
-function termDialog(before=null,remove=false) {
-  const fields='<label>Английский термин<input id="enTerm" maxlength="250" required value="'+esc(before?.en??'')+'"></label><label>Русский перевод<input id="ruTerm" maxlength="250" required value="'+esc(before?.ru??'')+'"></label>'
-  modal(remove?'Удалить термин?':before?'Изменить термин':'Добавить термин',
-    remove?'<p>'+esc(before.en)+' → '+esc(before.ru)+'</p>':fields,remove?'Удалить':'Сохранить',async()=>{
-      const result=await api('term',{before,remove,en:$('enTerm')?.value,ru:$('ruTerm')?.value})
-      terms=result.terms
-      renderTerms()
-      related()
-      toast(remove?'Термин удалён':'Термин сохранён')
-    },'Отмена',remove)
-}
-$('terms').onclick=e=>{
-  const b=e.target.closest('[data-op]')
-  if(!b)return
-  const term=terms[b.dataset.index]
-  if (b.dataset.op==='find') guard(()=>{
-    switchMode(false)
-    filters={...defaults}; tab='all'
-    $('query').value=term.en
-    $('translations').classList.remove('opened')
-    filter()
-  })
-  else termDialog(term,b.dataset.op==='remove')
-}
-$('termQuery').oninput=renderTerms
-$('addTerm').onclick=()=>termDialog()
-$('gTab').onclick=()=>switchMode(true)
 for(const [kind,meta] of Object.entries(kinds))$(meta.tab).onclick=()=>guard(()=>{
   if(!viewer)return
   if(catalogMode===kind){$('items').classList.remove('opened');return}
   if(dirty())show()
   if(trail.at(-1)?.resource?.kind===kind)return goBack()
   trail.length=0
-  switchMode(false,kind)
+  switchMode(kind)
 })
 $('tTab').onclick=()=>{
   if(catalogMode&&trail.at(-1)?.row)return goBack()
-  switchMode(false)
+  switchMode()
 }
 $('build').onclick=build
 $('install').onclick=install
@@ -998,8 +949,7 @@ $('problems').onclick=$('allowedList').onclick=e=>{
   if(button.dataset.row)goRow(catalog.byId.get(Number(button.dataset.row)))
   else if(button.dataset.match)decideMatch(catalog.byId.get(Number(button.dataset.match)),e.currentTarget===$('problems'))
 }
-$('termsFor').onclick=()=>$('related').hidden=!$('related').hidden
-$('related').onclick=e=>{if(e.target.dataset.term) insert('',e.target.dataset.term)}
+
 $('save').onclick=()=>write()
 $('approveTest').onclick=()=>{
   if(saving||dirty()||translationQueue(current)!=='test')return
@@ -1038,8 +988,8 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copy(current[b
 document.addEventListener('keydown',e=>{
   if ($('modal').open || !data) return
   const key=e.code
-  if(e.ctrlKey && key==='KeyS'){e.preventDefault();if(current&&!termMode&&!catalogMode)write();return}
-  if(!termMode && !catalogMode && e.altKey && ['ArrowDown','ArrowUp'].includes(key)){
+  if(e.ctrlKey && key==='KeyS'){e.preventDefault();if(current&&!catalogMode)write();return}
+  if(!catalogMode && e.altKey && ['ArrowDown','ArrowUp'].includes(key)){
     e.preventDefault(); $(key==='ArrowDown'?'next':'prev').click()
   }
   if(e.ctrlKey && !e.altKey && e.target===$('translation')){
@@ -1050,7 +1000,7 @@ document.addEventListener('keydown',e=>{
     e.preventDefault()
     $('translations').classList.remove('opened')
     $('items').classList.remove('opened')
-    $(termMode?'termQuery':catalogMode?'itemQuery':'query').focus()
+    $(catalogMode?'itemQuery':'query').focus()
   }
 })
 async function start() {
@@ -1062,7 +1012,6 @@ async function start() {
     $('diff').parentElement.hidden=true
     toast('Для изменения порядка %k и подсветки отличий перезапусти сервер редактора и обнови страницу.')
   }
-  terms=data.terms
   const {stale,...selectable}=statuses
   $('status').innerHTML=options(selectable)
   $('totals').innerHTML=Object.entries(statuses).map(([status,label])=>

@@ -40,7 +40,6 @@ async function body(req: IncomingMessage) {
   throw new Problem('Неверный JSON')
 }
 
-type Term = {en: string, ru: string}
 type AllowedMatch = {ids:number[], en:string[], ru:string}
 const read = (file: string) => JSON.parse(readFileSync(file,'utf8'))
 
@@ -72,7 +71,6 @@ function translationRow(data: Snapshot, input: any, previous?: TranslationRow): 
 
 export function makeEditor(dir = root, install = installKiln) {
   const translations = join(dir,'translations','ru.json')
-  const glossary = join(dir,'translations','glossary.json')
   const snapshot = join(dir,'data','current.json')
   const catalog = join(dir,'data','catalog.json')
   const assignments = join(dir,'translations','categories.json')
@@ -116,23 +114,6 @@ export function makeEditor(dir = root, install = installKiln) {
   }
 
   function change(route: string, input: any) {
-    if (route === '/api/term') {
-      const terms: Term[] = read(glossary)
-      const i = terms.findIndex(t=>t.en === input.before?.en)
-      if (!isDeepStrictEqual(terms[i] ?? null, input.before)) throw new Problem(conflict,409)
-      if (input.remove && i >= 0) terms.splice(i,1)
-      else {
-        if (!validText(input.en,250) || !validText(input.ru,250) || !input.en.trim() || !input.ru.trim())
-          throw new Problem('Заполни оба поля термина')
-        const term = {en:input.en.trim(),ru:input.ru.trim()}
-        if (terms.some((t,j)=>i!==j && t.en.toLowerCase()===term.en.toLowerCase()))
-          throw new Problem('Такой термин уже есть в глоссарии')
-        if (i === -1) terms.push(term)
-        else terms[i] = term
-      }
-      replace(glossary,terms)
-      return { terms }
-    }
     const data = current()
     if (input.version !== data.version) throw new Problem(conflict,409)
     if (route === '/api/priority') {
@@ -229,7 +210,7 @@ export function makeEditor(dir = root, install = installKiln) {
       }
       if (req.method !== 'GET') throw new Problem('Метод недоступен',405)
       if (route === '/api/data')
-        return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,supportsKiln:true,rows:read(translations),terms:read(glossary),...reviewData(dir,current()),
+        return send({...current(),supportsArgumentOrder:true,supportsUnchanged:true,supportsKiln:true,rows:read(translations),...reviewData(dir,current()),
           catalog:getCatalog(current().version),overrides:overrides(),manualPriorities:currentPriorities(current()),allowedMatches:allowedMatches()})
       const file = resources.get(route)
       if (!file) throw new Problem('Не найдено',404)

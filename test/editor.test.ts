@@ -111,7 +111,6 @@ async function fixture(t: import('node:test').TestContext, install?:Parameters<t
     version:'1', en:{7:'Power %k',8:'Play'},ru:{7:'Сила %k',8:'Играть'}
   }))
   writeFileSync(join(root,'translations/ru.json'),'[]')
-  writeFileSync(join(root,'translations/glossary.json'),'[]')
   server.listen(0,'127.0.0.1')
   await once(server,'listening')
   const address=server.address()
@@ -372,17 +371,4 @@ test('отдельное назначение категории без пере
   assert.equal((await post('category',{...request,before:value,category:'',subcategory:''})).status,200)
   assert.deepEqual(read('data/backups/categories.previous.json'),{8:value})
   assert.equal(read('translations/categories.json')[8].category,'')
-})
-
-test('словарь терминов, уникальность, исправление и удаление',async t=>{
-  const {post,read}=await fixture(t)
-  const term={en:'Power',ru:'Сила'}
-  assert.equal((await post('term',{...term,before:null})).status,200)
-  assert.equal((await post('term',{...term,en:'power',before:null})).status,400)
-  const edited={...term,ru:'Мощь'}
-  assert.equal((await post('term',{...edited,before:term})).status,200)
-  assert.deepEqual(read('translations/glossary.json'),[edited])
-  assert.equal((await post('term',{before:term,remove:true})).status,409)
-  assert.equal((await post('term',{before:edited,remove:true})).status,200)
-  assert.deepEqual(read('translations/glossary.json'),[])
 })

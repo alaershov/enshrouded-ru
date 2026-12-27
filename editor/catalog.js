@@ -334,13 +334,17 @@ export function catalogView(model,ui) {
       const counts=Object.keys(kinds).map(k=>[k,r?.owners.filter(o=>o.kind===k).length])
       const usage=counts.reduce((sum,[,n])=>sum+(n??0),0)>1?
         counts.filter(([,n])=>n).map(([k,n])=>' · '+kinds[k].plural+' '+fmt(n)).join(''):''
+      const status=r?.saved?esc(statuses[r.status]):''
+      const official=r?.edit?esc(r.ru):''
       return '<button class="itemField '+(focusId===id?'highlight':'')+'" data-row="'+id+'" '+(!r?'disabled':'')+'>'+
-        '<span class="fieldHead"><b>'+esc(role(path,kind))+'</b><span class="technical"><code>'+esc(path)+'</code> · '+id+'</span>'+
-        usage+(r?priorityBadge(r)+icon('feather'):'')+'</span>'+
-        (r?'<span class="pair"><span lang="en">'+esc(r.en)+'</span><span>'+esc(text(r))+
-          (r.saved?'<small class="'+esc(r.status)+'">'+esc(statuses[r.status])+'</small>':'')+
-          (r.edit?'<small>Официальный RU · '+esc(r.ru)+'</small>':'')+
-          '</span></span>':'<small>Нет строки в словаре</small>')+'</button>'
+        '<span class="pair fieldHead"><span class="fieldInfo"><b>'+esc(role(path,kind))+'</b>'+
+        '<span class="technical"><code>'+esc(path)+'</code> · '+id+'</span>'+usage+(r?priorityBadge(r):'')+'</span>'+
+        '<span class="fieldMeta">'+
+          (status?'<span class="fieldStatus '+esc(r.status)+'" title="'+status+'">'+status+'</span>':'')+
+          (official?'<span class="fieldOfficial" title="Официальный RU · '+official+'"><span>Официальный </span>RU · '+official+'</span>':'')+
+          (r?icon('feather'):'')+'</span></span>'+
+        (r?'<span class="pair"><span lang="en">'+esc(r.en)+'</span><span>'+esc(text(r))+'</span></span>':
+          '<small>Нет строки в словаре</small>')+'</button>'
   }
   function questDetail(item){
     const {header,stages}=questSections(item)
