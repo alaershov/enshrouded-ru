@@ -567,7 +567,7 @@
     "original": "Жестокая атака",
     "translation": "Беспощадная атака",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 795770250,
@@ -581,7 +581,7 @@
     "id": 3838659445,
     "source": "Perform a <b>Merciless Attack</b> by pressing <b>%k</b> to deal <b>%k</b> damage to an <b>overpowered</b> enemy. \n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks. \n\nWands, Staves and Bows cannot perform Merciless Attacks.",
     "original": "С помощью <b>%k</b> можно провести <b>жестокую атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.\n\n\nЖестокие атаки недоступны при использовании жезлов, посохов и луков.",
-    "translation": "С помощью <b>%k</b> можно провести <b>беспощадную атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги открыты для беспощадной атаки.\n\nБеспощадную атаку нельзя совершить жезлом, посохом или луком.",
+    "translation": "С помощью <b>%k</b> можно провести <b>беспощадную атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.\n\nБеспощадную атаку нельзя провести жезлом, посохом или луком.",
     "category": "auto",
     "status": "test"
   },
@@ -1027,7 +1027,7 @@
     "original": "Жестокая атака",
     "translation": "Беспощадная атака",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 3093924771,
@@ -1035,31 +1035,31 @@
     "original": "Жестокая атака",
     "translation": "Беспощадная атака",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1134538272,
     "source": "Merciless Attack Damage",
     "original": "Урон от навыка Жестокая атака",
-    "translation": "Урон от навыка Беспощадная атака",
+    "translation": "Урон беспощадной атаки",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 188848285,
     "source": "Increases the damage multiplier of <b>Merciless Attacks</b> by <b>%k</b>.",
     "original": "Множитель урона, наносимого <b>жестокими атаками</b>, увеличивается на <b>%k</b>.",
-    "translation": "Множитель урона, наносимого <b>беспощадными атаками</b>, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает множитель урона <b>беспощадной атаки</b> на <b>%k</b>.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 569398461,
     "source": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force and pushes them back, filling their <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
     "original": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
-    "translation": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к беспощадным атакам.",
+    "translation": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 149489233,
@@ -2824,6 +2824,110 @@
     "source": "<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
     "translation": "<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2848884960,
+    "source": "Merciless Attack Damage",
+    "original": "Урон жестокой атаки",
+    "translation": "Урон беспощадной атаки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1325305471,
+    "source": "Merciless Attack Damage ",
+    "original": "Урон жестокой атаки ",
+    "translation": "Урон беспощадной атаки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 599782074,
+    "source": "<b>Overpowered</b> enemies receive <b>%k</b> increased Melee physical damage for <b>3</b> seconds.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks. ",
+    "original": "<b>Подавленные</b> враги в течение <b>3</b> секунд получают на <b>%k</b> больше физического урона в ближнем бою.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам. ",
+    "translation": "<b>Подавленные</b> враги в течение <b>3</b> секунд получают на <b>%k</b> больше физического урона в ближнем бою.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 823186136,
+    "source": "This <i>Special Arrow</i> deals little damage but hits the target with massive force to increase the enemies' <i>Stun Bar</i> until they eventually become <b>overpowered</b>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun duration depends on the enemy's size.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+    "original": "Эта <i>особая стрела</i> наносит немного урона, но бьет с такой силой, что заполняется вражеская <i>шкала оглушения</i>. Со временем цель окажется <b>подавлена</b>.\n\nОбъем заполнения <i>шкалы оглушения</i> зависит от показатель ловкости героя.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+    "translation": "Эта <i>особая стрела</i> наносит немного урона, но бьет с такой силой, что заполняется вражеская <i>шкала оглушения</i>. Со временем цель окажется <b>подавлена</b>.\n\nОбъем заполнения <i>шкалы оглушения</i> зависит от показатель ловкости героя.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1387718630,
+    "source": "<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+    "original": "<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+    "translation": "<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1521677849,
+    "source": "Filling up enemy <i>Stun Bars</i> is increased by <b>%k</b> when attacking blocking enemies with Melee weapons.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+    "original": "При атаке блокирующего врага оружием ближнего боя заполнение <i>шкалы оглушения</i> цели происходит на <b>%k</b> быстрее.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+    "translation": "При атаке блокирующего врага оружием ближнего боя заполнение <i>шкалы оглушения</i> цели происходит на <b>%k</b> быстрее.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2231389373,
+    "source": "Trigger a Shockwave when you parry an attack or <b>overpower</b> an enemy.\n\nThe Shockwave pushes back nearby enemies. It also fills their <i>Stun Bar</i>, scaling with your Strength attribute.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+    "original": "При парировании или <b>подавлении</b> врага возникает ударная волна.\n\nЦели поблизости отбросит назад, а их <i>шкалы оглушения</i> частично заполнятся (исходя из показателя силы героя).\n\n<b>Парирование</b>\nБлокировать атаки можно с помощью оружия ближнего боя, жезла или щита. При удачно поставленном блоке удар <b>парируется</b>. Одновременно с этим заполняется <i>шкала оглушения</i> напавшего врага.\nДля проведения парирования нужно дождаться появления особой <b>вспышки</b> на оружии или снаряде противника.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+    "translation": "При парировании или <b>подавлении</b> врага возникает ударная волна.\n\nЦели поблизости отбросит назад, а их <i>шкалы оглушения</i> частично заполнятся (исходя из показателя силы героя).\n\n<b>Парирование</b>\nБлокировать атаки можно с помощью оружия ближнего боя, жезла или щита. При удачно поставленном блоке удар <b>парируется</b>. Одновременно с этим заполняется <i>шкала оглушения</i> напавшего врага.\nДля проведения парирования нужно дождаться появления особой <b>вспышки</b> на оружии или снаряде противника.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3266756074,
+    "source": "Your Parry Power is increased by <b>%k</b>.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
+    "original": "Сила парирования увеличивается на <b>%k</b>.\n\n<b>Парирование</b>\nБлокировать атаки можно с помощью оружия ближнего боя, жезла или щита. При удачно поставленном блоке удар <b>парируется</b>. Одновременно с этим заполняется <i>шкала оглушения</i> напавшего врага.\nДля проведения парирования нужно дождаться появления особой <b>вспышки</b> на оружии или снаряде противника.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
+    "translation": "Сила парирования увеличивается на <b>%k</b>.\n\n<b>Парирование</b>\nБлокировать атаки можно с помощью оружия ближнего боя, жезла или щита. При удачно поставленном блоке удар <b>парируется</b>. Одновременно с этим заполняется <i>шкала оглушения</i> напавшего врага.\nДля проведения парирования нужно дождаться появления особой <b>вспышки</b> на оружии или снаряде противника.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 757870210,
+    "source": "Increased Merciless Attack Damage ",
+    "original": "Увеличенный урон жестокими атаками ",
+    "translation": "Повышенный урон беспощадной атаки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1385798889,
+    "source": "Triggering a <b>Merciless Attack</b> restores <b>%k</b> Mana.",
+    "original": "<b>Жестокие атаки</b> восстанавливают <b>%k</b> ед. маны.",
+    "translation": "<b>Беспощадная атака</b> восстанавливает <b>%k</b> маны.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1753184279,
+    "source": "Killing an enemy with a Sneak Attack or Merciless Attack has a %k chance to spawn a level %k companion skull.",
+    "original": "При убийстве врага с помощью скрытной или жестокой атаки с вероятностью %k будет призван спутник-череп уровня %k.",
+    "translation": "При убийстве врага скрытной или беспощадной атакой с вероятностью %k появляется череп-спутник уровня %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3529184152,
+    "source": "The Merciless Attack deals a massive %k bonus damage to an <b>overpowered</b> enemy.\n\nTo <b>overpower</b> an enemy, fill their stun bar by attacking while they block, or by parrying their attacks.",
+    "original": "Жестокая атака наносит <b>подавленному</b> противнику серьезный дополнительный урон (%k).\n\nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить шкалу оглушения.",
+    "translation": "Беспощадная атака наносит <b>подавленному</b> врагу невероятных %k дополнительного урона.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4164886164,
+    "source": "Defeating an enemy with a <b>Sneak Attack</b> or <b>Merciless Attack</b> spawns a Health Orb.\n\nGathering an Orb restores <b>10%</b> of the respective resource.",
+    "original": "После убийства врага <b>скрытной</b> или <b>жестокой</b> атакой появляется сфера здоровья.\n\nПри получении сферы восстанавливается <b>10%</b> запаса соответствующего ресурса.",
+    "translation": "При убийстве врага <b>скрытной</b> или <b>беспощадной атакой</b> появляется сфера здоровья.\n\nПри подборе сферы восстанавливается <b>10 %</b> запаса здоровья.",
     "category": "auto",
     "status": "test"
   }
