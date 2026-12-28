@@ -397,9 +397,9 @@
     "id": 2317109482,
     "source": "This wand practically vibrates with warmth and destructive energy. It becomes restless and twitchy when dormant for too long.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Этот жезл источает тепло и разрушительную энергию. Если надолго оставить его в покое, он начнет «вздрагивать» сам по себе.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Этот жезл источает тепло и разрушительную энергию. Беспокойно дрожит, если долго остаётся без дела.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Этот жезл источает тепло и разрушительную энергию. Беспокойно дрожит, если долго остаётся без дела.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1485730355,
@@ -589,7 +589,7 @@
     "id": 803504262,
     "source": "Modified to increase the mana control, this wand shoots ice projectiles with a bit more force.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Позволяет лучше контролировать затраты маны и выпускать усиленные ледяные снаряды.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Позволяет лучше контролировать затраты маны и выпускать усиленные ледяные снаряды.\n\n<b>Перегрузка:</b>\nЭтот жезл с определённой вероятностью наносит больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Позволяет лучше контролировать затраты маны и выпускать усиленные ледяные снаряды.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2283,7 +2283,7 @@
     "id": 3658899268,
     "source": "A Shroud-tainted wand which radiates darkness. You feel that using it will widen a hidden void beneath Embervale, slowly growing in obscurity, swallowing all around... but perhaps using it once or twice won't hurt?\n\n<b>Shroud Imbued</b>: \nThis weapon has been enshrouded and deals heavy Shroud damage. It can only be found inside Shroud Lairs.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
     "original": "Оскверненный Пеленой жезл, источающий тьму. Взявший его в руки ощутит присутствие под Эмбервэйлом незримой пустоты, что медленно растет и поглощает все вокруг. Впрочем, взмахнуть этим жезлом раз-другой вряд ли будет опасно, правда?\n\n<b>Окутанное оружие</b>:\nЭто оружие окутано и наносит существенный урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
-    "translation": "Оскверненный Пеленой жезл, источающий тьму. Взявший его в руки ощутит присутствие под Эмбервэйлом незримой пустоты, что медленно растет и поглощает все вокруг. Впрочем, взмахнуть этим жезлом раз-другой вряд ли будет опасно, правда?\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Оскверненный Пеленой жезл, источающий тьму. Взявший его в руки ощутит присутствие под Эмбервэйлом незримой пустоты, что медленно растет и поглощает все вокруг. Впрочем, взмахнуть этим жезлом раз-другой вряд ли будет опасно, правда?\n\n<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
     "category": "auto",
     "status": "draft"
   },
@@ -2476,5 +2476,355 @@
     "source": "Unknown Rarity",
     "original": "Неизвестная редкость",
     "status": "unchanged"
+  },
+  {
+    "id": 945732883,
+    "source": "Overcharge",
+    "original": "Перегрузка",
+    "translation": "Сверхзаряд",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 346805748,
+    "source": "A wand that deals significant fire damage, eradicating anything in its path.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Этот жезл испепеляет всякого, кто осмелится встать на пути.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Этот жезл испепеляет всякого, кто осмелится встать на пути.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 401110455,
+    "source": "The wielder's energy melts inside the wand's empty husk and reforms to shoot forth a boundless stream of elemental energy.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. ",
+    "original": "Магическая энергия владельца преобразуется в этом жезле, а затем вырывается наружу безграничным потоком силы стихий.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>. ",
+    "translation": "Магическая энергия владельца преобразуется в этом жезле, а затем вырывается наружу безграничным потоком силы стихий.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 541257555,
+    "source": "A wand that harnesses the power of the eclipse. It functions best when the sun is fully submerged in darkness, and only a faint rim of light shines through.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Жезл, направляющий силу затмения. Наиболее эффективен при слабом отблеске в кромешной тьме – то есть, почти полном отсутствии солнечного света.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Жезл, направляющий силу затмения. Наиболее эффективен при слабом отблеске в кромешной тьме – то есть, почти полном отсутствии солнечного света.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 574645420,
+    "source": "A strange wand that was covered by ashes. Its body bends and twists, but never breaks.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Странный жезл, найденный в куче пепла. Легко гнется, но сломать невозможно.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Странный жезл, найденный в куче пепла. Легко гнется, но сломать невозможно.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 642391969,
+    "source": "A simplified wand, shaped by the resurgence of the Drak. Weapons such as these would've held great power in the past, but the primal knowledge surrounding their creation was lost. Recently crafted wands are therefore more primitive, and mere imitations of the once undeniable power and dominion of the beasts.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Простенький жезл, созданный дракками. В былые времена подобное оружие несло в себе великую мощь. К сожалению, древние секреты создания таких жезлов утрачены, и более новые копии даруют лишь толику силы своих неукротимых «предшественников».\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Простенький жезл, созданный дракками. В былые времена подобное оружие несло в себе великую мощь. К сожалению, древние секреты создания таких жезлов утрачены, и более новые копии даруют лишь толику силы своих неукротимых «предшественников».\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1106810196,
+    "source": "Scholars of the North once researched the use of pyromagic against particularly harsh yearfall. It took countless explosive experiments to discover the same benefit most people might achieve with a bonfire. Downsides, such as third-degree burns, were common, so research was quickly stopped.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Ученые северных земель пытались использовать пиромагию для защиты от суровых холодов в увядье. Проведя бесчисленное количество огнеопасных экспериментов, они сумели достичь эффекта, равноценного разведению самого обычного костра. Единственным отличием являлись многочисленные серьезные ожоги, в связи с чем было принято решение прекратить исследования.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Ученые северных земель пытались использовать пиромагию для защиты от суровых холодов в увядье. Проведя бесчисленное количество огнеопасных экспериментов, они сумели достичь эффекта, равноценного разведению самого обычного костра. Единственным отличием являлись многочисленные серьезные ожоги, в связи с чем было принято решение прекратить исследования.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1320660016,
+    "source": "This wand grants power over fire to whoever is brave enough to wield it.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Этот жезл дарует силу огня тем, кто осмелится взять его в руки.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Этот жезл дарует силу огня тем, кто осмелится взять его в руки.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1430024283,
+    "source": "A wand with the power to command ice-cold lightning. It coats the air around it in a silvery sheen.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Жезл, повелевающий силой ледяных молний. Он постоянно окружен ореолом серебристого сияния.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Жезл, повелевающий силой ледяных молний. Он постоянно окружен ореолом серебристого сияния.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1563476781,
+    "source": "Marked through hundreds of hours of enduring the force of fire, this wand has a connection to the element and is able to utilize it.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Этот жезл, покрытый бесчисленными опалинами, имеет связь со стихией огня и позволяет использовать ее энергию.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Этот жезл, покрытый бесчисленными опалинами, имеет связь со стихией огня и позволяет использовать ее энергию.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1738563881,
+    "source": "A wand that burns with the same destructive force that has razed villages, libraries, and museums. Artefacts and tomes, burnt to a crisp and falling to dust... can you wield this power responsibly?\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Жезл, пылающий с той же смертоносной силой, что уничтожала деревни, библиотеки и музеи. В разуме проносятся образы сгоревших дотла и обратившихся в прах артефактов и фолиантов... Удастся ли обуздать эту мощь?\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Жезл, пылающий с той же смертоносной силой, что уничтожала деревни, библиотеки и музеи. В разуме проносятся образы сгоревших дотла и обратившихся в прах артефактов и фолиантов... Удастся ли обуздать эту мощь?\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1830262357,
+    "source": "A twisted wand emitting a faint, blue light. It demands to be wielded!\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Закрученный жезл, источающий тусклый синий свет. Практически требует взять себя в руки!\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Закрученный жезл, источающий тусклый синий свет. Практически требует взять себя в руки!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1867200194,
+    "source": "Lightning and ice fuse together to unleash a groundbreaking force.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "В этом жезле сходятся мощь молнии и льда, создавая сокрушительный союз.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "В этом жезле сходятся мощь молнии и льда, создавая сокрушительный союз.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1911460930,
+    "source": "This wand hides a rare frozen core inside, enabling its owner to unleash massive ice damage against foes.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Замороженная сердцевина, скрытая внутри этого жезла, позволяет наносить врагам значительный ледяной урон.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Замороженная сердцевина, скрытая внутри этого жезла, позволяет наносить врагам значительный ледяной урон.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2037884787,
+    "source": "<i>\"My dear students, I depart once more... but do not fret! I've prepared a task — and a wand to help you solve it — for my absence! Use this tool to trace the constellations in the sky. Can you find the sign of the Pheonix?\"</i>\n\n- Professor Androme\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "<i>«Драгоценные ученики, мне вновь нужно вас покинуть. Не переживайте! На время моего отсутствия я подготовил для вас задачу — и жезл, который поможет с ней справиться! Используйте его, чтобы отследить небесные созвездия. Сможете ли вы найти знак феникса?»</i>\n\n— Профессор Андом\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "<i>«Драгоценные ученики, мне вновь нужно вас покинуть. Не переживайте! На время моего отсутствия я подготовил для вас задачу — и жезл, который поможет с ней справиться! Используйте его, чтобы отследить небесные созвездия. Сможете ли вы найти знак феникса?»</i>\n\n— Профессор Андом\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2061052237,
+    "source": "Many amethyst stones were used to forge this wand. They are needed to prevent combustion when this weapon inevitably overheats from the bundled energy inside!\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "На изготовление этого жезла ушла целая груда аметистов. Камни не позволяют пылающей мощи, скрытой внутри, разом вырваться и уничтожить все вокруг!\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "На изготовление этого жезла ушла целая груда аметистов. Камни не позволяют пылающей мощи, скрытой внутри, разом вырваться и уничтожить все вокруг!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2118976138,
+    "source": "A discarded and forgotten wand that was cast into the sea. You can still see its once-proud shape through the barnacles, clams, and seaweed.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Жезл, по неизвестной причине выброшенный в море. Сквозь ракушки и водоросли все еще можно разглядеть некогда величественную форму.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Жезл, по неизвестной причине выброшенный в море. Сквозь ракушки и водоросли все еще можно разглядеть некогда величественную форму.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2132215937,
+    "source": "A wand that especially talented scholars of the arcane forces favor. It's versatile and reflects the wielder's brilliance.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Такими жезлами пользовались особенно могущественные знатоки магических тайн. Универсальное оружие, подчеркивающее превосходство владельца.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Такими жезлами пользовались особенно могущественные знатоки магических тайн. Универсальное оружие, подчеркивающее превосходство владельца.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2142889921,
+    "source": "A perplexing wand, corrupted by the Shroud. It bends the mind of its bearer.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Загадочный жезл, оскверненный Пеленой. Влияет на разум владельца.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Загадочный жезл, оскверненный Пеленой. Влияет на разум владельца.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2876011035,
+    "source": "This wand grants power over ice to whoever is brave enough to wield it.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. \n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Этот жезл дарует силу льда тем, кто осмелится взять его в руки.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Этот жезл дарует силу льда тем, кто осмелится взять его в руки.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2891013073,
+    "source": "A wand that focuses the wielder's power through a frozen crystal. Magical energy is refracted inside and amplified with every reflection.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. ",
+    "original": "Жезл, направляющий и усиливающий магическую мощь владельца за счет преломления потоков энергии в замерзшем кристалле.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>. ",
+    "translation": "Жезл, направляющий и усиливающий магическую мощь владельца за счет преломления потоков энергии в замерзшем кристалле.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2945125704,
+    "source": "An electrifying wand that was previously used to start engines and machinery in an instant. The air crackles around it, and it has an odd shape.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Электрический жезл, с помощью которого в былые времена запускали двигатели и прочие механизмы. Воздух вокруг этого странного на вид орудия постоянно потрескивает.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Электрический жезл, с помощью которого в былые времена запускали двигатели и прочие механизмы. Воздух вокруг этого странного на вид орудия постоянно потрескивает.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2946541611,
+    "source": "This magical wand fires projectiles that deal Shroud damage.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Этот жезл позволяет выпускать снаряды, наносящие урон от Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Этот жезл позволяет выпускать снаряды, наносящие урон от Пелены.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3083724080,
+    "source": "Ignites roaring flames which incinerate foes quickly. \n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Позволяет выпускать свирепые потоки пламени, быстро сжигающие врагов.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Позволяет выпускать свирепые потоки пламени, быстро сжигающие врагов.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3114205756,
+    "source": "A magical wand carved out of bones. Lifeless and cold, it shoots magical ice projectiles.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Безжизненный и холодный магический жезл, вырезанный из кости. Позволяет выпускать магические ледяные снаряды.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Безжизненный и холодный магический жезл, вырезанный из кости. Позволяет выпускать магические ледяные снаряды.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3173329478,
+    "source": "A wand that burns as bright as the sun. It's decorated with a flower that wraps around the handle, blooming near the hilt. Despite its radiance, it carries a dark energy — is it remorse, or the curse of the Shroud?\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Сияет подобно Солнцу. Рукоять обвивает цветок, распускающийся у гарды. Несмотря на весь свой свет, этот жезл несет в себе темную энергию — то ли горькое сожаление, то ли проклятие Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Сияет подобно Солнцу. Рукоять обвивает цветок, распускающийся у гарды. Несмотря на весь свой свет, этот жезл несет в себе темную энергию — то ли горькое сожаление, то ли проклятие Пелены.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3191592413,
+    "source": "Winding grooves carve through the body of the wand, creating a canal for extracting the lifeblood of your enemies. Their energy will fuel you long after they've passed.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "По извилистым желобкам на этом жезле потечет жизненная сила, вытягиваемая из врагов для подпитки мощи владельца.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "По извилистым желобкам на этом жезле потечет жизненная сила, вытягиваемая из врагов для подпитки мощи владельца.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3269143842,
+    "source": "A traditional Ancient tool used to adjust the subject's physical matter or shell after arrival. It can also be used to unleash the full wonder of blunt force trauma.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Традиционный инструмент Древних, который использовался для изменения внешнего вида физической оболочки субъекта после его появления в нашем мире. Позволяет наносить сокрушительные дробящие удары.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Традиционный инструмент Древних, который использовался для изменения внешнего вида физической оболочки субъекта после его появления в нашем мире. Позволяет наносить сокрушительные дробящие удары.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3404026739,
+    "source": "A wand with a certain celestial quality. It captures the light of the stars above, similarly to a telescope.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Жезл, в котором ощущается небесное присутствие. Он ловит свет далеких звезд подобно телескопу.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Жезл, в котором ощущается небесное присутствие. Он ловит свет далеких звезд подобно телескопу.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3619635282,
+    "source": "It burns softly, just enough to brighten the dark hallways of forgotten archives. Riddles with lost answers, poems with rhymes that flutter and flee, and stories of unwritten ends reveal themselves before you. Keep their memory alive.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Горит ровным пламенем, которого достаточно, чтобы осветить темные коридоры забытых архивов... раскрыть загадки без ответов, стихи с ускользающими рифмами и истории с ненаписанным финалом. Память о них не должна умереть.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Горит ровным пламенем, которого достаточно, чтобы осветить темные коридоры забытых архивов... раскрыть загадки без ответов, стихи с ускользающими рифмами и истории с ненаписанным финалом. Память о них не должна умереть.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3702003501,
+    "source": "The frozen root wrapped around the icy core of this wand spirals like the howling winds of a blizzard.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
+    "original": "Замерзший корень, оплетающий ледяное ядро этого жезла, извивается подобно вихрю.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
+    "translation": "Замерзший корень, оплетающий ледяное ядро этого жезла, извивается подобно вихрю.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3740796161,
+    "source": "<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3778502498,
+    "source": "Wildly grown sprigs that coil around a negative space — the eye of the elm, observing its own demise.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Разросшиеся побеги обвиваются вокруг пустого пространства — глаза живого вяза, ставшего свидетелем собственной гибели.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Разросшиеся побеги обвиваются вокруг пустого пространства — глаза живого вяза, ставшего свидетелем собственной гибели.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3790855908,
+    "source": "A wand that crackles with energy as it nurtures spark and flame. While wielding it, you feel as though it may burst into flame at any moment.\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. ",
+    "original": "Жезл, который буквально потрескивает энергией искр и пламени. Если взять его в руки, появится ощущение, будто он в любой момент может вспыхнуть.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Жезл, который буквально потрескивает энергией искр и пламени. Если взять его в руки, появится ощущение, будто он в любой момент может вспыхнуть.\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3837231998,
+    "source": "Fire proves to be an excellent weapon against creatures of the Shroud. \n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Огонь — отличное средство против отродий Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Огонь — отличное средство против отродий Пелены.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4104909325,
+    "source": "This ceremonial wand was often used when praying for downpours when the drought first started. While that didn't work, you can still use it to call lightning down on your enemies!\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. \n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "С началом засухи с помощью этого жезла намеревались призвать дождь, но ничего не вышло... Зато поражать врагов молниями все еще удается!\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "С началом засухи с помощью этого жезла намеревались призвать дождь, но ничего не вышло... Зато поражать врагов молниями все еще удается!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4141144710,
+    "source": "A primordial wand that speaks of the previous dominion of the Drak. When the Drak'Dal were pushed back to the archipelago after they attacked humanity, their craft degenerated significantly, thus losing the ability to reproduce designs such as this.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Древнейший жезл, символ былого владычества дракков. Под натиском людей дракк'дал пришлось вернуться на архипелаг, и постепенно искусство их оружейников померкло. Теперь подобные жезлы уже никто не может создать.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Древнейший жезл, символ былого владычества дракков. Под натиском людей дракк'дал пришлось вернуться на архипелаг, и постепенно искусство их оружейников померкло. Теперь подобные жезлы уже никто не может создать.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4210097833,
+    "source": "A totem's grimace decorates this wand, watching your every move... sometimes, it empowers your magic. Sometimes, you feel it waiting for your downfall.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Этот жезл украшен тотемом, на котором изображена гримаса. Глаза следят за каждым движением владельца, заодно усиливая его заклинания... но в то же время будто бы желая ему гибели.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Этот жезл украшен тотемом, на котором изображена гримаса. Глаза следят за каждым движением владельца, заодно усиливая его заклинания... но в то же время будто бы желая ему гибели.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4269721016,
+    "source": "Fires a projectile that deals Shroud damage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
+    "original": "Выпускает снаряд, который наносит урон Пелены.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
+    "translation": "Выпускает снаряд, который наносит урон Пелены.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4035294840,
+    "source": "Multishot",
+    "original": "Залп",
+    "status": "unchanged"
+  },
+  {
+    "id": 2104731490,
+    "source": "<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.",
+    "original": "<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.",
+    "translation": "<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3160722140,
+    "source": "Ethereal Duplication",
+    "original": "Эфирное удвоение",
+    "translation": "Призрачный дубль",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 107637757,
+    "source": "A mythical wand formed around a winding vertebrae core. It strikes with deadly precision.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "Таинственный жезл, внутри которого скрыт дух ядовитого пресмыкающегося. Каждый удар бьет точно в цель.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "Таинственный жезл, внутри которого скрыт дух ядовитого пресмыкающегося. Каждый удар бьет точно в цель.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1000022148,
+    "source": "<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
+    "original": "<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
+    "translation": "<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
   }
 ]
