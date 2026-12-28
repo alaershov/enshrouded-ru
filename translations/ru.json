@@ -51,7 +51,7 @@
     "id": 3217735775,
     "source": "Cosmetic",
     "original": "Спецпредметы",
-    "translation": "Наряды",
+    "translation": "Косметический предмет",
     "category": "auto",
     "status": "test"
   },
@@ -2430,5 +2430,51 @@
     "translation": "Алые штрихи на фоне цвета слоновой кости придают наряду романтическое очарование. Впору вершить подвиги и покорять сердца!\n\nЭту цветовую палитру можно создать из материалов, встречающихся в Землях источников.",
     "category": "auto",
     "status": "test"
+  },
+  {
+    "id": 1484904994,
+    "source": "Common",
+    "original": "Обычн.",
+    "translation": "Обычный предмет",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4079812498,
+    "source": "Uncommon",
+    "original": "Необычн.",
+    "translation": "Необычный предмет",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4232486675,
+    "source": "Rare",
+    "original": "Редк.",
+    "translation": "Редкий предмет",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3135225450,
+    "source": "Epic",
+    "original": "Эпич.",
+    "translation": "Эпический предмет",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1871333983,
+    "source": "Legendary",
+    "original": "Легенд.",
+    "translation": "Легендарный предмет",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2681946903,
+    "source": "Unknown Rarity",
+    "original": "Неизвестная редкость",
+    "status": "unchanged"
   }
 ]
