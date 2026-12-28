@@ -147,7 +147,7 @@
     "id": 52545612,
     "source": "Defeating an enemy at night has a %k chance to spawn a Lunar Orb. Collecting a Lunar Orb grants %k Health and %k Mana as well as a special food buff that grants %k max Health, %k max Mana, %k max Stamina and %k melee damage for %k.",
     "original": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k ед. здоровья и %k ед. маны. Также на %k с. максимальный запас здоровья увеличится на %k ед., максимальный запас маны – на %k ед., максимальный запас выносливости – на %k, а урон в ближнем бою – на %k ед.",
-    "translation": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При ее подборе восстановится %k здоровья и %k маны. Также на %k с. максимальный запас здоровья увеличится на %k, максимальный запас маны – на %k, максимальный запас выносливости – на %k, а урон в ближнем бою – на %k.",
+    "translation": "При убийстве врага ночью с вероятностью %k возникает лунная сфера. При её подборе восстановится %k здоровья и %k маны. Также на %k с. максимальный запас здоровья увеличится на %k, максимальный запас маны – на %k, максимальный запас выносливости – на %k, а урон в ближнем бою – на %k.",
     "category": "auto",
     "status": "test",
     "argumentOrder": [
@@ -191,7 +191,7 @@
     "original": "Золотой трофей алой королевы особей павших",
     "translation": "Золотой трофей королевы особей павших",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 2667052593,
@@ -311,7 +311,7 @@
     "original": "Обжигающе горячее мясное рагу, позволяющее увеличить сопротивление холоду и запас здоровья, а также восполнить ОЗ.",
     "translation": "Обжигающе горячее мясное рагу, позволяющее увеличить сопротивление холоду, запас здоровья и скорость его восстановления.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1986158167,
@@ -357,7 +357,7 @@
     "id": 2497929223,
     "source": "A <b>Grappling Hook</b> is vital for exploration. It can be used to swing across chasms or reach elevated locations. Look for Grappling Hook Pull Anchors in the world once you have crafted your Grappling Hook to use it.\n\nYou can craft the Grappling Hook at a <b><craftingstation>Workbench</craftingstation></b>. The Grappling Hook is needed to climb the Ancient Spire!",
     "original": "Для разведки жизненно необходим <b>крюк</b>. С его помощью можно перемахнуть через пропасть или добраться до возвышенности. После создания крюка ищите в мире точки подъема, чтобы использовать его.\n\nВы можете изготовить крюк на <b>верстаке</b>. Крюк нужен для того, чтобы забраться на древний шпиль!",
-    "translation": "Для разведки жизненно необходим <b>крюк</b>. С его помощью можно перемахнуть через пропасть или добраться до возвышенности. После создания крюка ищите в мире точки подъема, чтобы использовать его.\n\nВы можете изготовить крюк на <b><craftingstation>верстаке</craftingstation></b>. Крюк нужен для того, чтобы забраться на древний шпиль!",
+    "translation": "Для разведки жизненно необходим <b>крюк</b>. С его помощью можно перемахнуть через пропасть или добраться до возвышенности. После создания крюка ищите в мире точки подъёма, чтобы использовать его.\n\nВы можете изготовить крюк на <b><craftingstation>верстаке</craftingstation></b>. Крюк нужен для того, чтобы забраться на древний шпиль!",
     "category": "auto",
     "status": "test"
   },
@@ -449,7 +449,7 @@
     "id": 514772092,
     "source": "The base duration for the Rested buff is increased by <b>%k</b> minutes.\n\n<b>Rested</b>\nThe Rested buff increases your Stamina Maximum and Regeneration significantly.\n\nIt requires <b>shelter, sitting or sleeping,</b> as well as <b>warmth</b> from a heat source.\n\nThe buff can be refreshed <b>anywhere.</b>\n\nSurrounding comfort items further increase its duration.",
     "original": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость ее восстановления.\n\nДля его получения требуется <b>посидеть или поспать в убежище</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия позволят дополнительно продлить действие эффекта.",
-    "translation": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость ее восстановления.\n\nДля его получения требуется <b>находиться в убежище, посидеть или поспать</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия увеличивают длительность эффекта.",
+    "translation": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость её восстановления.\n\nДля его получения требуется <b>находиться в убежище, посидеть или поспать</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия увеличивают длительность эффекта.",
     "category": "auto",
     "status": "test"
   },
@@ -463,19 +463,9 @@
     "id": 605842036,
     "source": "Wand damage is increased by <b>%k</b>.",
     "original": "Урон, наносимый жезлами, увеличивается на <b>%k</b>.",
-    "status": "unchanged",
-    "enOrder": [
-      {
-        "type": 2,
-        "id": 168593383
-      }
-    ],
-    "ruOrder": [
-      {
-        "type": 2,
-        "id": 168593383
-      }
-    ]
+    "translation": "Урон, наносимый жезлами, увеличивается на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
   },
   {
     "id": 1466091116,
@@ -529,19 +519,9 @@
     "id": 274759538,
     "source": "Critical Strike chance with Wands and Staves is increased by <b>%k</b>.",
     "original": "Вероятность критического удара при использовании жезлов и посохов увеличивается на <b>%k</b>.",
-    "status": "unchanged",
-    "enOrder": [
-      {
-        "type": 2,
-        "id": 168593383
-      }
-    ],
-    "ruOrder": [
-      {
-        "type": 2,
-        "id": 168593383
-      }
-    ]
+    "translation": "Вероятность критического удара при использовании жезлов и посохов увеличивается на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
   },
   {
     "id": 2253906018,
@@ -581,7 +561,7 @@
     "id": 3838659445,
     "source": "Perform a <b>Merciless Attack</b> by pressing <b>%k</b> to deal <b>%k</b> damage to an <b>overpowered</b> enemy. \n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks. \n\nWands, Staves and Bows cannot perform Merciless Attacks.",
     "original": "С помощью <b>%k</b> можно провести <b>жестокую атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.\n\n\nЖестокие атаки недоступны при использовании жезлов, посохов и луков.",
-    "translation": "С помощью <b>%k</b> можно провести <b>беспощадную атаку</b>, которая нанесет <b>подавленному</b> врагу <b>%k</b> ед. урона.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.\n\nБеспощадную атаку нельзя провести жезлом, посохом или луком.",
+    "translation": "Нажмите <b>%k</b>, чтобы провести <b>беспощадную атаку</b> и нанести <b>подавленному</b> врагу <b>%k</b> урона.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.\n\nБеспощадную атаку нельзя провести жезлом, посохом или луком.",
     "category": "auto",
     "status": "test"
   },
@@ -613,7 +593,7 @@
     "id": 1799531400,
     "source": "The <craftingstation>Loom</craftingstation> was retrieved. It should be placed in the base to unlock padding kits for better armor.",
     "original": "Ткацкий станок нашелся. Когда он окажется в ставке, мы сможем изготавливать более качественную броню.",
-    "translation": "<craftingstation>Ткацкий станок</craftingstation> нашелся. Нужно разместить его в ставке, чтобы изготавливать более качественную броню.",
+    "translation": "<craftingstation>Ткацкий станок</craftingstation> нашёлся. Нужно разместить его в ставке, чтобы изготавливать более качественную броню.",
     "category": "auto",
     "status": "test"
   },
@@ -671,7 +651,7 @@
     "id": 3143374691,
     "source": "While the <i>Elixir</i> buff is active, dealing damage activates the <b>Satisfied Battle Mania</b> buff, granting %k Health, %k Mana and %k Stamina regeneration for %k. \n\nEach additional hit refreshes the duration of that buff; however, once it runs out, the <b>Unsatisfied Battle Mania</b> debuff will suspend any Health, Stamina, and Mana regeneration for %k.",
     "original": "При нанесении урона в ходе действия усиления <i>Эликсира</i> активируется эффект <b>«Умиротворенная одержимость»</b>: на %k с. восстановление здоровья увеличивается на %k, выносливости — на %k, а маны — на %k. Каждая успешная атака продлевает действие эффекта.\nКогда эффект деактивируется, на %k с. накладывается негативный эффект <b>«Бушующая одержимость»</b>, останавливающий накопление ресурсов.",
-    "translation": "При нанесении урона под действием усиления <i>Эликсира</i> активируется эффект <b>«Умиротворенная одержимость»</b>: на %k восстановление здоровья увеличивается на %k, маны — на %k, и выносливости — на %k.\n\nКаждая успешная атака возобновляет действие эффекта. Когда действие эффекта заканчивается, на %k накладывается негативный эффект <b>«Бушующая одержимость»</b>, который полностью прекращает восстановление здоровья, маны и выносливости.",
+    "translation": "При нанесении урона под действием усиления <i>Эликсира</i> активируется эффект <b>«Умиротворённая одержимость»</b>: на %k восстановление здоровья увеличивается на %k, маны — на %k, и выносливости — на %k.\n\nКаждая успешная атака возобновляет действие эффекта. Когда действие эффекта заканчивается, на %k накладывается негативный эффект <b>«Бушующая одержимость»</b>, который полностью прекращает восстановление здоровья, маны и выносливости.",
     "category": "auto",
     "status": "test"
   },
@@ -751,49 +731,15 @@
     "id": 1781204873,
     "source": "Grants a %k base chance to spawn a health orb when defeating an enemy. Collecting a health orb grants %k additional cutting damage to attacks and increases the chance for health orbs by %k for %k.",
     "original": "При убийстве врага с вероятностью %k возникает сфера здоровья. Если ее подобрать, в течение %k с. атаки будут дополнительно наносить %k ед. режущего урона, а вероятность получения новой сферы здоровья увеличится на %k.",
-    "status": "unchanged",
-    "enOrder": [
-      {
-        "type": 2,
-        "id": 3726022082
-      },
-      {
-        "type": 2,
-        "id": 1580527771
-      },
-      {
-        "type": 2,
-        "id": 3873308466
-      },
-      {
-        "type": 2,
-        "id": 3202798761
-      }
-    ],
-    "ruOrder": [
-      {
-        "type": 2,
-        "id": 3726022082
-      },
-      {
-        "type": 2,
-        "id": 3202798761
-      },
-      {
-        "type": 2,
-        "id": 1580527771
-      },
-      {
-        "type": 2,
-        "id": 3873308466
-      }
-    ]
+    "translation": "Базовая вероятность появления сферы здоровья при убийстве врага — %k. Если её подобрать, в течение %k с. атаки наносят дополнительно %k рубящего урона, а вероятность появления новой сферы повышается на %k.",
+    "category": "auto",
+    "status": "approved"
   },
   {
     "id": 1911932788,
     "source": "Critical Strikes with Cutting damage cause <img gemeffect_bleeding> bleeding on the enemy, dealing %k damage per second for %k. ",
     "original": "У врага, которому нанесли критический режущий удар, возникает <img gemeffect_bleeding> кровотечение: в течение %k с. он будет получать %k ед. урона в секунду. ",
-    "translation": "Критический рубящий удар вызывает у врага <img gemeffect_bleeding> кровотечение: в течение %k он будет получать %k урона в секунду.",
+    "translation": "При критическом ударе с рубящим уроном у врага начинается <img gemeffect_bleeding> кровотечение. В течение %k враг получает %k рубящего урона в секунду.",
     "category": "auto",
     "status": "test"
   },
@@ -801,7 +747,7 @@
     "id": 2272770431,
     "source": "Dealing piercing damage applies <img gemeffect_puncturing> puncturing to enemies. <img gemeffect_puncturing> Punctured enemies receive %k bonus pierce damage from ANY pierce damage source for %k.",
     "original": "У врага, которому нанесли пронзающий урон, образуется <img gemeffect_puncturing> прокол. <img gemeffect_puncturing> В течение %k с. такой враг будет дополнительно получать %k ед. пронзающего урона от любых источников.",
-    "translation": "Пронзающий урон <img gemeffect_puncturing> прокалывает врага. <img gemeffect_puncturing> Проколотый враг в течение %k получает %k пронзающего урона дополнительно при получении пронзающего урона из любого источника",
+    "translation": "При попадании с колющим уроном у врага появляется <img gemeffect_puncturing> колотая рана. В течение %k каждое такое попадание наносит врагу с <img gemeffect_puncturing> колотой раной ещё %k колющего урона независимо от источника.",
     "category": "auto",
     "status": "test"
   },
@@ -827,7 +773,7 @@
     "id": 3581704259,
     "source": "<b>%k</b> meters range and <b>%k Fire</b> damage per Intelligence per level",
     "original": "<b>%k ед. урона от огня</b> за очко интеллекта и <b>%k</b> м. радиуса за уровень",
-    "translation": "<b>%k</b> м. радиуса<b> и %k урона от огня</b> за каждое очко интеллекта за уровень",
+    "translation": "За уровень — <b>%k</b> м к радиусу и <b>%k урона от огня</b> за каждое очко интеллекта",
     "category": "auto",
     "status": "test",
     "argumentOrder": [
@@ -853,7 +799,9 @@
     "id": 3703154564,
     "source": "You're being scorched!",
     "original": "Вас сжигают живьем!",
-    "status": "unchanged"
+    "translation": "Вас сжигают живьём!",
+    "category": "auto",
+    "status": "approved"
   },
   {
     "id": 403633489,
@@ -921,7 +869,7 @@
     "id": 1352977194,
     "source": "You've defeated the Fell Banshee and found a weapon gem! \n\nTake your newly acquired gem, a suitable weapon, and the Archaic Essence I back to the Gem Forge. \n<b>Use these components to slot a gem into a weapon to empower it!</b>",
     "original": "После победы над банши павших нашелся самоцвет для оружия!\n\nНужно вернуться к кузне самоцветов с подходящим оружием, новым самоцветом и первородной эссенцией.\n<b>Эти компоненты подойдут для инкрустации оружия самоцветом и придания ему новых свойств</b>!",
-    "translation": "После победы над банши павших нашелся самоцвет для оружия!\n\nНужно вернуться к кузне самоцветов с подходящим оружием, новым самоцветом и первородной эссенцией I.\n<b>Эти компоненты подойдут для инкрустации оружия самоцветом и придания ему новых свойств</b>!",
+    "translation": "После победы над банши павших нашёлся самоцвет для оружия!\n\nНужно вернуться к кузне самоцветов с подходящим оружием, новым самоцветом и первородной эссенцией I.\n<b>Эти компоненты подойдут для инкрустации оружия самоцветом и придания ему новых свойств</b>!",
     "category": "auto",
     "status": "test"
   },
@@ -929,7 +877,7 @@
     "id": 3719383660,
     "source": "You have discovered a Gem Forge!\n\nYou can use its power to infuse gems with energy (Archaic Essence I) or extract it from them. \nThese gems can be inserted into weapons to unlock powerful effects!",
     "original": "Кузня самоцветов нашлась!\n\nТеперь ей можно воспользоваться для зарядки самоцветов силой первородной эссенции — или наоборот, добычи ее из них.\nЗаряженные самоцветы подходят для инкрустации оружия: так оно получит мощные свойства!",
-    "translation": "Кузня самоцветов нашлась!\n\nТеперь ей можно воспользоваться для зарядки самоцветов силой первородной эссенции I — или наоборот, добычи ее из них.\nЗаряженные самоцветы подходят для инкрустации оружия: так оно получит мощные свойства!",
+    "translation": "Кузня самоцветов нашлась!\n\nТеперь ей можно воспользоваться для зарядки самоцветов силой первородной эссенции I — или наоборот, добычи её из них.\nЗаряженные самоцветы подходят для инкрустации оружия: так оно получит мощные свойства!",
     "category": "auto",
     "status": "test"
   },
@@ -985,7 +933,7 @@
     "id": 1005014530,
     "source": "Hitting an enemy puts a <img gemeffect_stormseye> mark on them for %k. Hitting a <img gemeffect_stormseye> marked enemy sends a lightning bolt to another <img gemeffect_stormseye> marked enemy, dealing %k damage. The attack can chain to more marked enemies. \n\nAfter lightning triggers, the effect has a %k cooldown before it can retrigger from the same enemy. After the cooldown, the <img gemeffect_stormseye> mark is refreshed.",
     "original": "На врага, получившего урон, на %k с. накладывается <img gemeffect_stormseye> отметка. При ударе по одной <img gemeffect_stormseye> отмеченной цели создается разряд молнии, наносящий другой <img gemeffect_stormseye> отмеченной цели %k ед. урона и потенциально поражающий следующую отмеченную цель.\n\nОдного и того же врага молния может поразить раз в %k с. <img gemeffect_stormseye> Метка обновляется после восстановления эффекта.",
-    "translation": "Попадание по врагу на %k накладывает на него <img gemeffect_stormseye> метку. При ударе по <img gemeffect_stormseye> отмеченному врагу разряд молнии поражает другого <img gemeffect_stormseye> отмеченного врага, нанося %k урона. Молния может по цепочке поразить других отмеченных врагов.\n\nПосле срабатывания эффекта этот же враг не может быть источником молнии в течение %k. По истечении этого времени <img gemeffect_stormseye> метка обновляется.",
+    "translation": "При попадании враг получает <img gemeffect_stormseye> метку на %k. При ударе по <img gemeffect_stormseye> отмеченному врагу разряд поражает другого <img gemeffect_stormseye> отмеченного врага и наносит ему %k урона от молнии. Молния может по цепочке поразить других отмеченных врагов.\n\nПосле срабатывания эффекта этот же враг не может быть источником молнии в течение %k. По истечении этого времени <img gemeffect_stormseye> метка обновляется.",
     "category": "auto",
     "status": "test"
   },
@@ -993,7 +941,7 @@
     "id": 3086888516,
     "source": "Targeting an enemy for a few seconds while aiming or blocking puts a <img gemeffect_focusedlight> mark on the enemy. Attacking the marked enemy deals %k additional fire damage. The mark can stack up to 3 times by continued targeting, increasing the bonus damage by %k at 2 stacks and %k at 3 stacks.",
     "original": "При захвате цели во время блокирования или прицеливания на врага накладывается <img gemeffect_focusedlight> метка, в результате чего атаки по нему дополнительно нанесут %k ед. урона от огня. Максимальное количество меток — 3. При 2 метках враг дополнительно получит %k ед. урона, а при 3 — %k ед.",
-    "translation": "При захвате цели на несколько секунд во время блокирования или прицеливания, на врага накладывается <img gemeffect_focusedlight> метка. Атаки по отмеченному врагу дополнительно наносят %k урона от огня. Продолжительный захват цели накладывает дополнительные метки, вплоть до 3. Дополнительный урон при 2 метках увеличивается на %k, а при 3 на %k.",
+    "translation": "Если при блокировании или прицеливании удерживать цель несколько секунд, на неё накладывается <img gemeffect_focusedlight> метка. Атаки по отмеченной цели наносят дополнительно %k урона от огня. Если продолжать удерживать цель, на ней накапливается до 3 меток. При 2 метках дополнительный урон от огня составляет %k от базового урона, а при 3 — %k.",
     "category": "auto",
     "status": "test"
   },
@@ -1017,7 +965,7 @@
     "id": 1700791347,
     "source": "When you kill an enemy with a ranged weapon, you can hold interact for 2 seconds to teleport to the enemy's position.",
     "original": "Если вы убьете врага с помощью оружия дальнего боя, удерживайте кнопку взаимодействия, чтобы телепортироваться в точку, где находилась цель.",
-    "translation": "Если вы убьете врага с помощью оружия дальнего боя, удерживайте кнопку взаимодействия в течение 2 секунд, чтобы телепортироваться в точку, где находилась цель.",
+    "translation": "Если вы убьёте врага с помощью оружия дальнего боя, удерживайте кнопку взаимодействия в течение 2 секунд, чтобы телепортироваться в точку, где находилась цель.",
     "category": "auto",
     "status": "test"
   },
@@ -1057,7 +1005,7 @@
     "id": 569398461,
     "source": "When equipped with a Melee weapon, you can perform a Kick by attacking while blocking.\n\nKicking deals little damage, but hits the target with massive force and pushes them back, filling their <i>Stun Bar</i>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun time depends on the enemy's size.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
     "original": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
-    "translation": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить ее <i>шкалу оглушения</i>.\n\nОбъем заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "translation": "При атаке оружием ближнего боя, выполненной из блока, можно пнуть врага.\n\nПинок наносит немного урона, но сила этого удара позволяет оттолкнуть цель и заполнить её <i>шкалу оглушения</i>.\n\nОбъём заполнения <i>шкалы</i> зависит от показателя ловкости.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
     "category": "auto",
     "status": "test"
   },
@@ -1127,7 +1075,7 @@
     "id": 2371579670,
     "source": "Landing after gliding creates an explosion that deals %k fire damage and leaves behind a trail of fire that applies <img gemeffect_bruning> burning to enemies, dealing %k damage per second for %k. After the initial impact, attacks deal %k additional fire damage for %k.",
     "original": "Приземление после планирования приведет к взрыву, который нанесет %k ед. урона от огня и оставит след, <img gemeffect_bruning> поджигающий врагов. Горящие цели в течение %k с. будут получать %k ед. урона в секунду. В течение %k с. атаки, следующие за изначальным ударом, будут дополнительно наносить %k ед. урона от огня.",
-    "translation": "Приземление после планирования приведет к взрыву, который нанесет %k ед. урона от огня и оставит след, <img gemeffect_bruning> поджигающий врагов. Горящие цели в течение %k будут получать %k урона в секунду. В течение %k после взрыва атаки будут дополнительно наносить %k урона от огня.",
+    "translation": "При приземлении после планирования происходит взрыв. Он наносит %k урона от огня и оставляет огненный след, который <img gemeffect_bruning> поджигает врагов. В течение %k горящие враги получают %k урона в секунду. В течение %k после взрыва атаки наносят дополнительно %k урона от огня.",
     "category": "auto",
     "status": "test"
   },
@@ -1249,7 +1197,7 @@
     "id": 3734544637,
     "source": "Landscaping inside the <b>base is done with the Construction Hammer</b>.\n\nOutside of the base or building area, you can temporarily shape the environment by using <b>landscaping tools (such as pickaxes) and explosives (to be thrown or detonated at range).</b> Be warned, though: Changes made to the world <b>outside of the building area</b> in your base will be <b>reverted</b> after a while. Changes made <b>inside your building area will remain.</b>\n\nShape Embervale in any way you'd like by digging tunnels, decimating buildings or piling up hills!",
     "original": "Находясь в ставке, ты можешь <b>изменять ландшафт с помощью строительного списка</b>.\n\nЗа ее пределами для этого понадобятся <b>инструменты вроде кирки или взрывчатки (метательной или дистанционной)</b>. При этом следует помнить, что <b>вне области строительства</b> ландшафт постепенно <b>вернется к прежнему виду</b>: сохранятся будут лишь изменения <b>в пределах ставки</b>.\n\nКопай туннели, разрушай постройки, насыпай холмы – определяй облик Эмбервэйла по своему усмотрению!",
-    "translation": "Находясь в ставке, вы можете <b>менять ландшафт с помощью строительного молота</b>.\n\nЗа ее пределами можно временно менять окружение, используя <b>инструменты вроде кирки или взрывчатки (метательной или дистанционной)</b>. При этом следует помнить, что <b>вне области строительства</b> ландшафт постепенно <b>вернется к прежнему виду</b>. Сохранятся лишь изменения <b>в пределах ставки</b>.\n\nКопайте туннели, разрушайте постройки, насыпайте холмы – меняйте облик Эмбервэйла по своему усмотрению!",
+    "translation": "Находясь в ставке, вы можете <b>менять ландшафт с помощью строительного молота</b>.\n\nЗа её пределами можно временно менять окружение, используя <b>инструменты вроде кирки или взрывчатки (метательной или дистанционной)</b>. При этом следует помнить, что <b>вне области строительства</b> ландшафт постепенно <b>вернётся к прежнему виду</b>. Сохранятся лишь изменения <b>в пределах ставки</b>.\n\nКопайте туннели, разрушайте постройки, насыпайте холмы – меняйте облик Эмбервэйла по своему усмотрению!",
     "category": "auto",
     "status": "test"
   },
@@ -1281,7 +1229,7 @@
     "id": 391471343,
     "source": "These lovers sought refuge in the Flame, but it warms them no longer. Offer its Spark at the Flame Altar in your home.",
     "original": "Они искали укрытия в Пламени, но оно больше не дарит им свое тепло. Их искру стоит оставить у алтаря Пламени в ставке.",
-    "translation": "Они искали укрытия в Пламени, но оно больше не дарит им свое тепло. Принесите эту искру в качестве подношения на свой алтарь Пламени.",
+    "translation": "Они искали укрытия в Пламени, но оно больше не дарит им своё тепло. Принесите эту искру в качестве подношения на свой алтарь Пламени.",
     "category": "auto",
     "status": "test"
   },
@@ -1395,7 +1343,7 @@
     "original": "Персональное задание — выполняется только один раз на персонажа.",
     "translation": "Личное задание — может выполнить каждый персонаж.",
     "category": "auto",
-    "status": "approved"
+    "status": "test"
   },
   {
     "id": 3166414647,
@@ -1435,7 +1383,7 @@
     "original": "Здесь собраны персональные задания для игрока. Благодаря им вы сможете изучить окружающий мир и отыскать потаенные сокровища!",
     "translation": "Здесь собраны ваши личные задания. Они помогут вам найти спрятанные сокровища или открыть тайные уголки мира!",
     "category": "auto",
-    "status": "approved"
+    "status": "test"
   },
   {
     "id": 673369734,
@@ -2137,7 +2085,9 @@
     "id": 2152398522,
     "source": "Leave now!",
     "original": "Живо назад!",
-    "status": "unchanged"
+    "translation": "Живо назад!",
+    "category": "auto",
+    "status": "test"
   },
   {
     "id": 1269524269,
@@ -2179,7 +2129,7 @@
     "id": 500866020,
     "source": "Shoot down beehives from trees to retrieve honey and wax. Be careful! The hives are usually protected by their swarm.",
     "original": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мед и воск. Будьте осторожен! Обычно ульи находятся под защитой своего роя.",
-    "translation": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мед и воск. Осторожно! Обычно ульи находятся под защитой своего роя.",
+    "translation": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мёд и воск. Осторожно! Обычно ульи находятся под защитой своего роя.",
     "category": "auto",
     "status": "test"
   },
@@ -2237,7 +2187,7 @@
     "original": "<b>Окутанное оружие</b>:\nЭто оружие окутано Пеленой. Подобные предметы встречаются только в логовищах Пелены.",
     "translation": "<b>Сила Пелены:</b>\nОружие пропитано силой Пелены и наносит большой урон от Пелены. Подобные предметы встречаются только в логовищах Пелены.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 2178456289,
@@ -2379,7 +2329,7 @@
     "id": 923691751,
     "source": "We are specks of dust in a whirlwind of stars, my friend. Do you dare to reach out, wishing to grasp a <i>piece of eternity?</i> Perhaps obtaining an <b>eternal spell</b> would suit you! One such spell was buried in an underground tomb alongside its dreadful master. You could use it to do a lot of good!",
     "original": "Мы - пылинки в вихре звезд, мой друг. Осмелишься ли ты протянуть руку, желая ухватить <i>кусочек вечности?</i> Возможно, получение <b>вечного заклинания</b> подойдет тебе! Я знаю, что одно из них было похоронено в подземной гробнице вместе со своим ужасным хозяином. Ты мог бы использовать его с пользой для дела!",
-    "translation": "Мы с тобой — пылинки в вихре звёзд. Осмелишься ли ты протянуть руку, желая ухватить <i>кусочек вечности?</i> Возможно, получение <b>вечного заклинания</b> подойдет тебе! Я знаю, что одно из них было похоронено в подземной гробнице вместе со своим ужасным хозяином. С его помощью ты сможешь сделать немало добра!",
+    "translation": "Мы с тобой — пылинки в вихре звёзд. Осмелишься ли ты протянуть руку, желая ухватить <i>кусочек вечности?</i> Возможно, получение <b>вечного заклинания</b> подойдёт тебе! Я знаю, что одно из них было похоронено в подземной гробнице вместе со своим ужасным хозяином. С его помощью ты сможешь сделать немало добра!",
     "category": "auto",
     "status": "test"
   },
@@ -2472,10 +2422,220 @@
     "status": "test"
   },
   {
+    "id": 1167734361,
+    "source": "Equipped",
+    "original": "Выбрано",
+    "translation": "Экипировано",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4097264558,
+    "source": "Equippable",
+    "original": "Можно экипировать",
+    "translation": "Не экипировано",
+    "category": "auto",
+    "status": "test"
+  },
+  {
     "id": 2681946903,
     "source": "Unknown Rarity",
     "original": "Неизвестная редкость",
     "status": "unchanged"
+  },
+  {
+    "id": 2189302189,
+    "source": "Overgrowth Material",
+    "original": "Материал «Заросли»",
+    "translation": "Материалы растительности",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3967277362,
+    "source": "Bow Ammo",
+    "original": "Снаряды для лука",
+    "translation": "Стрелы",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1085591847,
+    "source": "Spell Charges",
+    "original": "Заряды заклинаний",
+    "status": "unchanged"
+  },
+  {
+    "id": 1250030892,
+    "source": "Collectible",
+    "original": "Ценные предметы",
+    "translation": "Коллекционный предмет",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 104025206,
+    "source": "Terrain Materials",
+    "original": "Материалы ландшафта",
+    "translation": "Материал ландшафта",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 675679262,
+    "source": "Ammunition",
+    "original": "Снаряды",
+    "status": "unchanged"
+  },
+  {
+    "id": 3373290610,
+    "source": "Item Info",
+    "original": "Сведения о предмете",
+    "translation": "Сведения",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3010036049,
+    "source": "Ammo Comparison",
+    "original": "Сравнение боеприпасов",
+    "translation": "Боеприпасы",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 670040882,
+    "source": "Gem",
+    "original": "Самоцвет",
+    "status": "unchanged"
+  },
+  {
+    "id": 2312637886,
+    "source": "Intrinsic",
+    "original": "Свойственный",
+    "translation": "Основа",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 482506773,
+    "source": "Cutting",
+    "original": "Режущий урон",
+    "translation": "Рубящий",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3317729683,
+    "source": "Piercing",
+    "original": "Пронзающий урон",
+    "translation": "Колющий",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 310944369,
+    "source": "Blunt",
+    "original": "Дробящий урон",
+    "translation": "Дробящий",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2236982317,
+    "source": "Fire",
+    "original": "Урон от огня",
+    "translation": "Огонь",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2263186759,
+    "source": "Ice",
+    "original": "Урон ото льда",
+    "translation": "Лёд",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 699990510,
+    "source": "Shock",
+    "original": "Электрический урон",
+    "translation": "Молния",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3224673147,
+    "source": "Poison",
+    "original": "Ядовитый урон",
+    "translation": "Яд",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2580796926,
+    "source": "Shroud",
+    "original": "Урон Пелены",
+    "translation": "Пелена",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1414874048,
+    "source": "Staff",
+    "original": "Посох",
+    "status": "unchanged"
+  },
+  {
+    "id": 1552833175,
+    "source": "Skill",
+    "original": "Навык",
+    "status": "unchanged"
+  },
+  {
+    "id": 3811321488,
+    "source": "Bow",
+    "original": "Лук",
+    "status": "unchanged"
+  },
+  {
+    "id": 3971611198,
+    "source": "Wand",
+    "original": "Жезл",
+    "status": "unchanged"
+  },
+  {
+    "id": 3271111023,
+    "source": "One-Handed",
+    "original": "Одноручное оружие",
+    "translation": "Одноручное",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2372276042,
+    "source": "Draw Speed",
+    "original": "Скорость натяжения лука",
+    "translation": "Скорость натяжения",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3193644544,
+    "source": "Mana Cost",
+    "original": "Затраты маны",
+    "translation": "Расход маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2852578284,
+    "source": "Stamina Cost",
+    "original": "Затраты выносливости",
+    "translation": "Расход выносливости",
+    "category": "auto",
+    "status": "test"
   },
   {
     "id": 945732883,
@@ -2489,7 +2649,7 @@
     "id": 346805748,
     "source": "A wand that deals significant fire damage, eradicating anything in its path.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "Этот жезл испепеляет всякого, кто осмелится встать на пути.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "Этот жезл испепеляет всякого, кто осмелится встать на пути.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "Этот жезл наносит большой урон от огня и испепеляет всё на своём пути.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2513,7 +2673,7 @@
     "id": 574645420,
     "source": "A strange wand that was covered by ashes. Its body bends and twists, but never breaks.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "Странный жезл, найденный в куче пепла. Легко гнется, но сломать невозможно.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "Странный жезл, найденный в куче пепла. Легко гнется, но сломать невозможно.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "Странный жезл, найденный в куче пепла. Легко гнётся, но сломать невозможно.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2529,7 +2689,7 @@
     "id": 1106810196,
     "source": "Scholars of the North once researched the use of pyromagic against particularly harsh yearfall. It took countless explosive experiments to discover the same benefit most people might achieve with a bonfire. Downsides, such as third-degree burns, were common, so research was quickly stopped.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Ученые северных земель пытались использовать пиромагию для защиты от суровых холодов в увядье. Проведя бесчисленное количество огнеопасных экспериментов, они сумели достичь эффекта, равноценного разведению самого обычного костра. Единственным отличием являлись многочисленные серьезные ожоги, в связи с чем было принято решение прекратить исследования.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Ученые северных земель пытались использовать пиромагию для защиты от суровых холодов в увядье. Проведя бесчисленное количество огнеопасных экспериментов, они сумели достичь эффекта, равноценного разведению самого обычного костра. Единственным отличием являлись многочисленные серьезные ожоги, в связи с чем было принято решение прекратить исследования.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Учёные северных земель пытались использовать пиромагию для защиты от суровых холодов в увядье. Проведя бесчисленное количество огнеопасных экспериментов, они сумели достичь эффекта, равноценного разведению самого обычного костра. Единственным отличием являлись многочисленные серьёзные ожоги, в связи с чем было принято решение прекратить исследования.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2545,7 +2705,7 @@
     "id": 1430024283,
     "source": "A wand with the power to command ice-cold lightning. It coats the air around it in a silvery sheen.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Жезл, повелевающий силой ледяных молний. Он постоянно окружен ореолом серебристого сияния.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Жезл, повелевающий силой ледяных молний. Он постоянно окружен ореолом серебристого сияния.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Жезл, повелевающий силой ледяных молний. Он постоянно окружён ореолом серебристого сияния.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2553,7 +2713,7 @@
     "id": 1563476781,
     "source": "Marked through hundreds of hours of enduring the force of fire, this wand has a connection to the element and is able to utilize it.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Этот жезл, покрытый бесчисленными опалинами, имеет связь со стихией огня и позволяет использовать ее энергию.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Этот жезл, покрытый бесчисленными опалинами, имеет связь со стихией огня и позволяет использовать ее энергию.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Этот жезл, покрытый бесчисленными опалинами, имеет связь со стихией огня и позволяет использовать её энергию.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2585,7 +2745,7 @@
     "id": 1911460930,
     "source": "This wand hides a rare frozen core inside, enabling its owner to unleash massive ice damage against foes.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Замороженная сердцевина, скрытая внутри этого жезла, позволяет наносить врагам значительный ледяной урон.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Замороженная сердцевина, скрытая внутри этого жезла, позволяет наносить врагам значительный ледяной урон.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Внутри жезла скрыта редкая замёрзшая сердцевина. Благодаря ей жезл наносит врагам большой урон ото льда.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2601,7 +2761,7 @@
     "id": 2061052237,
     "source": "Many amethyst stones were used to forge this wand. They are needed to prevent combustion when this weapon inevitably overheats from the bundled energy inside!\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "На изготовление этого жезла ушла целая груда аметистов. Камни не позволяют пылающей мощи, скрытой внутри, разом вырваться и уничтожить все вокруг!\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "На изготовление этого жезла ушла целая груда аметистов. Камни не позволяют пылающей мощи, скрытой внутри, разом вырваться и уничтожить все вокруг!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "На изготовление этого жезла ушла целая груда аметистов. Камни не позволяют пылающей мощи, скрытой внутри, разом вырваться и уничтожить всё вокруг!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2609,7 +2769,7 @@
     "id": 2118976138,
     "source": "A discarded and forgotten wand that was cast into the sea. You can still see its once-proud shape through the barnacles, clams, and seaweed.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "Жезл, по неизвестной причине выброшенный в море. Сквозь ракушки и водоросли все еще можно разглядеть некогда величественную форму.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "Жезл, по неизвестной причине выброшенный в море. Сквозь ракушки и водоросли все еще можно разглядеть некогда величественную форму.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "Жезл, по неизвестной причине выброшенный в море. Сквозь ракушки и водоросли всё ещё можно разглядеть некогда величественную форму.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2617,7 +2777,7 @@
     "id": 2132215937,
     "source": "A wand that especially talented scholars of the arcane forces favor. It's versatile and reflects the wielder's brilliance.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
     "original": "Такими жезлами пользовались особенно могущественные знатоки магических тайн. Универсальное оружие, подчеркивающее превосходство владельца.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
-    "translation": "Такими жезлами пользовались особенно могущественные знатоки магических тайн. Универсальное оружие, подчеркивающее превосходство владельца.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "translation": "Такими жезлами пользовались особенно могущественные знатоки магических тайн. Универсальное оружие, подчёркивающее превосходство владельца.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
     "category": "auto",
     "status": "test"
   },
@@ -2625,7 +2785,7 @@
     "id": 2142889921,
     "source": "A perplexing wand, corrupted by the Shroud. It bends the mind of its bearer.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Загадочный жезл, оскверненный Пеленой. Влияет на разум владельца.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Загадочный жезл, оскверненный Пеленой. Влияет на разум владельца.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Загадочный жезл, осквернённый Пеленой. Влияет на разум владельца.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2641,7 +2801,7 @@
     "id": 2891013073,
     "source": "A wand that focuses the wielder's power through a frozen crystal. Magical energy is refracted inside and amplified with every reflection.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. ",
     "original": "Жезл, направляющий и усиливающий магическую мощь владельца за счет преломления потоков энергии в замерзшем кристалле.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>. ",
-    "translation": "Жезл, направляющий и усиливающий магическую мощь владельца за счет преломления потоков энергии в замерзшем кристалле.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах. ",
+    "translation": "Жезл, направляющий и усиливающий магическую мощь владельца за счёт преломления потоков энергии в замёрзшем кристалле.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах. ",
     "category": "auto",
     "status": "test"
   },
@@ -2681,7 +2841,7 @@
     "id": 3173329478,
     "source": "A wand that burns as bright as the sun. It's decorated with a flower that wraps around the handle, blooming near the hilt. Despite its radiance, it carries a dark energy — is it remorse, or the curse of the Shroud?\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "Сияет подобно Солнцу. Рукоять обвивает цветок, распускающийся у гарды. Несмотря на весь свой свет, этот жезл несет в себе темную энергию — то ли горькое сожаление, то ли проклятие Пелены.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "Сияет подобно Солнцу. Рукоять обвивает цветок, распускающийся у гарды. Несмотря на весь свой свет, этот жезл несет в себе темную энергию — то ли горькое сожаление, то ли проклятие Пелены.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "Сияет подобно Солнцу. Рукоять обвивает цветок, распускающийся у гарды. Несмотря на весь свой свет, этот жезл несёт в себе тёмную энергию — то ли горькое сожаление, то ли проклятие Пелены.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2689,7 +2849,7 @@
     "id": 3191592413,
     "source": "Winding grooves carve through the body of the wand, creating a canal for extracting the lifeblood of your enemies. Their energy will fuel you long after they've passed.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "По извилистым желобкам на этом жезле потечет жизненная сила, вытягиваемая из врагов для подпитки мощи владельца.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "По извилистым желобкам на этом жезле потечет жизненная сила, вытягиваемая из врагов для подпитки мощи владельца.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "По извилистым желобкам на этом жезле потечёт жизненная сила, вытягиваемая из врагов для подпитки мощи владельца.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2705,7 +2865,7 @@
     "id": 3404026739,
     "source": "A wand with a certain celestial quality. It captures the light of the stars above, similarly to a telescope.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Жезл, в котором ощущается небесное присутствие. Он ловит свет далеких звезд подобно телескопу.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Жезл, в котором ощущается небесное присутствие. Он ловит свет далеких звезд подобно телескопу.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Жезл, в котором ощущается небесное присутствие. Он ловит свет далёких звёзд подобно телескопу.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2713,7 +2873,7 @@
     "id": 3619635282,
     "source": "It burns softly, just enough to brighten the dark hallways of forgotten archives. Riddles with lost answers, poems with rhymes that flutter and flee, and stories of unwritten ends reveal themselves before you. Keep their memory alive.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
     "original": "Горит ровным пламенем, которого достаточно, чтобы осветить темные коридоры забытых архивов... раскрыть загадки без ответов, стихи с ускользающими рифмами и истории с ненаписанным финалом. Память о них не должна умереть.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "Горит ровным пламенем, которого достаточно, чтобы осветить темные коридоры забытых архивов... раскрыть загадки без ответов, стихи с ускользающими рифмами и истории с ненаписанным финалом. Память о них не должна умереть.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "Горит ровным пламенем, которого достаточно, чтобы осветить тёмные коридоры забытых архивов... раскрыть загадки без ответов, стихи с ускользающими рифмами и истории с ненаписанным финалом. Память о них не должна умереть.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2721,7 +2881,7 @@
     "id": 3702003501,
     "source": "The frozen root wrapped around the icy core of this wand spirals like the howling winds of a blizzard.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage. ",
     "original": "Замерзший корень, оплетающий ледяное ядро этого жезла, извивается подобно вихрю.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона. ",
-    "translation": "Замерзший корень, оплетающий ледяное ядро этого жезла, извивается подобно вихрю.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
+    "translation": "Замёрзший корень, оплетающий ледяное ядро этого жезла, извивается подобно вихрю.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона. ",
     "category": "auto",
     "status": "test"
   },
@@ -2761,7 +2921,7 @@
     "id": 4104909325,
     "source": "This ceremonial wand was often used when praying for downpours when the drought first started. While that didn't work, you can still use it to call lightning down on your enemies!\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage. \n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "С началом засухи с помощью этого жезла намеревались призвать дождь, но ничего не вышло... Зато поражать врагов молниями все еще удается!\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "С началом засухи с помощью этого жезла намеревались призвать дождь, но ничего не вышло... Зато поражать врагов молниями все еще удается!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "С началом засухи с помощью этого жезла намеревались призвать дождь, но ничего не вышло... Зато поражать врагов молниями всё ещё удаётся!\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2785,7 +2945,7 @@
     "id": 4269721016,
     "source": "Fires a projectile that deals Shroud damage.\n\n<b>Ethereal Duplication:</b>\nThe wand's unique magic grants it a 30% chance to spontaneously create an additional projectile.\n\n<b>Overcharge:</b>\nThis wand holds a chance to amplify its damage output. Attacks deal bonus damage up to the <i>overcharge</i> percentage.",
     "original": "Выпускает снаряд, который наносит урон Пелены.\n\n<b>Эфирное дублирование:</b>\nБлагодаря уникальной магии с вероятностью 30% из жезла выпускается дополнительный снаряд.\n\n<b>Перегрузка:</b>\nС определенной вероятностью этот жезл позволит нанести больше урона — в пределах процента <i>перегрузки</i>.",
-    "translation": "Выпускает снаряд, который наносит урон Пелены.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
+    "translation": "Выпускает снаряд, который наносит урон от Пелены.\n\n<b>Призрачный дубль</b>\nВ этом жезле таится особая магия. При атаке с вероятностью 30 % создаётся ещё один снаряд.\n\n<b>Сверхзаряд</b>\nИногда жезл наносит дополнительный урон. <i>Сверхзаряд</i> определяет максимальный бонус к урону в процентах.",
     "category": "auto",
     "status": "test"
   },
@@ -2815,7 +2975,7 @@
     "id": 107637757,
     "source": "A mythical wand formed around a winding vertebrae core. It strikes with deadly precision.\n\n<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "Таинственный жезл, внутри которого скрыт дух ядовитого пресмыкающегося. Каждый удар бьет точно в цель.\n\n<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
-    "translation": "Таинственный жезл, внутри которого скрыт дух ядовитого пресмыкающегося. Каждый удар бьет точно в цель.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "translation": "Таинственный жезл, внутри которого скрыт дух ядовитого пресмыкающегося. Каждый удар бьёт точно в цель.\n\n<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
     "category": "auto",
     "status": "test"
   },
@@ -2824,6 +2984,38 @@
     "source": "<b>Multishot:</b> \nFires multiple projectiles but at reduced damage.",
     "original": "<b>Залп</b>:\nПозволяет выпустить несколько снарядов сразу, однако они нанесут меньше урона.",
     "translation": "<b>Залп</b>\nЖезл выпускает сразу несколько снарядов, но каждый из них наносит меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1251902326,
+    "source": "Upgrade at:",
+    "original": "Улучшение на:",
+    "translation": "Где улучшить:",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 689173187,
+    "source": "Cutting Damage",
+    "original": "Режущий урон",
+    "translation": "Рубящий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 707223511,
+    "source": "Piercing Damage",
+    "original": "Пронзающий урон",
+    "translation": "Колющий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4210637611,
+    "source": "Poison Damage",
+    "original": "Ядовитый урон",
+    "translation": "Урон от яда",
     "category": "auto",
     "status": "test"
   },
@@ -2855,7 +3047,7 @@
     "id": 823186136,
     "source": "This <i>Special Arrow</i> deals little damage but hits the target with massive force to increase the enemies' <i>Stun Bar</i> until they eventually become <b>overpowered</b>.\n\n<i>Stun Bar</i> increase scales with Dexterity.\nStun duration depends on the enemy's size.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
     "original": "Эта <i>особая стрела</i> наносит немного урона, но бьет с такой силой, что заполняется вражеская <i>шкала оглушения</i>. Со временем цель окажется <b>подавлена</b>.\n\nОбъем заполнения <i>шкалы оглушения</i> зависит от показатель ловкости героя.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
-    "translation": "Эта <i>особая стрела</i> наносит немного урона, но бьет с такой силой, что заполняется вражеская <i>шкала оглушения</i>. Со временем цель окажется <b>подавлена</b>.\n\nОбъем заполнения <i>шкалы оглушения</i> зависит от показатель ловкости героя.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "translation": "Эта <i>особая стрела</i> наносит немного урона, но бьёт с такой силой, что заполняется вражеская <i>шкала оглушения</i>. Со временем цель окажется <b>подавлена</b>.\n\nОбъём заполнения <i>шкалы оглушения</i> зависит от показатель ловкости героя.\nДлительность оглушения зависит от размеров врага.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
     "category": "auto",
     "status": "test"
   },
@@ -2919,7 +3111,7 @@
     "id": 3529184152,
     "source": "The Merciless Attack deals a massive %k bonus damage to an <b>overpowered</b> enemy.\n\nTo <b>overpower</b> an enemy, fill their stun bar by attacking while they block, or by parrying their attacks.",
     "original": "Жестокая атака наносит <b>подавленному</b> противнику серьезный дополнительный урон (%k).\n\nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить шкалу оглушения.",
-    "translation": "Беспощадная атака наносит <b>подавленному</b> врагу невероятных %k дополнительного урона.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
+    "translation": "Беспощадная атака наносит <b>подавленному</b> врагу дополнительно %k урона.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
     "category": "auto",
     "status": "test"
   },

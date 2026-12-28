@@ -107,7 +107,8 @@ function main() {
       '**Отключение.** Закройте игру, отключите мод в активном профиле и снова запустите игру через Kiln.',
       ''
     ]
-    writeFileSync(path('dist', 'notes.md'), notes.join('\n'))
+    const customNotes = path('release-notes', release.tag + '.md')
+    writeFileSync(path('dist', 'notes.md'), existsSync(customNotes) ? readFileSync(customNotes, 'utf8') : notes.join('\n'))
     return
   }
   if (!['extract','review','links','build','verify'].includes(action) || positionals.length !== 1)

@@ -64,6 +64,8 @@
 | Spellcasting | сотворение заклинаний |
 | Skillshot | меткий выстрел |
 | Skill Shot | меткий выстрел |
+| Backstab | удар в спину |
+| Backstab Damage | урон от удара в спину |
 | Merciless Attack | беспощадная атака |
 | Merciless Attack Damage | урон беспощадной атаки |
 | Overpower | подавление |
