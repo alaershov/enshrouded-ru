@@ -2181,15 +2181,15 @@
     "original": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мед и воск. Будьте осторожен! Обычно ульи находятся под защитой своего роя.",
     "translation": "Сбивайте пчелиные ульи с деревьев, чтобы добыть мед и воск. Осторожно! Обычно ульи находятся под защитой своего роя.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1314644360,
     "source": "How close you currently are to suffering Hypothermia.",
     "original": "Насколько ты сейчас близок к тому, чтобы страдать Переохлаждение.",
-    "translation": "Насколько вы близки к Переохлаждению.",
+    "translation": "Насколько вы близки к переохлаждению.",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 3981827201,
@@ -2332,6 +2332,102 @@
     "source": "<b>Craft and place a factory</b> in your base to use it. If multiple crafting recipes are available or possible, select the desired recipe in the factory menu at the top with <b>\"browse recipes\"</b> before crafting.\n\nSelect the items needed for processing and <b>place them into the factory inventory</b>. The factory will <b>process</b> the raw materials into higher quality ingredients or items once it receives the correct item input.\n\nCheck your factory again after <b>time</b> has passed to retrieve the final product from the factory inventory.",
     "original": "<b>Создай и размести ремесленный объект</b> в своей ставке, чтобы получить доступ к нему. Если располагаешь несколькими чертежами, <b>просмотри их</b> и выберите нужный в меню ремесленного объекта в верхней части экрана.\n\nВыдели предметы, которые хочешь использовать в производстве, и <b>перемести их в меню ремесленного объекта</b>. Когда наберется достаточное количество сырья, оно будет <b>преобразовано</b> в более качественные материалы или предметы.\n\nПроцесс требует <b>времени</b>: чтобы забрать результат производства, придется подождать.",
     "translation": "<b>Создайте и разместите ремесленный объект</b> в своей ставке. Если доступно несколько чертежей, <b>просмотрите их</b> и выберите нужный в верхней части меню ремесленного объекта.\n\nВыберите сырьё для переработки и <b>переместите его в инвентарь ремесленного объекта</b>. Когда сырья будет достаточно, ремесленный объект <b>переработает</b> его в материалы более высокого качества или готовые предметы.\n\nПереработка требует <b>времени</b>. Вернитесь позже и заберите готовые материалы или предметы из инвентаря ремесленного объекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 713021153,
+    "source": "You got a heart of steel, kid.",
+    "original": "У тебя стальное сердце, парень.",
+    "translation": "У тебя стальное сердце.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2402620880,
+    "source": "Did you break something?",
+    "original": "Ты что-то сломал?",
+    "translation": "Что-то сломалось?",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1075481875,
+    "source": "Keep it brief!",
+    "original": "Будь краток!",
+    "translation": "Давай покороче!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2425298958,
+    "source": "Watch out. Sparks flyin'.",
+    "original": "Будь осторожен. Искры летят.",
+    "translation": "Берегись! Искры летят.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 766644192,
+    "source": "Ye didn't forget about me aunt <lorename>Elin</lorename> and her story, right? There's something foul in that Haunted Sun Temple!",
+    "original": "Ты ведь не забыл про мою тётю <lorename>Элин</lorename> и её историю? В этом храме Солнца есть что-то паскудное!",
+    "translation": "Ты ведь помнишь историю моей тёти <lorename>Элин</lorename>? В этом храме Солнца есть что-то паскудное!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 923691751,
+    "source": "We are specks of dust in a whirlwind of stars, my friend. Do you dare to reach out, wishing to grasp a <i>piece of eternity?</i> Perhaps obtaining an <b>eternal spell</b> would suit you! One such spell was buried in an underground tomb alongside its dreadful master. You could use it to do a lot of good!",
+    "original": "Мы - пылинки в вихре звезд, мой друг. Осмелишься ли ты протянуть руку, желая ухватить <i>кусочек вечности?</i> Возможно, получение <b>вечного заклинания</b> подойдет тебе! Я знаю, что одно из них было похоронено в подземной гробнице вместе со своим ужасным хозяином. Ты мог бы использовать его с пользой для дела!",
+    "translation": "Мы с тобой — пылинки в вихре звёзд. Осмелишься ли ты протянуть руку, желая ухватить <i>кусочек вечности?</i> Возможно, получение <b>вечного заклинания</b> подойдет тебе! Я знаю, что одно из них было похоронено в подземной гробнице вместе со своим ужасным хозяином. С его помощью ты сможешь сделать немало добра!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3277054121,
+    "source": "Our world grows wider by the day! Thank you for climbing that Ancient Spire, Flameborn!",
+    "original": "Наш мир становится шире с каждым днём! Спасибо, что забрался на этот древний шпиль, Отпрыск Пламени!",
+    "translation": "Наш мир становится шире с каждым днём! Тебе удалось взобраться на этот древний шпиль! Спасибо, дитя Пламени!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3667542478,
+    "source": "A darkened hood which lets you blend into the woodland scenery more easily. A piece of red cloth covers the mouth, making you feel like a bandit. ",
+    "original": "Затемненный капюшон, который позволит легче слиться с лесным пейзажем. Кусок красной ткани прикрывает рот, благодаря чему чувствуешь себя бандитом. ",
+    "translation": "Тёмный капюшон помогает затеряться среди деревьев. Красная повязка прикрывает рот и придаёт вам разбойничий вид.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1043455202,
+    "source": "A sporty headband with gold accents. It matches the set's belt and makes you feel like the ruler of the Summer Games!",
+    "original": "Спортивного вида повязка с золотыми деталями. Хорошо сочетается с поясом из комплекта. Позволяет почувствовать себя настоящим чемпионом Летних игр!",
+    "translation": "Спортивная повязка с золотой отделкой. Отлично сочетается с поясом из комплекта. Вселяет чувство, что на Летних играх вам нет равных!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4071856480,
+    "source": "A color palette that makes you feel like a scholar, wandering through wisteria-laden archways to take samples of the flora.\n\nThis color palette can be made with Albaneve Summits materials.",
+    "original": "Цветовая палитра, заставляющая почувствовать себя исследователем, блуждающим по заросшим глициниями лабиринтам в поисках образцов флоры.\n\nЭту цветовую палитру можно создать из материалов, встречающихся в Альбаневских вершинах.",
+    "translation": "Глядя на эту палитру, легко представить, как вы идёте под арками, увитыми глицинией, и собираете образцы растений для исследования.\n\nЭту цветовую палитру можно создать из материалов, встречающихся в Альбаневских вершинах.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2615286855,
+    "source": "This impressive coat is regal, lived-in, and vaguely... salty. It makes you feel as though you should be steering a ship to safety amidst a thundering storm!",
+    "original": "Впечатляющего вида сюртук – величественный, потертый, со слабым запахом... соли. Владелец почувствует себя рулевым, средь бури ведущим судно в безопасную гавань!",
+    "translation": "Величественный, изрядно потёртый сюртук с лёгким запахом… соли. В нём так и хочется встать за штурвал и провести корабль сквозь бурю в тихую гавань!",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1334039316,
+    "source": "The rose-red accents on the ivory background add a romantic flair, painting the wearer to be a charming, valiant hero.\n\nThis color palette can be made with Springlands materials.",
+    "original": "Красные оттенки на фоне цвета слоновой кости придают этой палитре романтический ореол. Владеть такой должен несомненно отважный и обаятельный герой!\n\nЭту цветовую палитру можно создать из материалов, встречающихся в Землях источников.",
+    "translation": "Алые штрихи на фоне цвета слоновой кости придают наряду романтическое очарование. Впору вершить подвиги и покорять сердца!\n\nЭту цветовую палитру можно создать из материалов, встречающихся в Землях источников.",
     "category": "auto",
     "status": "test"
   }
