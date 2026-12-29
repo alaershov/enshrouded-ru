@@ -1,5 +1,5 @@
-function tokens(text, pattern) {
-  return (text.match(pattern) ?? []).sort().join('|')
+function variableTokens(text) {
+  return (text.match(/%[a-zA-Z]|%%/g) ?? []).sort().join('|')
 }
 
 // Keep tags, placeholders, punctuation and ё distinct from е.
@@ -87,7 +87,7 @@ const byIssue = {
   meaning:1, text:1, missing:1,
   variableOrder:2, variables:2,
   terminology:3, sameTranslation:3,
-  markup:4, numbers:4, lines:4, stale:4,
+  markup:4, lines:4, stale:4,
   wording:5
 }
 
@@ -230,14 +230,21 @@ function markup(text) {
   return stack.length ? null : tags.sort().join('|')
 }
 
+export function translationIssues(data, id, text, notes) {
+  const source = data.en[id] ?? ''
+  // The game displays both percent signs literally in the argument-free Skillshot tooltip.
+  if (id === 2525142775 && data.arguments && !data.arguments.en[id]?.length && !data.arguments.ru[id]?.length &&
+      /^[^%]*\b\d+%%[^%]*\b\d+%%[^%]*$/.test(source) &&
+      /^[^%]*\b\d+[ \u00a0]%[^%]*\b\d+[ \u00a0]%[^%]*$/.test(text)) {
+    return issues(source.replaceAll('%%', '%'), text, notes)
+  }
+  return issues(source, text, notes)
+}
+
 export function issues(source, text, notes = {}) {
   const reasons = []
   if (!text.trim() || !text.isWellFormed() || /[\0\uFFFD]/u.test(text)) reasons.push('text')
-  for (const [key, pattern] of [
-    ['variables', /%[a-zA-Z]|%%/g], ['numbers', /\d+/g]
-  ]) {
-    if (tokens(source, pattern) !== tokens(text, pattern)) reasons.push(key)
-  }
+  if (variableTokens(source) !== variableTokens(text)) reasons.push('variables')
   const tags = markup(text)
   if (tags === null || markup(source) !== tags) reasons.push('markup')
   if ((source.match(/\n/g) ?? []).length !== (text.match(/\n/g) ?? []).length) reasons.push('lines')

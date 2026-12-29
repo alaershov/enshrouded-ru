@@ -5,7 +5,7 @@
     "original": "Бревна",
     "translation": "Брёвна",
     "category": "items",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 2514906880,
@@ -255,7 +255,7 @@
     "original": "Каменный топор лесоруба",
     "translation": "Топор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 912389721,
@@ -263,7 +263,7 @@
     "original": "Грубый топор лесоруба",
     "translation": "Грубый топор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 2370446978,
@@ -271,7 +271,7 @@
     "original": "Бронзовый топор лесоруба",
     "translation": "Бронзовый топор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 972566172,
@@ -279,7 +279,7 @@
     "original": "Медный топор лесоруба",
     "translation": "Медный топор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3252673239,
@@ -287,7 +287,7 @@
     "original": "Железный топор лесоруба",
     "translation": "Железный топор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 648650658,
@@ -295,7 +295,7 @@
     "original": "Каменная кирка",
     "translation": "Кирка",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 20501193,
@@ -547,7 +547,7 @@
     "original": "Жестокая атака",
     "translation": "Беспощадная атака",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 795770250,
@@ -991,7 +991,7 @@
     "original": "Урон от навыка Жестокая атака",
     "translation": "Урон беспощадной атаки",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 188848285,
@@ -1045,7 +1045,7 @@
     "id": 2525142775,
     "source": "Further increases the base Skillshot damage. \n\n<b>Skillshot</b>\nStriking enemy weak points, such as their heads, with Arrows is considered a Skillshot.\n\nSkillshots deal 100%% increased base damage against enemies without helmets and 50%% against helmeted enemies. \nIt can be further increased by the Skillshot damage attribute.",
     "original": "Базовый урон точных выстрелов дополнительно увеличивается.\n\n<b>Точный выстрел</b>\nВыстрелы в уязвимые места – например, головы, – считаются точными.\n\nТочные выстрелы наносят врагу без шлема двукратный базовый урон, а врагу в шлеме — полуторный. \nЗначение можно увеличить, улучшая характеристику «Урон от точного выстрела».",
-    "translation": "Дополнительно увеличивает базовый урон от меткого выстрела.\n\n<b>Меткий выстрел</b>\nПопадание стрелой в уязвимое место врага, например в голову, считается метким выстрелом.\n\nМеткий выстрел наносит врагу без шлема на 100%% больше базового урона, а врагу в шлеме — на 50%%. \nТакже его увеличивает характеристика «Урон от меткого выстрела». ",
+    "translation": "Дополнительно увеличивает базовый урон от меткого выстрела.\n\n<b>Меткий выстрел</b>\nПопадание стрелой в уязвимое место врага, например в голову, считается метким выстрелом.\n\nМеткий выстрел наносит врагу без шлема на 100 % больше базового урона, а врагу в шлеме — на 50 %. \nТакже его увеличивает характеристика «Урон от меткого выстрела». ",
     "category": "auto",
     "status": "test"
   },
@@ -1431,7 +1431,7 @@
     "original": "Точный выстрел",
     "translation": "Меткий выстрел",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3564497226,
@@ -1447,7 +1447,7 @@
     "original": "Точный выстрел",
     "translation": "Меткий выстрел",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3120679113,
@@ -1463,7 +1463,7 @@
     "original": "Урон от точного выстрела",
     "translation": "Урон от меткого выстрела",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3827022370,
@@ -1471,7 +1471,7 @@
     "original": "Урон от точного выстрела",
     "translation": "Урон от меткого выстрела",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 2298204525,
@@ -1499,7 +1499,7 @@
     "original": "Точный выстрел",
     "translation": "Меткий выстрел",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 1969174301,
@@ -1515,7 +1515,7 @@
     "original": "Наколдовать заклинание",
     "translation": "Сотворить заклинание",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3888068431,
@@ -1811,7 +1811,7 @@
     "original": "Подготовить",
     "translation": "Выбрать заклинание",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3999685665,
@@ -1833,7 +1833,7 @@
     "original": "Темный посох",
     "translation": "Тёмный посох",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 2004299465,
@@ -2137,7 +2137,7 @@
     "id": 1314644360,
     "source": "How close you currently are to suffering Hypothermia.",
     "original": "Насколько ты сейчас близок к тому, чтобы страдать Переохлаждение.",
-    "translation": "Насколько вы близки к переохлаждению.",
+    "translation": "Показывает, насколько близко переохлаждение.",
     "category": "auto",
     "status": "test"
   },
@@ -2643,7 +2643,7 @@
     "original": "Перегрузка",
     "translation": "Сверхзаряд",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 346805748,
@@ -2969,7 +2969,7 @@
     "original": "Эфирное удвоение",
     "translation": "Призрачный дубль",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 107637757,
@@ -3025,7 +3025,7 @@
     "original": "Урон жестокой атаки",
     "translation": "Урон беспощадной атаки",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 1325305471,
@@ -3033,7 +3033,7 @@
     "original": "Урон жестокой атаки ",
     "translation": "Урон беспощадной атаки",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 599782074,
@@ -3111,7 +3111,7 @@
     "id": 3529184152,
     "source": "The Merciless Attack deals a massive %k bonus damage to an <b>overpowered</b> enemy.\n\nTo <b>overpower</b> an enemy, fill their stun bar by attacking while they block, or by parrying their attacks.",
     "original": "Жестокая атака наносит <b>подавленному</b> противнику серьезный дополнительный урон (%k).\n\nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить шкалу оглушения.",
-    "translation": "Беспощадная атака наносит <b>подавленному</b> врагу дополнительно %k урона.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
+    "translation": "Бонус к урону беспощадной атаки против <b>подавленного</b> врага — %k.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
     "category": "auto",
     "status": "test"
   },
@@ -3217,7 +3217,7 @@
     "original": "Выпад",
     "translation": "Отпор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 4009804109,
@@ -3225,7 +3225,7 @@
     "original": "Выпад",
     "translation": "Отпор",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 732029629,
@@ -3233,7 +3233,7 @@
     "original": "Уровень навыка «Выпад» увеличивается",
     "translation": "Повышает уровень навыка «Отпор»",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3561365311,
@@ -3263,7 +3263,7 @@
     "id": 1675659343,
     "source": "When parrying an enemy blow, you will fill the enemy's stun bar. The amount depends on the parry value of your shield or two-handed weapon.",
     "original": "При парировании удара противника он будет терять выносливость. Её количество зависит от значения парирования вашего щита или двуручного оружия.",
-    "translation": "При парировании удара заполняется шкала оглушения врага. Степень её заполнения зависит от силы парирования щита или двуручного оружия.",
+    "translation": "При парировании удара заполняется шкала оглушения врага. Чем выше сила парирования щита или двуручного оружия, тем быстрее заполняется шкала.",
     "category": "auto",
     "status": "test"
   },
@@ -3457,7 +3457,7 @@
     "original": "Увеличение режущего урона ",
     "translation": "Увеличивает рубящий урон.",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 1281100830,
@@ -3465,7 +3465,7 @@
     "original": "Увеличение пронзающего урона ",
     "translation": "Увеличивает колющий урон.",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 3654061080,
@@ -3711,7 +3711,7 @@
     "id": 1837349923,
     "source": "ARMOR\nEach \"Physical Armor\" point reduces damage for all physical damage types by 1.\n\nRESISTANCE\nEach \"Physical Resistance\" percentage further reduces all physical damage.",
     "original": "БРОНЯ\nЗа каждое очко физической брони получаемый из любых источников физический урон уменьшается на 1.\n\nСОПРОТИВЛЕНИЕ\nЗа каждое очко физического сопротивления весь получаемый физический урон уменьшается дополнительно.",
-    "translation": "БРОНЯ\nКаждое очко физической брони снижает физический урон любого типа на 1.\n\nСОПРОТИВЛЕНИЕ\nСопротивление физическому урону дополнительно снижает весь физический урон на указанный процент.",
+    "translation": "БРОНЯ\nКаждое очко брони снижает получаемый физический урон на 1.\n\nСОПРОТИВЛЕНИЕ\nДополнительно снижает физический урон на указанный процент.",
     "category": "auto",
     "status": "test"
   },
@@ -3719,7 +3719,7 @@
     "id": 2460240884,
     "source": "ARMOR\nEach \"Magical Armor\" point reduces damage for all magical damage types by 1.\n\nRESISTANCE\nEach \"Magical Resistance\" percentage further reduces all magical damage.",
     "original": "БРОНЯ\nЗа каждое очко магической брони получаемый из любых источников магический урон уменьшается на 1.\n\nСОПРОТИВЛЕНИЕ\nЗа каждое очко магического сопротивления весь получаемый магический урон уменьшается дополнительно.",
-    "translation": "БРОНЯ\nКаждое очко магической брони снижает магический урон любого типа на 1.\n\nСОПРОТИВЛЕНИЕ\nСопротивление магическому урону дополнительно снижает весь магический урон на указанный процент.",
+    "translation": "БРОНЯ\nКаждое очко брони снижает получаемый магический урон на 1.\n\nСОПРОТИВЛЕНИЕ\nДополнительно снижает магический урон на указанный процент.",
     "category": "auto",
     "status": "test"
   },
@@ -4263,7 +4263,7 @@
     "id": 133775804,
     "source": "Magical",
     "original": "Магический урон",
-    "translation": "Магические враги",
+    "translation": "Магические",
     "category": "auto",
     "status": "test"
   },
@@ -4271,7 +4271,7 @@
     "id": 3830368836,
     "source": "Melee",
     "original": "Урон в ближнем бою",
-    "translation": "Бойцы ближнего боя",
+    "translation": "Ближнего боя",
     "category": "auto",
     "status": "test"
   },
@@ -4279,7 +4279,7 @@
     "id": 2632388976,
     "source": "Ranged",
     "original": "Урон в дальнем бою",
-    "translation": "Бойцы дальнего боя",
+    "translation": "Дальнего боя",
     "category": "auto",
     "status": "test"
   },
@@ -4287,7 +4287,7 @@
     "id": 1311467275,
     "source": "Ranged & Dagger Damage",
     "original": "Урон от кинжалов и в дальнем бою",
-    "translation": "Урон от оружия дальнего боя и кинжалов",
+    "translation": "Урон лука и кинжалов",
     "category": "auto",
     "status": "test"
   },
@@ -4321,7 +4321,7 @@
     "original": "Урон от навыка Скрытная атака",
     "translation": "Урон скрытной атаки",
     "category": "auto",
-    "status": "test"
+    "status": "approved"
   },
   {
     "id": 792945420,
@@ -4399,7 +4399,591 @@
     "id": 3264158959,
     "source": "The sneak attack deals a massive %k bonus damage.\n\nSneak close to an unaware enemy and trigger the  Sneak Attack.",
     "original": "Атака исподтишка наносит огромный %k бонусный урон.\n\nПодкрадитесь вплотную к неосведомлённому противнику и используйте навык Скрытная атака.",
-    "translation": "Скрытная атака наносит на %k больше урона.\n\nПодкрадитесь к врагу, который вас не заметил, и проведите скрытную атаку.",
+    "translation": "Бонус к урону скрытной атаки — %k.\n\nПодкрадитесь к врагу, который вас не заметил, и проведите скрытную атаку.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3423378462,
+    "source": "+ Melee",
+    "original": "+ урон в ближнем бою",
+    "translation": "+ в ближнем бою",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3662781233,
+    "source": "+ Magical",
+    "original": "+ магический урон",
+    "translation": "+ при магических атаках",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1299341428,
+    "source": "+ Ranged",
+    "original": "+ урон в дальнем бою",
+    "translation": "+ при стрельбе из лука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1236716836,
+    "source": "Further increases the Critical Strike chance for One- or Two-Handed Axes, Clubs, Hammers, Swords, Greatswords and Daggers.",
+    "original": "Вероятность критического удара одноручными/двуручными топорами, дубинами, молотами, мечами и кинжалами дополнительно увеличивается.",
+    "translation": "Дополнительно повышает шанс критического удара при атаках одноручными и двуручными топорами, дубинами, молотами, мечами и кинжалами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2445977315,
+    "source": "Further increases the Critical Strike chance for Wands and Staves.",
+    "original": "Вероятность критического удара жезлами/посохами дополнительно увеличивается.",
+    "translation": "Дополнительно повышает шанс критического удара при атаках жезлом или посохом.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2857654331,
+    "source": "Further increases the Critical Strike chance for Bows.",
+    "original": "Вероятность критического выстрела из лука дополнительно увеличивается.",
+    "translation": "Дополнительно повышает шанс критического удара при стрельбе из лука.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4174989322,
+    "source": "Revive Duration",
+    "original": "Длительность оживления",
+    "translation": "Время оживления",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2518396193,
+    "source": "Revive Healing",
+    "original": "Исцеление при возрождении",
+    "translation": "Лечение при оживлении",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2688022777,
+    "source": "Determines how much Health an ally is revived with.",
+    "original": "Определяет, с каким количеством здоровья будет возрожден союзник.",
+    "translation": "Определяет, сколько здоровья получит союзник при оживлении.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2154697883,
+    "source": "Passage Level",
+    "original": "Уровень сопрот. Пелене",
+    "translation": "Предельный уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1278784991,
+    "source": "Represents the level of the Shroud you're able to enter.",
+    "original": "Максимальный уровень Пелены, в которой вы можете находиться.",
+    "translation": "Максимальный уровень Пелены, в которую можно войти.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2360469699,
+    "source": "Time in the Shroud",
+    "original": "Время пребывания в Пелене",
+    "translation": "Время",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1330531706,
+    "source": "Indicates how long the Flame can protect you in the Shroud.",
+    "original": "Показатель того, как долго Пламя сможет защищать вас от воздействия Пелены.",
+    "translation": "Показывает, как долго Пламя защищает от Пелены.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2200719111,
+    "source": "Derived from Frost Resistance. The effective time you have left before suffering Hypothermia.",
+    "original": "Производное от Сопротивление морозу. Эффективное время, которое у тебя осталось до страдания Переохлаждение.",
+    "translation": "Показывает, сколько времени осталось до переохлаждения. Зависит от сопротивления морозу.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1752505228,
+    "source": "Frost Build-Up",
+    "original": "Скопление мороза",
+    "translation": "Накопление холода",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 313600395,
+    "source": "Indicates how well your body copes with freezing environments.",
+    "original": "Показатель того, насколько хорошо вы можете действовать в холодной среде.",
+    "translation": "Показывает, насколько хорошо организм переносит мороз.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3035111746,
+    "source": "Frost Resistance Duration",
+    "original": "Продолжительность морозоустойчивости",
+    "translation": "Время до переохлаждения",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1402579345,
+    "source": "Wet Duration Reduction",
+    "original": "Уменьшение продолжительности сырости",
+    "translation": "Ускорение высыхания",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1214166303,
+    "source": "Reduces the base duration of the <b>Wet</b> debuff which is 15 minutes per default.\nWarmth reduces its remaining duration rapidly. ",
+    "original": "Базовая длительность действия негативного эффекта <b>«Сырость»</b> уменьшается (по умолчанию — 15 минут).\nИсточники тепла позволят быстро уменьшить оставшуюся длительность.",
+    "translation": "Сокращает время действия негативного эффекта <b>«Сырость»</b>. По умолчанию эффект длится 15 минут.\nВ тепле эффект проходит гораздо быстрее.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3255732979,
+    "source": "Regeneration",
+    "original": "Регенерация",
+    "translation": "Восстановление",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 840644486,
+    "source": "Health Regeneration Delay",
+    "original": "Задержка регенерации здоровья",
+    "translation": "До восст. здоровья",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3141216609,
+    "source": "Mana Regeneration Delay",
+    "original": "Задержка регенерации маны",
+    "translation": "До восст. маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1634794720,
+    "source": "Stamina Regeneration Delay",
+    "original": "Задержка регенерации выносливости",
+    "translation": "До восст. выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 277034183,
+    "source": "Regenerates %k Health every 5 seconds.",
+    "original": "Восстанавливает %k ед. здоровья каждые 5 с.",
+    "translation": "Восстанавливает %k здоровья каждые 5 с.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3942225866,
+    "source": "Regenerates %k Mana every 5 seconds.",
+    "original": "Восстанавливает %k ед. маны каждые 5 с.",
+    "translation": "Восстанавливает %k маны каждые 5 с.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1931413348,
+    "source": "Regenerates %k Stamina every 5 seconds.",
+    "original": "Восстанавливает %k ед. выносливости каждые 5 с.",
+    "translation": "Восстанавливает %k выносливости каждые 5 с.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2318071124,
+    "source": "Main Attributes",
+    "original": "Основные атрибуты",
+    "translation": "Сводка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3374061050,
+    "source": "Primary",
+    "original": "Основные",
+    "translation": "Основные характеристики",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2544622392,
+    "source": "The blessing of the Flame boosts your primary attributes by %k each.",
+    "original": "Благословение Пламени увеличивает каждый первичный атрибут на %k.",
+    "translation": "Благословение Пламени повышает все основные характеристики на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1579855031,
+    "source": "Increases Health by %k per Attribute Point.",
+    "original": "Запас здоровья увеличивается на %k за каждое очко характеристики.",
+    "translation": "Каждое очко телосложения увеличивает запас здоровья на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3023060992,
+    "source": "Increases Mana by %k per Attribute Point.",
+    "original": "Запас маны увеличивается на %k за каждое очко характеристики.",
+    "translation": "Каждое очко духа увеличивает запас маны на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 72521156,
+    "source": "Increases Stamina by %k per Attribute Point.",
+    "original": "Выносливость увеличивается на %k за каждое очко характеристики.",
+    "translation": "Каждое очко стойкости увеличивает запас выносливости на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 690948885,
+    "source": "Increases Melee damage by 5% per Attribute Point.",
+    "original": "Увеличивает урон в ближнем бою на 5% за каждое очко атрибута.",
+    "translation": "Каждое очко силы увеличивает урон в ближнем бою на 5 %.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1167292501,
+    "source": "Increases Bow and Dagger damage by 5% per Attribute Point.",
+    "original": "Увеличивает урон лука и кинжала на 5% за каждое очко атрибута.",
+    "translation": "Каждое очко ловкости увеличивает урон от атак луком и кинжалами на 5 %.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 298144756,
+    "source": "Increases Magic damage by 5% per Attribute Point.",
+    "original": "Магический урон увеличивается на 5% за каждое очко характеристики.",
+    "translation": "Каждое очко интеллекта увеличивает магический урон на 5 %.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1191564376,
+    "source": "Striking enemies in the back deals %k increased damage.",
+    "original": "Удары со спины наносят на %k больше урона.",
+    "translation": "Бонус к урону от удара в спину — %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2669485273,
+    "source": "The delay after which regeneration becomes active.",
+    "original": "Задержка, после которой регенерация становится активной.",
+    "translation": "Время до начала восстановления.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2876053411,
+    "source": "The delay after which regeneration becomes active.",
+    "original": "Задержка, после которой регенерация становится активной.",
+    "translation": "Время до начала восстановления.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1186641809,
+    "source": "The delay after which regeneration becomes active.",
+    "original": "Задержка, после которой регенерация становится активной.",
+    "translation": "Время до начала восстановления.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1117412344,
+    "source": "Increases damage dealt with One-Handed Axes, Clubs and Swords.",
+    "original": "Урон, наносимый одноручными топорами, дубинами и мечами, увеличивается.",
+    "translation": "Увеличивает урон от атак одноручными топорами, дубинами и мечами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2113296813,
+    "source": "Increases damage dealt with Two-Handed Axes, Clubs and Hammers.",
+    "original": "Урон, наносимый двуручными топорами, дубинами и молотами, увеличивается.",
+    "translation": "Увеличивает урон от атак двуручными топорами, дубинами и молотами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2097874681,
+    "source": "Increases damage dealt with Two-Handed Greatswords.",
+    "original": "Урон, наносимый с помощью двуручных мечей, увеличивается.",
+    "translation": "Увеличивает урон от атак двуручным мечом.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3043940726,
+    "source": "Increases damage dealt with Staves.",
+    "original": "Урон, наносимый с помощью посохов, увеличивается.",
+    "translation": "Увеличивает урон от атак посохом.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 78288571,
+    "source": "Increases damage dealt with Wands.",
+    "original": "Урон, наносимый с помощью жезлов, увеличивается.",
+    "translation": "Увеличивает урон от атак жезлом.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2615908112,
+    "source": "Increases damage dealt with Bows.",
+    "original": "Урон, наносимый с помощью выстрелов из лука, увеличивается.",
+    "translation": "Увеличивает урон от выстрелов из лука.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 293505223,
+    "source": "Increases damage dealt with Daggers.",
+    "original": "Урон, наносимый с помощью кинжалов, увеличивается.",
+    "translation": "Увеличивает урон от атак кинжалами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2364977611,
+    "source": "Increases damage dealt with thrown explosives.",
+    "original": "Урон, наносимый с помощью брошенной взрывчатки, увеличивается.",
+    "translation": "Увеличивает урон от брошенной взрывчатки.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3451597529,
+    "source": "Increases damage with unarmed attacks.",
+    "original": "Увеличивает урон при атаках без оружия.",
+    "translation": "Увеличивает урон от атак без оружия.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2119585664,
+    "source": "Increases damage against magical enemies. ",
+    "original": "Урон, наносимый магическим врагам, увеличивается. ",
+    "translation": "Увеличивает урон по магическим противникам.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2841083014,
+    "source": "Increases damage against melee enemies. ",
+    "original": "Урон, наносимый врагам, атакующим в ближнем бою, увеличивается. ",
+    "translation": "Увеличивает урон по бойцам ближнего боя.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1036592380,
+    "source": "Increases damage against ranged enemies. ",
+    "original": "Урон, наносимый врагам, атакующим в дальнем бою, увеличивается. ",
+    "translation": "Увеличивает урон по бойцам дальнего боя.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 556857528,
+    "source": "Increases damage against flying enemies. ",
+    "original": "Урон, наносимый летающим врагам, увеличивается. ",
+    "translation": "Увеличивает урон по летающим противникам.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3951855762,
+    "source": "Increases damage against the Hollow.",
+    "original": "Урон, наносимый умертвиям, увеличивается.",
+    "translation": "Увеличивает урон по умертвиям.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1345969953,
+    "source": "Increases damage against Drak.",
+    "original": "Урон, наносимый драккам, увеличивается.",
+    "translation": "Увеличивает урон по драккам.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2017125068,
+    "source": "Increases damage against Fell.",
+    "original": "Урон, наносимый павшим, увеличивается.",
+    "translation": "Увеличивает урон по павшим.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1929141211,
+    "source": "Increases damage against Scavenger.",
+    "original": "Урон, наносимый мародерам, увеличивается.",
+    "translation": "Увеличивает урон по мародёрам.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2039919790,
+    "source": "Increases damage against Vukah.",
+    "original": "Урон, наносимый вука, увеличивается.",
+    "translation": "Увеличивает урон по вука.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1297385883,
+    "source": "Increases damage against Wildlife.",
+    "original": "Урон, наносимый фауне, увеличивается.",
+    "translation": "Увеличивает урон по диким животным.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1769096116,
+    "source": "Increases Blunt Damage",
+    "original": "Дробящий урон увеличивается",
+    "translation": "Увеличивает дробящий урон.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 1111008516,
+    "source": "Increases Fire Damage",
+    "original": "Урон от огня увеличивается",
+    "translation": "Увеличивает урон от огня.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 3721739659,
+    "source": "Increases Ice Damage",
+    "original": "Урон ото льда увеличивается",
+    "translation": "Увеличивает урон ото льда.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 2628115678,
+    "source": "Increases Shock Damage",
+    "original": "Урон от молнии увеличивается",
+    "translation": "Увеличивает урон от молнии.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 2323372018,
+    "source": "Increases Shroud Damage",
+    "original": "Урон от Пелены увеличивается",
+    "translation": "Увеличивает урон от Пелены.",
+    "category": "auto",
+    "status": "approved"
+  },
+  {
+    "id": 2681111805,
+    "source": "Increases damage dealt with all Axes, Clubs, Hammers and Swords.",
+    "original": "Урон, наносимый топорами, дубинами, молотами и мечами, увеличивается.",
+    "translation": "Увеличивает урон от атак топорами, дубинами, молотами и мечами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1453685855,
+    "source": "Increases damage dealt with Wands and Staves.",
+    "original": "Урон, наносимый с помощью жезлов и посохов, увеличивается.",
+    "translation": "Увеличивает урон от атак жезлами и посохами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3768689586,
+    "source": "Amount of extra damage that Critical Strikes deal.",
+    "original": "Дополнительный урон, наносимый критическими ударами.",
+    "translation": "Дополнительный урон при критическом ударе.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 443499820,
+    "source": "Resource for spell casting.",
+    "original": "Ресурс, затрачиваемый на произнесение заклинаний.",
+    "translation": "Расходуется на сотворение заклинаний.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3207286625,
+    "source": "Resource for physically straining actions like sprinting, blocking, evading, and others.",
+    "original": "Ресурс, затрачиваемый на интенсивные физические действия – например, спринт, блоки и уклонения.",
+    "translation": "Расходуется при физических нагрузках, например при спринте, блокировании и уклонении.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 624980895,
+    "source": "Indicates how long you can swim underwater.",
+    "original": "Показатель того, как долго можно держаться под водой.",
+    "translation": "Показывает, как долго можно находиться под водой.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1007858054,
+    "source": "Increases how much Health is replenished when healing a character.",
+    "original": "Увеличивает количество здоровья, восполняемого при исцелении персонажа.",
+    "translation": "Увеличивает эффективность лечения себя и союзников.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1508466375,
+    "source": "Blocking an enemy blow with a shield will drain stamina. The drain is reduced by your shield's block value.",
+    "original": "Блокирование удара противника щитом приводит к расходу выносливости. Этот расход уменьшается на значение блока щита.",
+    "translation": "При блокировании удара щитом расходуется выносливость. Каждое очко блока снижает расход на 1.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2385818968,
+    "source": "Each percent of Poison Resistance reduces Poison damage taken.\n\nPoison damage bypasses armor and can only be mitigated by Poison Resistance.",
+    "original": "За каждый процент сопротивления яду уменьшается урон, получаемый героем от яда.\n\nУрон от яда не поглощается броней и может быть снижен только за счет сопротивления яду.",
+    "translation": "Снижает получаемый урон от яда на указанный процент.\n\nБроня не защищает от яда. Снизить урон от него можно только за счёт сопротивления яду.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1294838716,
+    "source": "Improves your protection in the respective damage school.\nEach point of armor reduces 1 point of damage taken.\nEach point of resistance reduces damage taken by 1%.",
+    "original": "Улучшает защиту от соответствующего типа урона.\nЗа каждое очко брони получаемый урон уменьшается на 1.\nЗа каждое очко сопротивления получаемый урон уменьшается на 1%.",
+    "translation": "Снижает получаемый урон этого типа.\nКаждое очко брони уменьшает урон на 1,\nа каждое очко сопротивления — на 1 %.",
     "category": "auto",
     "status": "test"
   }

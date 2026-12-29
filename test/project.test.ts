@@ -1,6 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readTags } from '../tools/archive.ts'
+import { translationIssues } from '../editor/validation.js'
 import { compare, generate, issues, selectEdits, type Edit } from '../tools/translation.ts'
 
 const edit: Edit = {id: 4294967295, source:'Wood', original:'Дерево', translation:'Древесина',
@@ -49,11 +50,40 @@ test('утверждения без правок не попадают в тес
   }
 })
 
-test('числа, проценты, переносы, вложенность, теги без закрытия', () => {
+test('различия в цифрах не создают замечаний и не мешают сборке', () => {
+  assert.deepEqual(issues('5 seconds','пять секунд'),[])
+  assert.deepEqual(issues('5%%','4%%'),[])
+  const row = {...edit,translation:'Древесина × 1'}
+  for (const testBuild of [false,true]) {
+    assert.deepEqual(selectEdits(base,[row],testBuild),[row])
+  }
+})
+
+test('проценты, переносы, вложенность, теги без закрытия', () => {
   assert.deepEqual(issues('<style=m>%k</style> <img edit> <u+00d7>', '<img edit> <style=m>%k</style> <u+00d7>'),[])
   assert.deepEqual(issues('<i><b>a</b></i>','<i><b>а</i></b>'),['markup'])
-  assert.deepEqual(issues('%k 5%%\n%k','%k 4%'),['variables','numbers','lines'])
+  assert.deepEqual(issues('%k 5%%\n%k','%k 4%'),['variables','lines'])
   assert.deepEqual(issues('a',''),['text'])
+})
+
+test('одиночные проценты допустимы только в подсказке меткого выстрела без аргументов', () => {
+  const id = 2525142775, other = 979477019
+  const source = '<b>Skillshot</b>\n100%% and 50%%', translation = '<b>Меткий выстрел</b>\n100 % и 50 %'
+  const row = {...edit,id,source,translation}
+  const data = {version:'1', en:{[id]:source,[other]:source}, ru:{[id]:row.original,[other]:row.original},
+    arguments:{en:{},ru:{}}}
+  assert.deepEqual(translationIssues(data,id,translation),[])
+  assert.deepEqual(selectEdits(data,[row],true),[row])
+  assert.throws(()=>selectEdits(data,[{...row,id:other}],true),/variables/)
+  for (const invalid of ['100 и 50 %','100 % и 50','100 % и 50 %%','100 %k и 50 %','100 % и 50 % %k']) {
+    assert.throws(()=>selectEdits(data,[{...row,translation:'<b>Меткий выстрел</b>\n'+invalid}],true),/variables/)
+  }
+  for (const lang of ['en','ru']) {
+    const args = {...data.arguments,[lang]:{[id]:[{type:2,id:1}]}}
+    assert.deepEqual(translationIssues({...data,arguments:args},id,translation),['variables'])
+  }
+  assert.deepEqual(translationIssues(data,id,'100 % и 50 %'),['markup','lines'])
+  assert.deepEqual(translationIssues(data,id,translation.replace('50','55')),[])
 })
 
 test('сборка Lua сохраняет кавычки, кириллицу и специальные символы', () => {

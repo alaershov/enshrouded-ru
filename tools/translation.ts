@@ -11,7 +11,7 @@ export type TranslationRow = Edit | {
   enOrder?: ArgumentTable[string], ruOrder?: ArgumentTable[string]
 }
 
-import { argumentIssue, argumentTypes, countSlots, issues, sameOrder } from '../editor/validation.js'
+import { argumentIssue, argumentTypes, countSlots, issues, sameOrder, translationIssues } from '../editor/validation.js'
 export { issues }
 
 export function selectEdits(snapshot: Snapshot, rows: TranslationRow[], test: boolean) {
@@ -32,7 +32,7 @@ export function selectEdits(snapshot: Snapshot, rows: TranslationRow[], test: bo
     if (status === 'draft' || (status === 'test' && !test)) continue
     if (snapshot.en[id] !== source) errors.push(id + ' изменён или отсутствует EN')
     if (snapshot.ru[id] !== original) errors.push(id + ' изменён или отсутствует RU')
-    const problems = issues(source, translation)
+    const problems = translationIssues(snapshot, id, translation)
     if (problems.length) errors.push(id + ' ' + problems.join(', '))
     const order=row.argumentOrder
     if (argumentIssue(snapshot,id,order) || countSlots(source)!==countSlots(translation)) {

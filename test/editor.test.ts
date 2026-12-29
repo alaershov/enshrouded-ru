@@ -25,7 +25,7 @@ test('приоритет учитывает самое важное замеча
     {id:2,flags:['wording','lines','sameTranslation']},
     {id:3,flags:['meaning','variableOrder'],manualPriority:5},
     {id:4,flags:['meaning','markup'],notePriorities:{meaning:2}},
-    {id:5,flags:['numbers','meaning']},
+    {id:5,flags:['lines','meaning']},
     {id:6,flags:['markup','lines']},
     {id:7,flags:['variableOrder','wording']}
   ]

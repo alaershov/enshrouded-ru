@@ -1,4 +1,4 @@
-import {translationQueue,issueCounts,argumentChoices,argumentIssue,argumentKey,changeArgument,countSlots,indexTranslationMatches,issues,
+import {translationQueue,issueCounts,argumentChoices,argumentIssue,argumentKey,changeArgument,countSlots,indexTranslationMatches,translationIssues,
   priorities,automaticPriority,rowPriority,priorityCounts,comparePriority,
   missingArguments,sameOrder,savedStatus,sourceParts,statuses,translationPair,translationProgress} from './validation.js'
 import {makeCatalog,catalogView,kinds,none,classifyRow,matchesCategory,categoryProgress,norm,withoutTags,indexSearch,matchesSearch,matchingPath,rowNavigation} from './catalog.js'
@@ -34,13 +34,12 @@ const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;
 const fmt = value => value.toLocaleString('ru')
 const checks = {
   variables:s=>(s.match(/%[a-zA-Z]|%%/g)??[]).join(' ')||'нет',
-  numbers:s=>(s.match(/\d+/g)??[]).join(', ')||'нет',
   lines:s=>String(s.split('\n').length-1),
   markup:'сверь теги с EN и проверь их вложенность',
   text:'нужен непустой текст без повреждённых символов'
 }
 const messages = {
-  variables:'Переменные и %%',markup:'Разметка',numbers:'Числа',lines:'Переносы строк',text:'Текст',
+  variables:'Переменные и %%',markup:'Разметка',lines:'Переносы строк',text:'Текст',
   variableOrder:'Порядок %k',meaning:'Смысл перевода',terminology:'Терминология',wording:'Русский язык',
   sameTranslation:'Одинаковый перевод',missing:'Исходные строки',stale:'Изменения после обновления'
 }
@@ -116,8 +115,8 @@ function index(r) {
   r.notes=data.notes?.[r.id]??{}
   r.notePriorities=data.notePriorities?.[r.id]
   r.stale=r.status==='stale'
-  r.flags=r.edit ? issues(r.en,r.edit.translation)
-    : r.missing?['missing']:issues(r.en,r.ru,r.notes)
+  r.flags=r.edit ? translationIssues(data,r.id,r.edit.translation)
+    : r.missing?['missing']:translationIssues(data,r.id,r.ru,r.notes)
   if (!r.missing && !r.flags.includes('variableOrder') && argumentIssue(data,r.id,r.edit?.argumentOrder))
     r.flags.push('variableOrder')
   if (r.stale) r.flags.push('stale')
@@ -170,12 +169,24 @@ function renderList() {
   $('list').scrollTop=0
 }
 const percentFormat=new Intl.NumberFormat('ru',{style:'percent',maximumFractionDigits:3})
+function progressBar({counts,done,total},label){
+  const summary='Готово '+fmt(done)+' из '+fmt(total)+' · '+statuses.test+' '+fmt(counts.test)+' · '+statuses.draft+' '+fmt(counts.draft)
+  const segment=(status,count)=>count?'<span class="'+status+'" data-count="'+count+'"></span>':''
+  return '<span class="progressBar" role="img" aria-label="'+esc(label)+' · '+summary+'" title="'+summary+'">'+
+    segment('approved',done)+segment('test',counts.test)+segment('draft',counts.draft)+
+    segment('remaining',total-done-counts.test-counts.draft)+'</span>'
+}
+function sizeProgressBars(container){
+  for(const segment of container.querySelectorAll('.progressBar > span'))
+    segment.style.flexGrow=segment.dataset.count
+}
 function renderProgress(){
-  const {counts,done,total}=translationProgress(rows)
+  const progress=translationProgress(rows)
+  const {counts,done,total}=progress
   $('completed').textContent=fmt(done)+' из '+fmt(total)
   $('percent').textContent=percentFormat.format(total?done/total:0)
-  $('completion').max=total||1
-  $('completion').value=done
+  $('completion').innerHTML=progressBar(progress,'По всему словарю')
+  sizeProgressBars($('completion'))
   for(const button of $('totals').children){
     const status=button.dataset.status
     button.hidden=status==='stale'&&!counts.stale&&filters.status!==status
@@ -188,12 +199,13 @@ function showCategoryProgress(){
   if(saving)return
   const groups=categoryProgress(rows,taxonomy)
   const columns=Object.entries(statuses).filter(([key])=>key!=='stale'||groups.some(g=>g.counts.stale))
-  function progressRow({category,subcategory,counts,done,total,children}){
+  function progressRow(group){
+    const {category,subcategory,counts,done,total,children}=group
     const name=esc(subcategory||category)
-    const path=esc([category,subcategory].filter(Boolean).join(' / '))
+    const path=[category,subcategory].filter(Boolean).join(' / ')
     const toggle=children?.length?
       '<button type="button" class="expand" aria-label="Подкатегории · '+name+'" aria-expanded="false">'+icon('right')+'</button>':''
-    const link=(label,status='',title=path)=>'<button type="button" data-status="'+status+'" aria-label="Показать строки · '+title+'">'+label+'</button>'
+    const link=(label,status='',title=path)=>'<button type="button" data-status="'+status+'" aria-label="Показать строки · '+esc(title)+'">'+label+'</button>'
     const cells=columns.map(([key,label])=>{
       const value=fmt(counts[key])
       return '<td class="'+key+'"><span class="statLabel">'+label+'</span>'+
@@ -202,15 +214,16 @@ function showCategoryProgress(){
     return '<tr data-category="'+esc(category)+'" data-subcategory="'+esc(subcategory)+'"'+(subcategory?' hidden':'')+'>'+
       '<th scope="row">'+toggle+(total?link(name):name)+'</th>'+
       '<td class="ready"><div>'+fmt(done)+' из '+fmt(total)+'<strong>'+(total?percentFormat.format(done/total):'—')+'</strong></div>'+
-      '<progress aria-label="Готово · '+path+'" max="'+(total||1)+'" value="'+done+'"></progress></td>'+cells+'</tr>'
+      progressBar(group,path)+'</td>'+cells+'</tr>'
   }
   modal('Прогресс по категориям',
     '<p>По всему словарю. В «Готово» входят утверждённые строки с правками и без них. Одна строка может входить в несколько категорий.</p>'+
     '<div id="categoryProgress"><table aria-label="Готовность перевода по категориям">'+
-    '<thead><tr><th scope="col">Категория</th><th scope="col">Готово</th>'+
+    '<thead><tr><th scope="col">Категория</th><th scope="col"><span class="dot approved"></span> Готово</th>'+
     columns.map(([key,label])=>'<th scope="col" class="'+key+'"><span class="dot"></span> '+label+'</th>').join('')+
     '</tr></thead>'+groups.map(g=>'<tbody>'+progressRow(g)+g.children.map(progressRow).join('')+'</tbody>').join('')+
     '</table></div><p>Стрелка раскрывает подкатегории. Нажми название или число под статусом, чтобы открыть строки. Прежний поиск и фильтры сбросятся.</p>')
+  sizeProgressBars($('categoryProgress'))
   $('categoryProgress').onclick=e=>{
     const button=e.target.closest('button')
     if(!button)return
@@ -554,7 +567,7 @@ function validate(){
   const approving=status.value==='unchanged'
   const valid=checkOrder(text,custom)
   preview(text,original)
-  const flags=issues(current.en,text,original?current.notes:undefined)
+  const flags=translationIssues(data,current.id,text,original?current.notes:undefined)
   const changed=dirty(), pending=changed||current.stale
   $('gameTest').hidden=translationQueue(current)!=='test'
   $('approveTest').disabled=saving||pending
