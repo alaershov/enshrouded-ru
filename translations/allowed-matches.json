@@ -163,5 +163,82 @@
       "<b>shroud imbued</b>: this weapon has been enshrouded and deals heavy shroud damage. it can only be found inside shroud lairs."
     ],
     "ru": "<b>сила пелены:</b> оружие пропитано силой пелены и наносит большой урон от пелены. подобные предметы встречаются только в логовищах пелены."
+  },
+  {
+    "ids": [
+      594842992,
+      2717445902
+    ],
+    "en": [
+      "all cutting damage",
+      "all cut damage"
+    ],
+    "ru": "весь рубящий урон"
+  },
+  {
+    "ids": [
+      1370524748,
+      3181482806
+    ],
+    "en": [
+      "shock",
+      "lightning"
+    ],
+    "ru": "молния"
+  },
+  {
+    "ids": [
+      1370524748,
+      3809357837
+    ],
+    "en": [
+      "shock",
+      "lightning"
+    ],
+    "ru": "молния"
+  },
+  {
+    "ids": [
+      1370524748,
+      4291102909
+    ],
+    "en": [
+      "shock",
+      "lightning"
+    ],
+    "ru": "молния"
+  },
+  {
+    "ids": [
+      1138216256,
+      2573850299
+    ],
+    "en": [
+      "magic fire damage",
+      "fire magic damage"
+    ],
+    "ru": "магический урон от огня"
+  },
+  {
+    "ids": [
+      1493609710,
+      2916325398
+    ],
+    "en": [
+      "fell enemies",
+      "fell"
+    ],
+    "ru": "павшие"
+  },
+  {
+    "ids": [
+      1493609710,
+      3161277957
+    ],
+    "en": [
+      "fell enemies",
+      "fell"
+    ],
+    "ru": "павшие"
   }
 ]

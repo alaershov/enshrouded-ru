@@ -3290,5 +3290,1117 @@
     "translation": "Дракон могуч, но всё же уязвим. Чтобы сбить его с неба, парируйте летящие в вас снаряды или используйте оглушающие стрелы.",
     "category": "auto",
     "status": "test"
+  },
+  {
+    "id": 72796386,
+    "source": "Cutting Damage per Second",
+    "original": "Режущий урон в секунду",
+    "translation": "Рубящий урон в секунду",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 594842992,
+    "source": "All Cutting Damage",
+    "original": "Весь режущий урон",
+    "translation": "Весь рубящий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 822614567,
+    "source": "Cutting Damage ",
+    "original": "Режущий урон ",
+    "translation": "Рубящий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1063450392,
+    "source": "Additional Cutting Weapon Damage",
+    "original": "Дополнительный режущий урон оружия",
+    "translation": "Дополнительный рубящий урон оружия",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1704201355,
+    "source": "Cutting Resistance",
+    "original": "Сопротивление режущему урону",
+    "translation": "Сопротивление рубящему урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2717445902,
+    "source": "All Cut Damage",
+    "original": "Весь режущий урон",
+    "translation": "Весь рубящий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3085937288,
+    "source": "Cutting Armor",
+    "original": "Броня: режущий урон",
+    "translation": "Броня: рубящий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3444514355,
+    "source": "Cutting arrow boost",
+    "original": "Усиление режущего урона стрел",
+    "translation": "Усиление рубящего урона стрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 783911534,
+    "source": "Projectile Piercing Damage ",
+    "original": "Пронзающий урон снарядов ",
+    "translation": "Колющий урон снарядов",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1072444774,
+    "source": "Piercing arrow boost",
+    "original": "Усиление пронзающего урона стрел",
+    "translation": "Усиление колющего урона стрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1570798904,
+    "source": "Increases Piercing Damage ",
+    "original": "Увеличение пронзающего урона ",
+    "translation": "Увеличение колющего урона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2796709856,
+    "source": "Piercing Damage ",
+    "original": "Пронзающий урон ",
+    "translation": "Колющий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3445083817,
+    "source": "Piercing Resistance ",
+    "original": "Сопротивление пронзающему урону ",
+    "translation": "Сопротивление колющему урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3467601026,
+    "source": "Piercing Armor",
+    "original": "Броня: пронзающий урон",
+    "translation": "Броня: колющий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3714254923,
+    "source": "All Pierce Damage",
+    "original": "Весь пронзающий урон",
+    "translation": "Весь колющий урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 675655908,
+    "source": "All melee <b>Cutting</b> damage is increased by <b>20%</b>. ",
+    "original": "<b>Режущий</b> урон, наносимый в ближнем бою, увеличивается на <b>20%</b>. ",
+    "translation": "Увеличивает весь <b>рубящий</b> урон в ближнем бою на <b>20 %</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1825557606,
+    "source": "Melee <b>Cutting</b> damage is increased by <b>%k</b>.",
+    "original": "<b>Режущий</b> урон в ближнем бою увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает <b>рубящий</b> урон в ближнем бою на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1863810094,
+    "source": "Ranged <b>Piercing</b> damage is increased by <b>%k</b>.",
+    "original": "<b>Пронзающий</b> урон в дальнем бою увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает <b>колющий</b> урон в дальнем бою на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3370155513,
+    "source": "Melee <b>Piercing</b> damage is increased by <b>%k</b>.",
+    "original": "<b>Пронзающий</b> урон в ближнем бою увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает <b>колющий</b> урон в ближнем бою на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4018241937,
+    "source": "All melee <b>Piercing</b> damage is increased by <b>20%</b>. ",
+    "original": "<b>Пронзающий</b> урон, наносимый в ближнем бою, увеличивается на <b>20%</b>. ",
+    "translation": "Увеличивает весь <b>колющий</b> урон в ближнем бою на <b>20 %</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 742045324,
+    "source": "Increases Cutting Damage ",
+    "original": "Увеличение режущего урона ",
+    "translation": "Увеличивает рубящий урон.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1281100830,
+    "source": "Increases Piercing Damage ",
+    "original": "Увеличение пронзающего урона ",
+    "translation": "Увеличивает колющий урон.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3654061080,
+    "source": "Cutting",
+    "original": "Режущий урон",
+    "translation": "Рубящий",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2236071623,
+    "source": "Piercing",
+    "original": "Пронзающий урон",
+    "translation": "Колющий",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3649162556,
+    "source": "+ Cutting",
+    "original": "+ режущий урон",
+    "translation": "+ от рубящего урона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2501638927,
+    "source": "+ Piercing",
+    "original": "+ пронзающий урон",
+    "translation": "+ от колющего урона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 702176018,
+    "source": "Increases Cutting Armor points",
+    "original": "Увеличение показателя брони (режущий урон)",
+    "translation": "Повышает показатель брони от рубящего урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2511714442,
+    "source": "Increases Piercing Armor points",
+    "original": "Увеличение показателя брони (пронзающий урон)",
+    "translation": "Повышает показатель брони от колющего урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 887806327,
+    "source": "Increased Pierce Armor ",
+    "original": "Увеличение защиты от пронзающего урона ",
+    "translation": "Бонус к броне от колющего урона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2459538714,
+    "source": "Bonus protection against cutting physical damage, in addition to the general physical resistance.",
+    "original": "Дополнительная защита от режущего физического урона, суммирующаяся с общим сопротивлением физическому урону.",
+    "translation": "Дополнительная защита от рубящего урона сверх общего сопротивления физическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1688529671,
+    "source": "Bonus protection against piercing physical damage, in addition to the general physical resistance.",
+    "original": "Дополнительная защита от пронзающего физического урона, суммирующаяся с общим сопротивлением физическому урону.",
+    "translation": "Дополнительная защита от колющего урона сверх общего сопротивления физическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 674704535,
+    "source": "After performing an evade action, the next hit deals %k additional cutting damage and replenishes \n%k stamina on the next hit.",
+    "original": "Атака после уклонения позволит дополнительно нанести %k ед. режущего урона и восполнить %k ед. выносливости.",
+    "translation": "Первая успешная атака после уклонения наносит дополнительно %k рубящего урона\nи восстанавливает %k выносливости.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2991045388,
+    "source": "Trigger a special area attack during a jump or double jump with <b>%k</b>. This will attack all enemies within 15 meters for 5 cutting damage per intelligence.\nCost: 10 mana per intelligence",
+    "original": "Атака по области, выполняемая при прыжке / двойном прыжке (кнопка <b>%k</b>). Враги в радиусе 15 метров получат по 5 единиц режущего урона за каждое очко интеллекта.\nЗатраты: 10 очков маны за каждое очко интеллекта",
+    "translation": "Во время прыжка или двойного прыжка нажмите <b>%k</b>, чтобы провести особую атаку по области. Она наносит всем врагам в радиусе 15 м по 5 рубящего урона за каждое очко интеллекта.\nЗатраты — 10 маны за каждое очко интеллекта",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4125388474,
+    "source": "Your attacks deal bonus <b>Cutting</b> damage ",
+    "original": "Атаки дополнительно наносят <b>режущий</b> урон. ",
+    "translation": "Атаки наносят дополнительный <b>рубящий</b> урон.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4158377370,
+    "source": "Piercing attacks deal more damage to you.",
+    "original": "Сопротивление пронзающему урону снижено.",
+    "translation": "Получаемый колющий урон увеличивается.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 106314166,
+    "source": "Blunt",
+    "original": "Дробящий урон",
+    "translation": "Дробящий",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1171220188,
+    "source": "Fire",
+    "original": "Урон от огня",
+    "translation": "Огонь",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2877410439,
+    "source": "Ice",
+    "original": "Урон ото льда",
+    "translation": "Лёд",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1370524748,
+    "source": "Shock",
+    "original": "Электрический урон",
+    "translation": "Молния",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 70681904,
+    "source": "Ice Armor",
+    "original": "Броня: урон от холода",
+    "translation": "Броня: урон ото льда",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1012042169,
+    "source": "Shock Armor",
+    "original": "Броня: урон от электричества",
+    "translation": "Броня: урон от молнии",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2297486815,
+    "source": "Shroud Armor",
+    "original": "Броня: Пелена",
+    "translation": "Броня: урон от Пелены",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1578708576,
+    "source": "+ Blunt",
+    "original": "+ дробящий урон",
+    "translation": "+ от дробящего урона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 620463763,
+    "source": "+ Fire",
+    "original": "+ огненный урон",
+    "translation": "+ от огня",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1336162498,
+    "source": "+ Ice",
+    "original": "+ урон ото льда",
+    "translation": "+ ото льда",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1091559223,
+    "source": "+ Shock",
+    "original": "+ электрический урон",
+    "translation": "+ от молнии",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 124321232,
+    "source": "+ Shroud",
+    "original": "+ урон Пелены",
+    "translation": "+ от урона Пелены",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1629594761,
+    "source": "When you would suffer poison damage you will heal the amount instead.",
+    "original": "Получая ядовитый урон, вы в равном объеме восполняете запас здоровья.",
+    "translation": "Вместо того чтобы наносить урон, яд восстанавливает столько же здоровья.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2062051336,
+    "source": "You will deal 50% more poison damage.",
+    "original": "Наносимый ядовитый урон увеличивается на 50%.",
+    "translation": "Увеличивает урон от яда на 50 %.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3279488444,
+    "source": "Poison arrow boost",
+    "original": "Усиление ядовитого урона стрел",
+    "translation": "Усиление урона от яда для стрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2573850299,
+    "source": "Fire Magic Damage",
+    "original": "Урон от магии огня",
+    "translation": "Магический урон от огня",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3983681487,
+    "source": "Magic Fire Damage while Enshrouded",
+    "original": "Урон от магии огня в Пелене",
+    "translation": "Магический урон от огня в Пелене",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1837349923,
+    "source": "ARMOR\nEach \"Physical Armor\" point reduces damage for all physical damage types by 1.\n\nRESISTANCE\nEach \"Physical Resistance\" percentage further reduces all physical damage.",
+    "original": "БРОНЯ\nЗа каждое очко физической брони получаемый из любых источников физический урон уменьшается на 1.\n\nСОПРОТИВЛЕНИЕ\nЗа каждое очко физического сопротивления весь получаемый физический урон уменьшается дополнительно.",
+    "translation": "БРОНЯ\nКаждое очко физической брони снижает физический урон любого типа на 1.\n\nСОПРОТИВЛЕНИЕ\nСопротивление физическому урону дополнительно снижает весь физический урон на указанный процент.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2460240884,
+    "source": "ARMOR\nEach \"Magical Armor\" point reduces damage for all magical damage types by 1.\n\nRESISTANCE\nEach \"Magical Resistance\" percentage further reduces all magical damage.",
+    "original": "БРОНЯ\nЗа каждое очко магической брони получаемый из любых источников магический урон уменьшается на 1.\n\nСОПРОТИВЛЕНИЕ\nЗа каждое очко магического сопротивления весь получаемый магический урон уменьшается дополнительно.",
+    "translation": "БРОНЯ\nКаждое очко магической брони снижает магический урон любого типа на 1.\n\nСОПРОТИВЛЕНИЕ\nСопротивление магическому урону дополнительно снижает весь магический урон на указанный процент.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2560145196,
+    "source": "You emit a protective aura that increases Physical and Magical Resistances by <b>%k</b> for you and all allies within <b>%k</b> meters. ",
+    "original": "Защитная аура, на <b>%k</b> увеличивающая показатели физического и магического сопротивлений героя и всех союзников в радиусе <b>%k</b> м.",
+    "translation": "Защитная аура повышает сопротивление физическому и магическому урону на <b>%k</b>. Действует на владельца навыка и всех союзников в радиусе <b>%k</b> м.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 133140698,
+    "source": "Sprays a lingering, poisonous acid in a cone in front of the caster. \nIt also breaks the armor of enemies, applying a <b>debuff</b> which lets them take <b>25%</b> increased physical damage for a short duration. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Разбрызгивает ядовитую кислоту в секторе перед героем.\nКислота разрушает броню врагов и накладывает на них <b>негативный эффект</b>, ненадолго увеличивающий получаемый ими физический урон на <b>25%</b>.\n\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Разбрызгивает ядовитую кислоту в секторе перед героем.\nКислота разрушает броню врагов и накладывает на них <b>негативный эффект</b>, ненадолго увеличивающий получаемый ими физический урон на <b>25%</b>.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 536207660,
+    "source": "Summons a totem that launches fiery projectiles at enemies and explodes when it expires. \nMaximum amount of summoned totems is 1 by default which can be increased via skills.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призывает тотем, выпускающий огненные снаряды и взрывающийся по истечении времени действия.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Призывает тотем, выпускающий огненные снаряды и взрывающийся по истечении времени действия.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 626129028,
+    "source": "Summons a swarm of bugs that fights by your side.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Позволяет призвать рой насекомых для поддержки в бою.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Позволяет призвать рой насекомых для поддержки в бою.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 694985453,
+    "source": "Summons a Hollow Wretch ally that attacks enemies. \nMaximum amount of summoned Hollow allies is 1 by default which can be increased via skills.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призыв союзника — умертвия-скелета, атакующего врагов.\nПо умолчанию создается 1 союзник-умертвие, но количество можно увеличить за счет навыков.\n\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Призыв союзника — умертвия-скелета, атакующего врагов.\nПо умолчанию создается 1 союзник-умертвие, но количество можно увеличить за счет навыков.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 804826439,
+    "source": "Releases a ball of fire that delivers an explosive surprise.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Выпускает огненный шар, который взорвется при попадании в цель.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Выпускает огненный шар, который взорвется при попадании в цель.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 805545764,
+    "source": "Call shivering icicles down on your foes.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Обрушьте на врагов ледяной дождь.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Обрушьте на врагов ледяной дождь.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1003377560,
+    "source": "Conjures a freezing storm that continuously deals damage to all enemies inside the area and applies a slow debuff to them.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Ледяная буря, постепенно наносящая попавшим в нее врагам урон и замедляющая их.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Ледяная буря, постепенно наносящая попавшим в нее врагам урон и замедляющая их.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1643332309,
+    "source": "Ignites a fireball projectile that erupts upon impact and deals damage in an area. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Огненный шар, который при попадании взрывается и наносит урон в небольшой области.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Огненный шар, который при попадании взрывается и наносит урон в небольшой области.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1664427119,
+    "source": "A Trap Fireball which can be used as spell ammunition.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Ловушка с огненным шаром.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Ловушка с огненным шаром.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1756007691,
+    "source": "Ignites a fire bolt projectile that deals damage to a single target.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Огненная стрела, наносящая урон одиночной цели.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Огненная стрела, наносящая урон одиночной цели.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2300621469,
+    "source": "A true blessing in the heat of battle.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Настоящее спасение в пылу битвы.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Настоящее спасение в пылу битвы.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2330328799,
+    "source": "Summons a totem that launches shock projectiles at enemies that also deal <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \nMaximum amount of summoned totems is 1 by default which can be increased via skills.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призывает тотем, выпускающий электроснаряды. Их попадания вызывают у целей <b>потерю выносливости</b>, что приводит к заполнению <i>шкалы оглушения</i>.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Призывает тотем, выпускающий электроснаряды. Их попадания вызывают у целей <b>потерю выносливости</b>, что приводит к заполнению <i>шкалы оглушения</i>.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2536316034,
+    "source": "Summons a totem that launches icy projectiles at enemies, applying a slow debuff to them. \nMaximum amount of summoned totems is 1 by default which can be increased via skills.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призывает тотем, выпускающий ледяные снаряды, которые замедляют цели.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Призывает тотем, выпускающий ледяные снаряды, которые замедляют цели.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2553702727,
+    "source": "Conjures a slow-moving ball of lightning that travels unhindered through enemies and some obstacles.\nIt continuously releases lightning strikes to nearby enemies that also deal <b>Stamina Damage</b>, which fills the enemy's <i>Stun Bar</i>. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Медленно движущаяся электрическая сфера, поражающая молнией врагов и некоторые преграды.\nЗадетые цели <b>теряют выносливость</b>, что приводит к заполнению <i>шкалы оглушения</i>. \n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Медленно движущаяся электрическая сфера, поражающая молнией врагов и некоторые преграды.\nЗадетые цели <b>теряют выносливость</b>, что приводит к заполнению <i>шкалы оглушения</i>. \n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2555475374,
+    "source": "Ignites an area with flames that continuously damage enemies within.\nIt also applies a burn debuff to them.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Огненная область, наносящая продолжительный урон попавшим в нее врагам.\nНа цели также будет наложен эффект «Горение».\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Огненная область, наносящая продолжительный урон попавшим в нее врагам.\nНа цели также будет наложен эффект «Горение».\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2587951992,
+    "source": "Conjures a magical shield that blocks and absorbs incoming projectiles until its health is depleted.\nYou and your allies also gain 25% increased Physical Resistance within the barrier. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Магический щит, блокирующий вражеские снаряды до тех пор, пока не иссякнет его запас прочности.\nПоказатель физического сопротивления героя и союзников за преградой увеличивается на 25%.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Создаёт магический щит, который блокирует и поглощает летящие в него снаряды, пока не иссякнет его запас прочности.\nВнутри преграды сопротивление физическому урону у заклинателя и его союзников повышается на 25 %.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2628100334,
+    "source": "Releases a lightning strike at an enemy that can arc to multiple other nearby targets.\nIt also deals <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Удар молнии, заряды которой заодно поразят несколько целей поблизости.\nПоражение молнией вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. \n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Удар молнии, заряды которой заодно поразят несколько целей поблизости.\nПоражение молнией вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. \n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2993616948,
+    "source": "Grows entangling roots in an area that apply a debuff to enemies which prevents them from moving for a short duration.\nRooted enemies are still able to perform attacks and bigger ones are slowed instead of rooted. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "В отдельной области прорастают корни. Попавшие в нее враги временно лишаются возможности передвигаться.\nВсе цели под влиянием этого эффекта могут атаковать оппонентов. Крупные цели просто замедляются.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "В отдельной области прорастают корни. Попавшие в нее враги временно лишаются возможности передвигаться.\nВсе цели под влиянием этого эффекта могут атаковать оппонентов. Крупные цели просто замедляются.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3297644670,
+    "source": "Releases a mending ray that automatically seeks nearby allies.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Целительный луч, автоматически направляющиеся к союзникам поблизости.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Целительный луч, автоматически направляющиеся к союзникам поблизости.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3403570810,
+    "source": "Conjures a charged wisp that trails you for a short duration. \nIt hurls shock projectiles at enemies that also deal <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Светлячок, временно следующий за героем.\nЭтот спутник посылает во врагов электрозаряды, вызывающие <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Светлячок, временно следующий за героем.\nЭтот спутник посылает во врагов электрозаряды, вызывающие <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3517621637,
+    "source": "Conjures an icy projectile that deals damage to a single target and applies a slow debuff to it.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Ледяной заряд, наносящий цели урон и замедляющий ее.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Ледяной заряд, наносящий цели урон и замедляющий ее.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3691749560,
+    "source": "Conjures an icy projectile that deals damage in an area and applies a slow debuff.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Ледяной заряд, наносящий урон по области и накладывающий замедление.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Ледяной заряд, наносящий урон по области и накладывающий замедление.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3755093533,
+    "source": "\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3890354434,
+    "source": "Ignites a flash of light, bright enough to push back enemies around the caster.\nIt also deals <b>Stamina Damage</b> based on your Intelligence attribute to Shroud infested enemies which fills their <i>Stun Bar</i>.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Яркая вспышка света, отбрасывающая врагов в разные стороны.\nУ окутанных целей она также вызовет <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. Объем потери зависит от показателя интеллекта героя.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Яркая вспышка света, отбрасывающая врагов в разные стороны.\nУ окутанных целей она также вызовет <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. Объем потери зависит от показателя интеллекта героя.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4110846711,
+    "source": "Calls down a disastrous Shroud Meteor on up to five foes.\n\n<b>Shroud Spell</b>: This spell results in a debuff that reduces your Time in the Shroud.\n\n<b>Spell Charges:</b>\nDepletes one charge per use. Equip the spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "На врагов (макс. 5) обрушивается метеор Пелены.\n\n<b>Заклинание Пелены</b>: накладывается негативный эффект, уменьшающий сопротивления Пелене.\n\n<b>Заряды заклинаний:</b>\nНа произнесение расходуется 1 заряд. Выберите <b>посох</b> и заклинание, а затем произнесите заклинание, расходуя <b>ману</b>.",
+    "translation": "Обрушивает на врагов град метеоров Пелены. Поражает до пяти целей.\n\n<b>Заклинание Пелены:</b> накладывает на заклинателя негативный эффект, сокращающий время пребывания в Пелене.\n\n<b>Заряды заклинаний:</b>\nЭкипируйте <b>посох</b> и выберите заклинание. Сотворение заклинания расходует один заряд и <b>ману</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2716443311,
+    "source": "Releases an aimed ray of disastrous Shroud that continuously deals damage to enemies within. \n\n<b>Shroud Spell</b>: This spell results in a debuff that reduces your Time in the Shroud.\n\n<b>Channel Spell:</b>\nEquip the spell and use <b>Mana</b> to cast it with a <b>Staff</b>. Hold the input to channel it <b>over time</b>.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Гибельный луч Пелены, обрушивающийся на врагов и наносящий им временный урон.\n\n<b>Заклинание Пелены</b>: накладывается негативный эффект, уменьшающий сопротивления Пелене.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Гибельный луч Пелены, обрушивающийся на врагов и наносящий им временный урон.\n\n<b>Заклинание Пелены:</b> накладывает на заклинателя негативный эффект, сокращающий время пребывания в Пелене.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2877887841,
+    "source": "Calls down a disastrous Shroud Meteor on up to five foes.\n\n<b>Shroud Spell</b>: This spell results in a debuff that reduces your Time in the Shroud.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "На врагов (макс. 5) обрушивается метеор Пелены.\n\n<b>Заклинание Пелены</b>: накладывается негативный эффект, уменьшающий сопротивления Пелене.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Обрушивает на врагов град метеоров Пелены. Поражает до пяти целей.\n\n<b>Заклинание Пелены:</b> накладывает на заклинателя негативный эффект, сокращающий время пребывания в Пелене.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3479077966,
+    "source": "This scroll is enchanted with the power of the Shroud Meteor. \nIt calls down a disastrous Shroud Meteor on up to five foes. \n\n<b>Shroud Spell</b>: This spell results in a debuff that reduces your Time in the Shroud.",
+    "original": "Зачарованный силой Пелены свиток.\nОн позволяет обрушить метеорит на врагов (макс. 5).\n\n<b>Заклинание Пелены</b>: накладывается негативный эффект, уменьшающий сопротивление Пелене.",
+    "translation": "В свитке заключена сила заклинания «Метеор Пелены».\nОбрушивает на врагов град метеоров. Поражает до пяти целей.\n\n<b>Заклинание Пелены:</b> накладывает на заклинателя негативный эффект, сокращающий время пребывания в Пелене.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4199926268,
+    "source": "Releases an aimed ray of disastrous Shroud that continuously deals damage to enemies within. \n\n<b>Shroud Spell</b>: This spell results in a debuff that reduces your Time in the Shroud.\n\n<b>Channel Spell:</b>\nEquip the spell and use <b>Mana</b> to cast it with a <b>Staff</b>. Hold the input to channel it <b>over time</b>.",
+    "original": "Гибельный луч Пелены, обрушивающийся на врагов и наносящий им временный урон.\n\n<b>Заклинание Пелены</b>: накладывается негативный эффект, уменьшающий сопротивления Пелене.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.",
+    "translation": "Гибельный луч Пелены, обрушивающийся на врагов и наносящий им временный урон.\n\n<b>Заклинание Пелены:</b> накладывает на заклинателя негативный эффект, сокращающий время пребывания в Пелене.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 294516678,
+    "source": "Ignites an area with flames that continuously damage enemies within.\nIt also applies a burn debuff to them.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Огненная область, наносящая продолжительный урон попавшим в нее врагам.\nНа цели также будет наложен эффект «Горение».\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Огненная область, наносящая продолжительный урон попавшим в нее врагам.\nНа цели также будет наложен эффект «Горение».\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 311879190,
+    "source": "Releases continuous healing projectiles that automatically seek you and your allies.\n\n<b>Channel Spell:</b>\nEquip the spell and use <b>Mana</b> to cast it with a <b>Staff</b>. Hold the input to channel it <b>over time</b>.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Целительные заряды, автоматически направляющиеся к герою или союзникам.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Целительные заряды, автоматически направляющиеся к герою или союзникам.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 318972407,
+    "source": "Grows entangling roots in an area that apply a debuff to enemies which prevents them from moving for a short duration.\nRooted enemies are still able to perform attacks and bigger ones are slowed instead of rooted. \n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "В отдельной области прорастают корни. Попавшие в нее враги временно лишаются возможности передвигаться.\nВсе цели под влиянием этого эффекта могут атаковать оппонентов. Крупные цели просто замедляются.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "В отдельной области прорастают корни. Попавшие в нее враги временно лишаются возможности передвигаться.\nВсе цели под влиянием этого эффекта могут атаковать оппонентов. Крупные цели просто замедляются.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 492268394,
+    "source": "Summons a totem that launches icy projectiles at enemies, applying a slow debuff to them. \nMaximum amount of summoned totems is 1 by default which can be increased via skills.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призывает тотем, выпускающий ледяные снаряды, которые замедляют цели.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Призывает тотем, выпускающий ледяные снаряды, которые замедляют цели.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 631366082,
+    "source": "Releases an aimed mending ray that continuously heals allies within.\n\n<b>Channel Spell:</b>\nEquip the spell and use <b>Mana</b> to cast it with a <b>Staff</b>. Hold the input to channel it <b>over time</b>.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Направленный целительный луч, постепенно восполняющий запас здоровья союзников.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Направленный целительный луч, постепенно восполняющий запас здоровья союзников.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 664454738,
+    "source": "Summons a totem that launches fiery projectiles at enemies and explodes when it expires. \nMaximum amount of summoned totems is 1 by default which can be increased via skills.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призывает тотем, выпускающий огненные снаряды и взрывающийся по истечении времени действия.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Призывает тотем, выпускающий огненные снаряды и взрывающийся по истечении времени действия.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 722355313,
+    "source": "Conjures a charged wisp that trails you for a short duration. \nIt hurls shock projectiles at enemies that also deal <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Светлячок, временно следующий за героем.\nЭтот спутник посылает во врагов электрозаряды, вызывающие <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Светлячок, временно следующий за героем.\nЭтот спутник посылает во врагов электрозаряды, вызывающие <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 740668195,
+    "source": "Conjures a slow moving ball of lightning that travels unhindered through enemies and some obstacles.\nIt continuously releases lightning strikes to nearby enemies that also deal <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Медленно движущаяся электрическая сфера, поражающая молнией врагов и некоторые преграды.\nЗадетые цели <b>теряют выносливость</b>, что приводит к заполнению <i>шкалы оглушения</i>. \n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Медленно движущаяся электрическая сфера, поражающая молнией врагов и некоторые преграды.\nЗадетые цели <b>теряют выносливость</b>, что приводит к заполнению <i>шкалы оглушения</i>. \n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 745732325,
+    "source": "Releases a lightning strike at an enemy that can arc to multiple other nearby targets.\nIt also deals <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Удар молнии, заряды которой заодно поразят несколько целей поблизости.\nПоражение молнией вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. \n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Удар молнии, заряды которой заодно поразят несколько целей поблизости.\nПоражение молнией вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. \n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1390402688,
+    "source": "Ignites a fireball projectile that erupts upon impact and deals damage in an area.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Огненный шар, который при попадании взрывается и наносит урон в небольшой области.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Огненный шар, который при попадании взрывается и наносит урон в небольшой области.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1607563180,
+    "source": "Releases a mending ray that automatically seeks nearby allies.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Целительный луч, автоматически направляющиеся к союзникам поблизости.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Целительный луч, автоматически направляющиеся к союзникам поблизости.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2140311062,
+    "source": "Conjures a freezing storm that continuously deals damage to all enemies inside the area and applies a slow debuff to them.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Ледяная буря, постепенно наносящая попавшим в нее врагам урон и замедляющая их.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Ледяная буря, постепенно наносящая попавшим в нее врагам урон и замедляющая их.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2248449533,
+    "source": "Summons a Hollow Wretch ally that attacks enemies. \nMaximum amount of summoned Hollow allies is 1 by default which can be increased via skills.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призыв союзника — умертвия-скелета, атакующего врагов.\nПо умолчанию создается 1 союзник-умертвие, но количество можно увеличить за счет навыков.\n\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Призыв союзника — умертвия-скелета, атакующего врагов.\nПо умолчанию создается 1 союзник-умертвие, но количество можно увеличить за счет навыков.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2622614543,
+    "source": "Conjures an icy projectile that deals damage in an area and applies a slow debuff.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Ледяной заряд, наносящий урон по области и накладывающий замедление.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Ледяной заряд, наносящий урон по области и накладывающий замедление.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2665740659,
+    "source": "Summons a totem that launches shock projectiles at enemies that also deal <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>. \nMaximum amount of summoned totems is 1 by default which can be increased via skills.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Призывает тотем, выпускающий электроснаряды. Их попадания вызывают у целей <b>потерю выносливости</b>, что приводит к заполнению <i>шкалы оглушения</i>.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Призывает тотем, выпускающий электроснаряды. Их попадания вызывают у целей <b>потерю выносливости</b>, что приводит к заполнению <i>шкалы оглушения</i>.\nПо умолчанию создается 1 тотем, но количество можно увеличить за счет навыков.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2719735988,
+    "source": "Conjures a magical shield that blocks and absorbs incoming projectiles until its health is depleted.\nYou and your allies also gain 25% increased Physical Resistance within the barrier. \n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Магический щит, блокирующий вражеские снаряды до тех пор, пока не иссякнет его запас прочности.\nПоказатель физического сопротивления героя и союзников за преградой увеличивается на 25%.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Создаёт магический щит, который блокирует и поглощает летящие в него снаряды, пока не иссякнет его запас прочности.\nВнутри преграды сопротивление физическому урону у заклинателя и его союзников повышается на 25 %.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3215055135,
+    "source": "Ignites a flash of light, bright enough to push back enemies around the caster.\nIt also deals <b>Stamina Damage</b> based on your Intelligence attribute to Shroud infested enemies which fills their <i>Stun Bar</i>.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Яркая вспышка света, отбрасывающая врагов в разные стороны.\nУ окутанных целей она также вызовет <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. Объем потери зависит от показателя интеллекта героя.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Яркая вспышка света, отбрасывающая врагов в разные стороны.\nУ окутанных целей она также вызовет <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>. Объем потери зависит от показателя интеллекта героя.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3314604651,
+    "source": "\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3356682722,
+    "source": "Conjures a flurry homing bone projectiles that hunt down enemies with crushing force.\n\n<b>Channel Spell:</b>\nEquip the spell and use <b>Mana</b> to cast it with a <b>Staff</b>. Hold the input to channel it <b>over time</b>.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Самонаводящиеся костяные снаряды, поражающие цели с невероятной силой.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Самонаводящиеся костяные снаряды, поражающие цели с невероятной силой.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3364185860,
+    "source": "Sprays a lingering, poisonous acid in a cone in front of the caster. \nIt also breaks the armor of enemies, applying a <b>debuff</b> which lets them take <b>25%</b> increased physical damage for a short duration. \n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Разбрызгивает ядовитую кислоту в секторе перед героем.\nКислота разрушает броню врагов и накладывает на них <b>негативный эффект</b>, ненадолго увеличивающий получаемый ими физический урон на <b>25%</b>.\n\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Разбрызгивает ядовитую кислоту в секторе перед героем.\nКислота разрушает броню врагов и накладывает на них <b>негативный эффект</b>, ненадолго увеличивающий получаемый ими физический урон на <b>25%</b>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4187007183,
+    "source": "Releases continuous lightning strikes that can arc to multiple other close targets.\nIt also deals <b>Stamina Damage</b> which fills the enemy's <i>Stun Bar</i>.\n\n<b>Channel Spell:</b>\nEquip the spell and use <b>Mana</b> to cast it with a <b>Staff</b>. Hold the input to channel it <b>over time</b>.\n\n<b>Eternal Spell:</b> \nDoes <b>not deplete Spell Charges</b> per use. Equip the Eternal Spell and use <b>Mana</b> to cast it with a <b>Staff.</b>",
+    "original": "Последовательные удары молнии, заряды которой заодно поразят несколько целей поблизости.\nПоражение молнией вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\n<b>Не требует</b> зарядов. Выберите вечное заклинание и произнесите его с помощью <b>посоха</b>, расходуя запас <b>маны</b>.",
+    "translation": "Последовательные удары молнии, заряды которой заодно поразят несколько целей поблизости.\nПоражение молнией вызовет у врага <b>потерю выносливости</b>, что приведет к заполнению <i>шкалы оглушения</i>.\n\n<b>Заклинание потока:</b>\nВыберите заклинание и произнесите его с помощью <b>посоха</b>, расходуя <b>ману</b>. Удерживайте кнопку, чтобы поддерживать заклинание в течение <b>определенного времени</b>.\n\n<b>Вечное заклинание:</b>\nЭкипируйте <b>посох</b> и выберите вечное заклинание. Сотворение заклинания расходует <b>ману</b>, но <b>не требует зарядов</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1879102163,
+    "source": "Bonus protection against Shroud type magic, in addition to the general magic resistance.",
+    "original": "Дополнительная защита от туманных магических атак, суммирующаяся с общим сопротивлением магии.",
+    "translation": "Дополнительная защита от урона Пелены сверх общего сопротивления магическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2858243402,
+    "source": "Bonus protection against fire-type magic, in addition to the general magic resistance.",
+    "original": "Дополнительная защита от магии огня, суммирующаяся с общим сопротивлением магии.",
+    "translation": "Дополнительная защита от огня сверх общего сопротивления магическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3885526760,
+    "source": "Bonus protection against shock-type magic, in addition to the general magic resistance.",
+    "original": "Дополнительная защита от магии электричества, суммирующаяся с общим сопротивлением магии.",
+    "translation": "Дополнительная защита от молнии сверх общего сопротивления магическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4110659923,
+    "source": "Bonus protection against ice-type magic, in addition to the general magic resistance.",
+    "original": "Дополнительная защита от магии льда, суммирующаяся с общим сопротивлением магии.",
+    "translation": "Дополнительная защита ото льда сверх общего сопротивления магическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1638191858,
+    "source": "Bonus protection against blunt physical damage, in addition to the general physical resistance.",
+    "original": "Дополнительная защита от дробящего физического урона, суммирующаяся с общим сопротивлением физическому урону.",
+    "translation": "Дополнительная защита от дробящего урона сверх общего сопротивления физическому урону.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1259601940,
+    "source": "Poison Resistance",
+    "original": "Сопротивление ядам",
+    "translation": "Сопротивление яду",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2059467426,
+    "source": "Shroud Resistance",
+    "original": "Пелена Сопротивление",
+    "translation": "Сопротивление урону от Пелены",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2186499477,
+    "source": "Physical Resistance",
+    "original": "Физическое сопротивление",
+    "translation": "Сопротивление физическому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4101957318,
+    "source": "Physical Resistance",
+    "original": "Физическое сопротивление",
+    "translation": "Сопротивление физическому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1532243373,
+    "source": "Magical Resistance",
+    "original": "Сопротивление магии",
+    "translation": "Сопротивление магическому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1878462986,
+    "source": "Magical Resistance",
+    "original": "Сопротивление магии",
+    "translation": "Сопротивление магическому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1591318877,
+    "source": "Ice Protection Lotion",
+    "original": "Лосьон для защиты от холода",
+    "translation": "Лосьон защиты ото льда",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 578405699,
+    "source": "A lotion that protects you from the cold seeping in. It grants its user +1 ice armor per character level.",
+    "original": "Лосьон, защищающий от проникающего внутрь холода. Он дает своему пользователю +1 ледяную броню за уровень персонажа.",
+    "translation": "Лосьон защищает от пронизывающего холода. Даёт +1 к защите от урона льдом за каждый уровень персонажа.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1701346326,
+    "source": "Your skin emits heat, granting you 2 Ice Armor per Constitution.  ",
+    "original": "Ваша кожа источает тепло. Вы получаете 2 очка сопротивления холоду за каждое очко телосложения.",
+    "translation": "Кожа излучает тепло. Каждое очко телосложения повышает защиту от урона льдом на 2.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2706117185,
+    "source": "Damage",
+    "original": "Повреждения",
+    "translation": "Урон",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2673733657,
+    "source": "Damage Against",
+    "original": "Урон",
+    "translation": "Урон по противникам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 133775804,
+    "source": "Magical",
+    "original": "Магический урон",
+    "translation": "Магические враги",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3830368836,
+    "source": "Melee",
+    "original": "Урон в ближнем бою",
+    "translation": "Бойцы ближнего боя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2632388976,
+    "source": "Ranged",
+    "original": "Урон в дальнем бою",
+    "translation": "Бойцы дальнего боя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1311467275,
+    "source": "Ranged & Dagger Damage",
+    "original": "Урон от кинжалов и в дальнем бою",
+    "translation": "Урон от оружия дальнего боя и кинжалов",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3880155853,
+    "source": "Ranged & Dagger Damage",
+    "original": "Урон от кинжалов и в дальнем бою",
+    "translation": "Урон от оружия дальнего боя и кинжалов",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2701088567,
+    "source": "Increases damage dealt with Bows and Daggers.",
+    "original": "Урон, наносимый с помощью луков и кинжалов, увеличивается.",
+    "translation": "Увеличивает урон от атак луком и кинжалами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3129066666,
+    "source": "Critical Strike Chance",
+    "original": "Вероятность критического удара",
+    "translation": "Шанс критического удара",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1064989776,
+    "source": "Sneak Attack Damage",
+    "original": "Урон от навыка Скрытная атака",
+    "translation": "Урон скрытной атаки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 792945420,
+    "source": "Flying",
+    "original": "Летающий",
+    "translation": "Летающие",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3460640820,
+    "source": "Wildlife",
+    "original": "Фауна",
+    "translation": "Дикие животные",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2916325398,
+    "source": "Fell",
+    "original": "Павший",
+    "translation": "Павшие",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3267273357,
+    "source": "Drak",
+    "original": "Дракк",
+    "translation": "Дракки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4181517759,
+    "source": "Scavenger",
+    "original": "Мародер",
+    "translation": "Мародёры",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 623658181,
+    "source": "Ranged & Dagger Damage",
+    "original": "Урон от кинжалов и в дальнем бою",
+    "translation": "Урон от оружия дальнего боя и кинжалов",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1135487137,
+    "source": "Critical Strike Chance",
+    "original": "Вероятность критического удара",
+    "translation": "Шанс критического удара",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2567617978,
+    "source": "Critical Strike Chance",
+    "original": "Вероятность крит. удара",
+    "translation": "Шанс критического удара",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 376521840,
+    "source": "Base Critical Strike chance with any weapon. \nCan be increased for specific weapon types. \n\nCritical Strikes deal increased damage based on your total Critical Strike damage.",
+    "original": "Базовая вероятность критического удара любым оружием.\nМожно увеличить для определенных видов оружия.\n\nКритические удары наносят увеличенный урон, зависящий от соответствующего показателя.",
+    "translation": "Базовый шанс нанести критический удар любым оружием.\nДля отдельных видов оружия этот шанс можно повысить.\n\nЧем выше показатель «Критический урон», тем больше дополнительного урона наносят критические удары.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3264158959,
+    "source": "The sneak attack deals a massive %k bonus damage.\n\nSneak close to an unaware enemy and trigger the  Sneak Attack.",
+    "original": "Атака исподтишка наносит огромный %k бонусный урон.\n\nПодкрадитесь вплотную к неосведомлённому противнику и используйте навык Скрытная атака.",
+    "translation": "Скрытная атака наносит на %k больше урона.\n\nПодкрадитесь к врагу, который вас не заметил, и проведите скрытную атаку.",
+    "category": "auto",
+    "status": "test"
   }
 ]
