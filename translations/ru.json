@@ -1213,7 +1213,7 @@
     "id": 881609730,
     "source": "Alchemist or Fell Bosses",
     "original": "Алхимик и боссы павших",
-    "translation": "Алхимик или боссы павших",
+    "translation": "Алхимик или боссы падших",
     "category": "auto",
     "status": "test"
   },
@@ -1221,7 +1221,7 @@
     "id": 254976650,
     "source": "Alchemist or Fell Monstrosity and Fell Sicklescythe",
     "original": "Алхимик, чудище павших и серпокос",
-    "translation": "Алхимик, чудище и серпокос павших",
+    "translation": "Алхимик, падшее чудище или падший серпоносец",
     "category": "auto",
     "status": "test"
   },
@@ -7334,6 +7334,900 @@
     "source": "Enter Building Mode",
     "original": "Войти в режим строительства",
     "translation": "Режим строительства",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1796714095,
+    "source": "First: Revelwood",
+    "original": "Перв.: Разгульный лес",
+    "translation": "Начиная с Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4202026382,
+    "source": "Fell Enemies, First: Revelwood Shroud",
+    "original": "Первые павшие: Пелена в Разгульном лесу",
+    "translation": "Падшие в Пелене, начиная с Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 243671834,
+    "source": "Fell Enemies, First: Nomad Highlands Shroud",
+    "original": "Первые павшие: Пелена в Нагорьях кочевников",
+    "translation": "Падшие в Пелене, начиная с Нагорий кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3505514067,
+    "source": "Fell Enemies, First: Veilwater Basin Shroud",
+    "original": "Первые павшие: Пелена в Бухте дымчатых вод",
+    "translation": "Падшие в Пелене, начиная с Бухты дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 124686310,
+    "source": "Fell Critter Queen, First: Revelwood Shroud",
+    "original": "Первая королева особей Пелены: Пелена в Разгульном лесу",
+    "translation": "Королева падших жуков в Пелене, начиная с Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4229571684,
+    "source": "Fell Monstrosity, First: Nomad Highlands Shroud",
+    "original": "Первое чудище павших: Пелена в Нагорьях кочевников",
+    "translation": "Падшее чудище в Пелене, начиная с Нагорий кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 588973976,
+    "source": "Fell Sicklescythe, First: Kindlewastes Shroud",
+    "original": "Первый серпокос павших: Хворостовые пустоши",
+    "translation": "Падший серпоносец в Пелене, начиная с Хворостовых пустошей",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2005356999,
+    "source": "Fell Sporeseeker, First: Veilwater Basin Shroud",
+    "original": "Первый спороискатель павших: Бухта дымчатых вод",
+    "translation": "Падшие спороловы в Пелене, начиная с Бухты дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2608612335,
+    "source": "Hollow Cyclops, First: Revelwood Hollow Halls",
+    "original": "Первый циклоп-умертвие: Залы умертвий в Разгульном лесу",
+    "translation": "Умертвие-циклоп в Залах умертвий, начиная с Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 228231095,
+    "source": "Shroud Depthdweller, First: Nomad Highlands Shroud",
+    "original": "Первый глубинник Пелены: Пелена в Нагорьях кочевников",
+    "translation": "Глубинники Пелены, начиная с Нагорий кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4060484741,
+    "source": "Shroud Flayer, First: Nomad Highlands Shroud",
+    "original": "Первый живодер Пелены: Пелена в Нагорьях кочевников",
+    "translation": "Плети Пелены, начиная с Нагорий кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2836189083,
+    "source": "Shroud Stalker, First: Nomad Highlands Shroud",
+    "original": "Первый охотник Пелены: Пелена в Нагорьях кочевников",
+    "translation": "Хищник Пелены, начиная с Нагорий кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 991489221,
+    "source": "Revelwood Fell Enemies",
+    "original": "Павшие из Разгульного леса",
+    "translation": "Падшие в Разгульном лесу",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1811346966,
+    "source": "Fell Enemies, Springlands Shroud and Revelwood Shroud",
+    "original": "Павшие из Пелены в Землях источников и Разгульном лесу",
+    "translation": "Падшие в Пелене Земель источников и Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3457989067,
+    "source": "Fell Enemies, Springlands Shroud and Revelwood Shroud",
+    "original": "Павшие из Пелены в Землях источников и Разгульном лесу",
+    "translation": "Падшие в Пелене Земель источников и Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2039875020,
+    "source": "Fell Enemies, Nomad Highlands and Kindlewastes Shroud",
+    "original": "Павшие в Нагорьях кочевников и Хворостовых пустошах",
+    "translation": "Падшие в Пелене Нагорий кочевников и Хворостовых пустошей",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 531979362,
+    "source": "Fell Enemies, Nomad Highlands Shroud, Kindlewastes Shroud and Albaneve Summits Shroud",
+    "original": "Павшие из Пелены в Нагорьях кочевников, Хворостовых пустошах и Альбаневских вершинах",
+    "translation": "Падшие в Пелене Нагорий кочевников, Хворостовых пустошей и Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3323921648,
+    "source": "Fell Enemies, Albaneve Summits Shroud and Veilwater Basin Shroud",
+    "original": "Павшие из Пелены в Альбаневских вершинах и Бухте дымчатых вод",
+    "translation": "Падшие в Пелене Альбаневских вершин и Бухты дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 883708396,
+    "source": "Fell Banshees",
+    "original": "Банши павших",
+    "translation": "Падшие банши",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1855984162,
+    "source": "Fell Boars, Revelwood Shroud",
+    "original": "Кабаны-павшие из Пелены в Разгульном лесу",
+    "translation": "Падшие кабаны в Пелене Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 496379588,
+    "source": "Fell Cyclops, Albaneve Summits Shroud",
+    "original": "Циклопы павших из Пелены в Альбаневских вершинах",
+    "translation": "Падший циклоп в Пелене Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3189675594,
+    "source": "Fell Mushroom Crabs, Nomad Highlands Shroud and Kindlewastes Shroud",
+    "original": "Грибокрабы павших в Нагорьях кочевников и Хворостовых пустошах",
+    "translation": "Падшие грибокрабы в Пелене Нагорий кочевников и Хворостовых пустошей",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3111837592,
+    "source": "Fell Draconian Vulture, Kindlewastes Shroud and Albaneve Summits Shroud",
+    "original": "Дракогриф из Пелены в Хворостовых пустошах и Альбаневских вершинах",
+    "translation": "Падшие дракогрифы в Пелене Хворостовых пустошей и Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1010256914,
+    "source": "Fell Sporehead, Kindlewastes Shroud and Albaneve Summits Shroud",
+    "original": "Споровик павших из Пелены в Хворостовых пустошах и Альбаневских вершинах",
+    "translation": "Падшие споровики в Пелене Хворостовых пустошей и Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1480267654,
+    "source": "Fell Vicious Vine, Veilwater Basin Shroud",
+    "original": "Коварные лозы из Пелены в Бухте дымчатых вод",
+    "translation": "Падшие лозы в Пелене Бухты дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4176365975,
+    "source": "Veilwater Basin Enemies",
+    "original": "Враги из Бухты дымчатых вод",
+    "translation": "Враги в Бухте дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2630381850,
+    "source": "Cinder's Cradle Enemies",
+    "original": "Враги из Колыбели Пламени",
+    "translation": "Враги в Колыбели Пламени",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2294249447,
+    "source": "Albaneve Summits Hollow Halls Enemies",
+    "original": "Враги из Залов умертвий в Альбаневских вершинах",
+    "translation": "Враги в Залах умертвий Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 848392186,
+    "source": "Cinder's Cradle, Ancient Constructs",
+    "original": "Колыбель Пламени, механоиды Древних",
+    "translation": "Механоиды Древних в Колыбели Пламени",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1688132051,
+    "source": "Cinder's Cradle, Elite Ancient Constructs",
+    "original": "Колыбель Пепла, элитные механоиды Древних",
+    "translation": "Элитные механоиды Древних в Колыбели Пламени",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 656279926,
+    "source": "Veilwater Basin Enemies and Cinder's Cradle Crops",
+    "original": "Противники в Бухте дымчатых вод и растения Колыбели Пламени",
+    "translation": "Враги в Бухте дымчатых вод и растения в Колыбели Пламени",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1516622560,
+    "source": "Springlands, Tamed Goat",
+    "original": "Прирученная коза из Земель источников",
+    "translation": "Прирученная обычная коза из Земель источников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1050251198,
+    "source": "Revelwood, Tamed Fae Deer",
+    "original": "Прирученный диковинный олень из Разгульного леса",
+    "translation": "Прирученный лесной олень из Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 430900130,
+    "source": "Albaneve Summits, Tamed Frizzy Goat",
+    "original": "Прирученная косматая коза из Альбаневских вершин",
+    "status": "unchanged"
+  },
+  {
+    "id": 237794594,
+    "source": "Nighttime",
+    "original": "Ночное время",
+    "translation": "Ночью",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 324706861,
+    "source": "Springlands, At Night",
+    "original": "Земли источников по ночам",
+    "translation": "Ночью в Землях источников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 839891617,
+    "source": "Revelwood, At Night",
+    "original": "Разгульный лес по ночам",
+    "translation": "Ночью в Разгульном лесу",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1950278359,
+    "source": "Nomad Highlands, At Night",
+    "original": "Нагорья кочевников по ночам",
+    "translation": "Ночью в Нагорьях кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 367533159,
+    "source": "Kindlewastes, At Night",
+    "original": "Хворостовые пустоши по ночам",
+    "translation": "Ночью в Хворостовых пустошах",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3217997667,
+    "source": "Albaneve Summits, At Night",
+    "original": "Альбаневские вершины по ночам",
+    "translation": "Ночью на Альбаневских вершинах",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2451373422,
+    "source": "Veilwater Basin, At Night",
+    "original": "Бухта дымчатых вод по ночам",
+    "translation": "Ночью в Бухте дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2312024852,
+    "source": "Revelwood and Nomad Highlands, At Night",
+    "original": "Разгульный лес и Нагорья кочевника по ночам",
+    "translation": "Ночью в Разгульном лесу и Нагорьях кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1879351637,
+    "source": "Near Lakes",
+    "original": "Около озер",
+    "translation": "У озёр",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4206539823,
+    "source": "Refill at lakes and wells",
+    "original": "Можно пополнить у озер и колодцев",
+    "translation": "Можно наполнить водой из озера или колодца",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1730971280,
+    "source": "Veilwater Basin, Underwater",
+    "original": "Под водой в Бухте дымчатых вод",
+    "status": "unchanged"
+  },
+  {
+    "id": 590133869,
+    "source": "Fishing",
+    "original": "Рыбалка",
+    "status": "unchanged"
+  },
+  {
+    "id": 3833915845,
+    "source": "Caves",
+    "original": "Пещеры",
+    "translation": "В пещерах",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3680349027,
+    "source": "Revelwood, Caves",
+    "original": "Разгульный лес: пещеры",
+    "translation": "В пещерах Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1000085142,
+    "source": "Beehive",
+    "original": "Пчелиный улей",
+    "status": "unchanged"
+  },
+  {
+    "id": 1210469593,
+    "source": "Giant Fossils",
+    "original": "Гигантские окаменелости",
+    "status": "unchanged"
+  },
+  {
+    "id": 337596245,
+    "source": "Shroud, Dead Trees",
+    "original": "Мертвые деревья в Пелене",
+    "translation": "Мёртвые деревья в Пелене",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 280628614,
+    "source": "Trees, mainly stumps and red-leaved trees",
+    "original": "Деревья, в частности пни и краснолиственные породы.",
+    "translation": "Деревья, преимущественно пни и краснолиственные породы",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4087840087,
+    "source": "Found in Flame Shrines and Sanctums",
+    "original": "Можно найти в часовнях и святилищах Пламени",
+    "translation": "В часовнях и святилищах Пламени",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 667907108,
+    "source": "Springlands",
+    "original": "Земли источников",
+    "status": "unchanged"
+  },
+  {
+    "id": 508849539,
+    "source": "Revelwood",
+    "original": "Разгульный лес",
+    "status": "unchanged"
+  },
+  {
+    "id": 2741122320,
+    "source": "Blackmire",
+    "original": "Черная трясина",
+    "translation": "Чёрная трясина",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2153850721,
+    "source": "Nomad Highlands",
+    "original": "Нагорья кочевников",
+    "status": "unchanged"
+  },
+  {
+    "id": 3077518475,
+    "source": "Kindlewastes",
+    "original": "Хворостовые пустоши",
+    "status": "unchanged"
+  },
+  {
+    "id": 1758255660,
+    "source": "Albaneve Summits",
+    "original": "Альбаневские вершины",
+    "status": "unchanged"
+  },
+  {
+    "id": 1279455814,
+    "source": "Veilwater Basin",
+    "original": "Бухта дымчатых вод",
+    "status": "unchanged"
+  },
+  {
+    "id": 1909530453,
+    "source": "Cinder's Cradle",
+    "original": "Колыбель Пламени",
+    "status": "unchanged"
+  },
+  {
+    "id": 3517768540,
+    "source": "Nomad Highlands and Kindlewastes",
+    "original": "Нагорья кочевников и Хворостовые пустоши",
+    "status": "unchanged"
+  },
+  {
+    "id": 1855278674,
+    "source": "Shroud",
+    "original": "Пелена",
+    "status": "unchanged"
+  },
+  {
+    "id": 3577127953,
+    "source": "Springlands Shroud",
+    "original": "Пелена в Землях источников",
+    "translation": "Пелена Земель источников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 129744492,
+    "source": "Revelwood Shroud",
+    "original": "Пелена в Разгульном лесу",
+    "translation": "Пелена Разгульного леса",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2927432666,
+    "source": "Nomad Highlands Shroud",
+    "original": "Пелена в Нагорьях кочевников",
+    "translation": "Пелена Нагорий кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4184335223,
+    "source": "Kindlewastes Shroud",
+    "original": "Пелена в Хворостовых пустошах",
+    "translation": "Пелена Хворостовых пустошей",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4091496230,
+    "source": "Albaneve Summits Shroud",
+    "original": "Пелена в Альбаневских вершинах",
+    "translation": "Пелена Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4076391925,
+    "source": "Veilwater Basin Shroud",
+    "original": "Пелена в Бухте дымчатых вод",
+    "translation": "Пелена Бухты дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3249067438,
+    "source": "Cinder's Cradle Shroud",
+    "original": "Пелена в Колыбели Пламени",
+    "translation": "Пелена Колыбели Пламени",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2542911066,
+    "source": "Springlands Shroud Lairs",
+    "original": "Логовища Пелены в Землях источников",
+    "status": "unchanged"
+  },
+  {
+    "id": 1627333851,
+    "source": "Revelwood Shroud Lairs",
+    "original": "Логовища Пелены в Разгульном лесу",
+    "status": "unchanged"
+  },
+  {
+    "id": 2514857775,
+    "source": "Nomad Highlands Shroud Lairs",
+    "original": "Логовища Пелены в Нагорьях кочевников",
+    "status": "unchanged"
+  },
+  {
+    "id": 2511911013,
+    "source": "Kindlewastes Shroud Lairs",
+    "original": "Логовища Пелены в Хворостовых пустошах",
+    "status": "unchanged"
+  },
+  {
+    "id": 427991871,
+    "source": "Albaneve Summits Shroud Lairs",
+    "original": "Логовища Пелены в Альбаневских вершинах",
+    "translation": "Логовища Пелены на Альбаневских вершинах",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2812174907,
+    "source": "Veilwater Basin Shroud Lairs",
+    "original": "Логовища Пелены в Бухте дымчатых вод",
+    "status": "unchanged"
+  },
+  {
+    "id": 853724719,
+    "source": "Cinder's Cradle Shroud Lairs",
+    "original": "Логовища Пелены в Колыбели Пламени",
+    "status": "unchanged"
+  },
+  {
+    "id": 2908443514,
+    "source": "Hollow Halls",
+    "original": "Залы умертвий",
+    "status": "unchanged"
+  },
+  {
+    "id": 4035626558,
+    "source": "Hollow Halls",
+    "original": "Залы умертвий",
+    "status": "unchanged"
+  },
+  {
+    "id": 3067149902,
+    "source": "Nomad Highlands Hollow Halls",
+    "original": "Залы умертвий в Нагорьях кочевников",
+    "status": "unchanged"
+  },
+  {
+    "id": 4096776992,
+    "source": "Kindlewastes Hollow Halls",
+    "original": "Залы умертвий в Хворостовых пустошах",
+    "status": "unchanged"
+  },
+  {
+    "id": 3244901071,
+    "source": "Albaneve Summits Hollow Halls",
+    "original": "Залы умертвий в Альбаневских вершинах",
+    "translation": "Залы умертвий на Альбаневских вершинах",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3320663148,
+    "source": "Veilwater Basin Hollow Halls",
+    "original": "Залы умертвий в Бухте дымчатых вод",
+    "status": "unchanged"
+  },
+  {
+    "id": 3746069956,
+    "source": "Hollow Halls and Albaneve Summits",
+    "original": "Залы умертвий и Альбаневские вершины",
+    "status": "unchanged"
+  },
+  {
+    "id": 727176490,
+    "source": "Blacksmith",
+    "original": "Кузнец",
+    "status": "unchanged"
+  },
+  {
+    "id": 2225386719,
+    "source": "Alchemist",
+    "original": "Алхимик",
+    "status": "unchanged"
+  },
+  {
+    "id": 3437621985,
+    "source": "Carpenter",
+    "original": "Плотник",
+    "status": "unchanged"
+  },
+  {
+    "id": 1739428536,
+    "source": "Farmer",
+    "original": "Крестьянка",
+    "status": "unchanged"
+  },
+  {
+    "id": 2480347080,
+    "source": "Collector",
+    "original": "Коллекционер",
+    "status": "unchanged"
+  },
+  {
+    "id": 3119476527,
+    "source": "Fisher",
+    "original": "Рыбак",
+    "status": "unchanged"
+  },
+  {
+    "id": 43740795,
+    "source": "Crafting, Ancient Researcher",
+    "original": "Создание, исследовательница Древних",
+    "translation": "Исследовательница Древних",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1344465257,
+    "source": "Manual Crafting",
+    "original": "Создание вручную",
+    "status": "unchanged"
+  },
+  {
+    "id": 332429021,
+    "source": "Workbench",
+    "original": "Верстак",
+    "status": "unchanged"
+  },
+  {
+    "id": 3737414202,
+    "source": "Table Saw",
+    "original": "Циркулярная пила",
+    "status": "unchanged"
+  },
+  {
+    "id": 1687624831,
+    "source": "Forge",
+    "original": "Кузница",
+    "status": "unchanged"
+  },
+  {
+    "id": 1982458454,
+    "source": "Smelter",
+    "original": "Плавильня",
+    "status": "unchanged"
+  },
+  {
+    "id": 2638235262,
+    "source": "Blast Furnace",
+    "original": "Доменная печь",
+    "status": "unchanged"
+  },
+  {
+    "id": 1078725208,
+    "source": "Charcoal Kiln",
+    "original": "Угольная печь",
+    "translation": "Углеобжигательная печь",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1487594371,
+    "source": "Kiln",
+    "original": "Промышленная печь",
+    "status": "unchanged"
+  },
+  {
+    "id": 3584917774,
+    "source": "Campfire",
+    "original": "Костер",
+    "translation": "Костёр",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 699785841,
+    "source": "Cooking Station",
+    "original": "Место для готовки",
+    "status": "unchanged"
+  },
+  {
+    "id": 4164071116,
+    "source": "Oven",
+    "original": "Духовая печь",
+    "status": "unchanged"
+  },
+  {
+    "id": 862931173,
+    "source": "Butter Churn",
+    "original": "Маслобойка",
+    "status": "unchanged"
+  },
+  {
+    "id": 1366357945,
+    "source": "Coffee Brewer",
+    "original": "Кофеварка",
+    "status": "unchanged"
+  },
+  {
+    "id": 3234418776,
+    "source": "Roaster",
+    "original": "Жаровня",
+    "status": "unchanged"
+  },
+  {
+    "id": 1566575106,
+    "source": "Seafood Grill",
+    "original": "Жаровня (дары моря)",
+    "translation": "Жаровня для даров моря",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 947053494,
+    "source": "Drying Rack",
+    "original": "Сушилка",
+    "status": "unchanged"
+  },
+  {
+    "id": 3920471391,
+    "source": "Tanning Station",
+    "original": "Дубильный станок",
+    "status": "unchanged"
+  },
+  {
+    "id": 3857278588,
+    "source": "Hand Spindle",
+    "original": "Веретено",
+    "status": "unchanged"
+  },
+  {
+    "id": 705772874,
+    "source": "Spinning Machine",
+    "original": "Прядильный станок",
+    "status": "unchanged"
+  },
+  {
+    "id": 1804330091,
+    "source": "Loom",
+    "original": "Ткацкий станок",
+    "status": "unchanged"
+  },
+  {
+    "id": 3114317708,
+    "source": "Coloring Station",
+    "original": "Место для окрашивания",
+    "status": "unchanged"
+  },
+  {
+    "id": 4203882623,
+    "source": "Grinding Stones",
+    "original": "Жернова",
+    "status": "unchanged"
+  },
+  {
+    "id": 3639992234,
+    "source": "Mill",
+    "original": "Мельница",
+    "status": "unchanged"
+  },
+  {
+    "id": 1138264064,
+    "source": "Grinding Stones",
+    "original": "Шлифовальные камни",
+    "translation": "Жернова",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3705630732,
+    "source": "Alchemy Station",
+    "original": "Алхимический стол",
+    "status": "unchanged"
+  },
+  {
+    "id": 1401390165,
+    "source": "Laboratory",
+    "original": "Лаборатория",
+    "status": "unchanged"
+  },
+  {
+    "id": 1684917630,
+    "source": "Ectoplasm Press",
+    "original": "Давильня эктоплазмы",
+    "status": "unchanged"
+  },
+  {
+    "id": 2213931420,
+    "source": "Infusion Altar",
+    "original": "Алтарь растворения",
+    "status": "unchanged"
+  },
+  {
+    "id": 228306344,
+    "source": "Seedbed",
+    "original": "Рассадница",
+    "status": "unchanged"
+  },
+  {
+    "id": 634335624,
+    "source": "Fell Enemies, Veilwater Basin Shroud",
+    "original": "Павшие, Пелена в Бухте дымчатых вод",
+    "translation": "Падшие в Пелене Бухты дымчатых вод",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 919532360,
+    "source": "Nomad Highlands Fell Enemies",
+    "original": "Павшие из Нагорий кочевников",
+    "translation": "Падшие в Нагорьях кочевников",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2339284219,
+    "source": "Kindlewastes Fell Enemies",
+    "original": "Павшие из Хворостовых пустошей",
+    "translation": "Падшие в Хворостовых пустошах",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2384912314,
+    "source": "Fell Enemies, Albaneve Summits Shroud",
+    "original": "Павшие из Пелены в Альбаневских вершинах",
+    "translation": "Падшие в Пелене Альбаневских вершин",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1071482069,
+    "source": "Dropped by Fell Thunderbrute in the Shroud",
+    "original": "Можно найти на трупах грозоломов в Пелене",
+    "translation": "Падший громобой в Пелене",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1424181999,
+    "source": "Dropped by stationary Fell enemies",
+    "original": "Можно найти на трупах неподвижных павших",
+    "translation": "Неподвижные падшие",
     "category": "auto",
     "status": "test"
   }
