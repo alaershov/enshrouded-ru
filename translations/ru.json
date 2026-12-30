@@ -1399,15 +1399,15 @@
     "original": "Двуруч. оружие: особ. способность",
     "translation": "Особый приём двуручного оружия",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1825710717,
     "source": "Dagger Special",
     "original": "Кинжал: особ. способность",
-    "translation": "Особый приём кинжала",
+    "translation": "Особый приём кинжалов",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1853306720,
@@ -1415,7 +1415,7 @@
     "original": "Кирка: особ. способность",
     "translation": "Особый приём кирки",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 1703887068,
@@ -1513,9 +1513,9 @@
     "id": 1113404862,
     "source": "Cast spell",
     "original": "Наколдовать заклинание",
-    "translation": "Сотворить заклинание",
+    "translation": "Заклинание",
     "category": "auto",
-    "status": "approved"
+    "status": "test"
   },
   {
     "id": 3888068431,
@@ -1809,9 +1809,9 @@
     "id": 586327163,
     "source": "Charge",
     "original": "Подготовить",
-    "translation": "Выбрать заклинание",
+    "translation": "Выбор заклинания",
     "category": "auto",
-    "status": "approved"
+    "status": "test"
   },
   {
     "id": 3999685665,
@@ -7168,6 +7168,172 @@
     "source": "<i>They took Pikemead's Reach. They killed King Gormander.</i>\nAn army of lunatics, sickly pale, barely lifting their feet above the bloodied ground. They drag themselves through our valleys, through the miasma, led by the mad Guard of the North, Lord Vorgoth of Rimgard. I always knew <i>the Elixir</i> would sow a seed of distrust.\n\nI look up at the Ancient Spires, at the sky... There is no running, no hiding. We must persevere.\n\n— Balthazar, 503 D.A.",
     "original": "<i>Они заняли Пайкмидз-Рич. Убили короля Гормандера</i>.\nНесметное полчище безумцев – бледных как смерть, еле волочащих ноги... заливших наши долины кровью и принесших невыносимое зловоние. Во главе этой орды стоит павший из Стражей севера по имени Воргот Римгардский. Я знал, что <i>склянки Эликсира</i> до добра не доведут.\n\nПри взгляде на небеса и подпирающие их шпили Древних мне становится ясно, что нам не убежать и не спрятаться. Мы должны бороться.\n\n– Бальтазар, 503 год эпохи Зари",
     "translation": "<i>Они заняли Пайкмидз-Рич. Убили короля Гормандера.</i>\nНесметное полчище безумцев — бледных как смерть, едва отрывающих ноги от окровавленной земли. Они бредут по нашим долинам сквозь миазмы. Во главе этой орды стоит обезумевший Страж севера, владыка Воргот Римгардский. Я всегда знал, что <i>Эликсир</i> посеет семена недоверия.\n\nПри взгляде на небеса и подпирающие их шпили Древних мне становится ясно, что нам не убежать и не спрятаться. Мы должны выстоять.\n\n— Бальтазар, 503 год эпохи Зари",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2255648089,
+    "source": "One-Handed Special",
+    "original": "Одноруч. оружие: особ. способность",
+    "translation": "Особый приём одноручного оружия",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2290777498,
+    "source": "Bow Special",
+    "original": "Лук: особ. способность",
+    "translation": "Особый приём лука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3070517798,
+    "source": "Felling Axe Special",
+    "original": "Топор лесоруба: особ. способность",
+    "translation": "Особый приём топора",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2584635512,
+    "source": "Attack",
+    "original": "Атаковать",
+    "translation": "Атака",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 262115523,
+    "source": "Block",
+    "original": "Блокировать",
+    "translation": "Блок",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 928563902,
+    "source": "Block / Parry",
+    "original": "Блокировать / Парировать",
+    "translation": "Блок / парирование",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 842628670,
+    "source": "Shoot",
+    "original": "Выстрелить",
+    "translation": "Выстрел",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1249337478,
+    "source": "Aim",
+    "original": "Прицелиться",
+    "translation": "Прицеливание",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3908376113,
+    "source": "Magic attack",
+    "original": "Атаковать магией",
+    "translation": "Магическая атака",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 915026953,
+    "source": "Mine",
+    "original": "Добыть",
+    "translation": "Добыча",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2259703910,
+    "source": "Cut tree",
+    "original": "Срубить дерево",
+    "translation": "Рубка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1802800663,
+    "source": "(Hold) Flatten",
+    "original": "(удерж.) Выравнивать",
+    "translation": "Выравнивание (удерживать)",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1056099193,
+    "source": "Charge & Throw",
+    "original": "Рывок и бросок",
+    "translation": "Замах и заброс",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2213763568,
+    "source": "Reel In",
+    "original": "Подтянуть",
+    "status": "unchanged"
+  },
+  {
+    "id": 3128504794,
+    "source": "Steer",
+    "original": "Направить",
+    "translation": "Тянуть в сторону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 870679286,
+    "source": "Take",
+    "original": "Взять",
+    "translation": "Забрать",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3185553293,
+    "source": "Release",
+    "original": "Отпустить",
+    "status": "unchanged"
+  },
+  {
+    "id": 951074646,
+    "source": "Place",
+    "original": "Поместить",
+    "translation": "Разместить",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 299871646,
+    "source": "Set",
+    "original": "Установить",
+    "status": "unchanged"
+  },
+  {
+    "id": 2591626091,
+    "source": "Remove",
+    "original": "Убрать",
+    "status": "unchanged"
+  },
+  {
+    "id": 865323944,
+    "source": "Build",
+    "original": "Построить",
+    "status": "unchanged"
+  },
+  {
+    "id": 1045912032,
+    "source": "Enter Building Mode",
+    "original": "Войти в режим строительства",
+    "translation": "Режим строительства",
     "category": "auto",
     "status": "test"
   }
