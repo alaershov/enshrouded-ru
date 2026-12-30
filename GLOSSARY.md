@@ -17,6 +17,9 @@
 | Ward | оберег |
 | Wand | жезл |
 | Staff | посох |
+| Broad Sword | палаш |
+| Broadsword | палаш |
+| Greatsword | двуручный меч |
 | Overcharge | сверхзаряд |
 | Ethereal Duplication | призрачный дубль |
 | Multishot | залп |
@@ -225,7 +228,9 @@
 | Ranged & Dagger Damage | урон от оружия дальнего боя и кинжалов |
 | Damage Against | урон по противникам |
 
-В разделе «Урон по противникам» короткие подписи обозначают группы врагов. Пишем их во множественном числе. Перевод **Fell** здесь относится к подписи группы (`2916325398`). Названия врагов согласуем [при разборе Fell](TASKS.md#3-враги-fell).
+В разделе «Урон по противникам» короткие подписи обозначают группы врагов. Пишем их во множественном числе.
+
+Группу врагов **Fell** называем «падшие». В названиях отдельных врагов ставим прилагательное перед существительным и согласуем с ним в роде, числе и падеже. Пишем без дефиса, например «падший солдат», «падшая банши», «падшее чудище».
 
 Если в оригинале перечислены **Wildlife** и **Wildbeasts**, в переводе сохраняем обе группы.
 
@@ -235,8 +240,8 @@
 | Melee | ближнего боя |
 | Ranged | дальнего боя |
 | Flying | летающие |
-| Fell | павшие |
-| Fell Enemies | павшие |
+| Fell | падшие |
+| Fell Enemies | падшие |
 | Drak | дракки |
 | Scavenger | мародёры |
 | Wildlife | дикие животные |
@@ -244,6 +249,262 @@
 | Wildlife and Wildbeasts | дикие животные и твари |
 | Damage against Wildlife | урон диким животным |
 | Damage against Wildlife and Wildbeasts | урон диким животным и тварям |
+
+### Число в названиях и описаниях трофеев
+
+В названии отдельного предмета используем единственное число, например «голова падшего чудища», «золотой трофей падшего чудища». В инструкции **Collect multiple … Heads** после «несколько голов» ставим полное название существа в родительном падеже множественного числа. Сохраняем все признаки, включая возраст дракона.
+
+| English | Русский |
+| --- | --- |
+| multiple Fell Cyclops Heads | несколько голов падших циклопов |
+| multiple Fell Dragon Youngling Heads | несколько голов молодых падших драконов |
+| multiple Fell Monstrosity Heads | несколько голов падших чудищ |
+| multiple Fell Sicklescythe Heads | несколько голов падших серпоносцев |
+| multiple Fell Wispwyvern Heads | несколько голов падших светоящеров |
+| multiple Fell Thunderbrute Heads | несколько голов падших громобоев |
+
+### Предметы, связанные с падшими
+
+У склянки падших и её эффекта одинаковое название. В названии феромонов указываем, против кого они действуют. В описании уточняем, что падшие в панике мечутся из стороны в сторону.
+
+| English | Русский |
+| --- | --- |
+| Fell Confusion Pheromones | феромоны против падших |
+| Flask of the Fell | склянка падших |
+| Fell Curse Cleansing Tonic | микстура от проклятия падших |
+| Fell Fashion | мода падших |
+
+### Проклятие падших
+
+В описании свежих спор Пелены (`3562011947`) **Shroud curse** обозначает тот же эффект, что и **Fell Curse** (`1400036554`). Он сокращает время пребывания в Пелене. Его снимает микстура от проклятия падших. В художественных текстах проверяем контекст. Например, в описании жезла (`3173329478`) сохраняем «проклятие Пелены».
+
+| English | Русский |
+| --- | --- |
+| Fell Curse | проклятие падших |
+| Shroud curse (Fresh Shroud Spore) | проклятие падших |
+| the curse of the Shroud (жезл) | проклятие Пелены |
+
+### Падшие гуманоиды
+
+В названиях противников сохраняем ранг из оригинала, например «Падший разведчик II». В названиях снаряжения и трофеев склоняем полное название противника. Если указан только **Fell** без названия противника, сохраняем принадлежность к группе, например «палаш падших».
+
+| English | Русский |
+| --- | --- |
+| Fell Soldier | падший солдат |
+| Fell Scout | падший разведчик |
+| Fell Squire | падший оруженосец |
+| Fell Defender | падший защитник |
+| Fell Lancer | падший копейщик |
+| Fell Sentinel | падший страж |
+| Fell Marksman | падший стрелок |
+| Fell Crusader | падший крестоносец |
+| Fell Black Knight | падший чёрный рыцарь |
+| Fell Commander | падший командир |
+| Fell Striker | падший берсерк |
+
+| English | Русский |
+| --- | --- |
+| Fell Scout Bow | лук падшего разведчика |
+| Fell Marksman Bow | лук падшего стрелка |
+| Fell Sentinel Bow | лук падшего стража |
+| Fell Defender Shield | щит падшего защитника |
+| Fell Crusader Shield | щит падшего крестоносца |
+| Fell Black Knight Shield | щит падшего чёрного рыцаря |
+| Fell Black Knight Greatsword | двуручный меч падшего чёрного рыцаря |
+| Fell Broad Sword | палаш падших |
+| Fell Striker Greatsword | двуручный меч падшего берсерка |
+| Fell Striker Head | голова падшего берсерка |
+| Fell Striker Trophy | трофей падшего берсерка |
+| Bronze Fell Striker Trophy | бронзовый трофей падшего берсерка |
+| Iron Fell Striker Trophy | железный трофей падшего берсерка |
+| Gold Fell Striker Trophy | золотой трофей падшего берсерка |
+
+### Падшие чудовища и боссы
+
+Дополнительные признаки ставим перед полным названием противника. В названиях головы и трофеев сохраняем указание на возраст дракона.
+
+| English | Русский |
+| --- | --- |
+| Fell Thunderbrute | падший громобой |
+| Armored Fell Thunderbrute | бронированный падший громобой |
+| Fell Sicklescythe | падший серпоносец |
+| Fell Monstrosity | падшее чудище |
+| Fell Cyclops | падший циклоп |
+| Fell Banshee | падшая банши |
+| Fell Shackled Banshee | падшая банши в оковах |
+| Fell Wispwyvern | падший светоящер |
+| Fell Dragon Youngling | молодой падший дракон |
+
+#### Оружие и материалы
+
+| English | Русский |
+| --- | --- |
+| Fell Thunderbrute Greatsword | двуручный меч падшего громобоя |
+| Mist of a Fell Sicklescythe | туман падшего серпоносца |
+| Monstrous Ribs | чудовищные рёбра |
+| Enshrouded Cyclops Eye | глаз падшего циклопа |
+| Aerated Banshee Gel | пена банши |
+| Fell Thunderbrute Head | голова падшего громобоя |
+| Fell Sicklescythe Head | голова падшего серпоносца |
+| Fell Monstrosity Head | голова падшего чудища |
+| Fell Cyclops Head | голова падшего циклопа |
+| Fell Wispwyvern Head | голова падшего светоящера |
+| Fell Dragon Youngling Head | голова молодого падшего дракона |
+
+#### Трофеи падших чудовищ и боссов
+
+| English | Русский |
+| --- | --- |
+| Fell Thunderbrute Trophy | трофей падшего громобоя |
+| Bronze Fell Thunderbrute Trophy | бронзовый трофей падшего громобоя |
+| Iron Fell Thunderbrute Trophy | железный трофей падшего громобоя |
+| Gold Fell Thunderbrute Trophy | золотой трофей падшего громобоя |
+| Fell Sicklescythe Trophy | трофей падшего серпоносца |
+| Bronze Fell Sicklescythe Trophy | бронзовый трофей падшего серпоносца |
+| Iron Fell Sicklescythe Trophy | железный трофей падшего серпоносца |
+| Gold Fell Sicklescythe Trophy | золотой трофей падшего серпоносца |
+| Fell Monstrosity Trophy | трофей падшего чудища |
+| Bronze Fell Monstrosity Trophy | бронзовый трофей падшего чудища |
+| Iron Fell Monstrosity Trophy | железный трофей падшего чудища |
+| Gold Fell Monstrosity Trophy | золотой трофей падшего чудища |
+| Fell Cyclops Trophy | трофей падшего циклопа |
+| Bronze Fell Cyclops Trophy | бронзовый трофей падшего циклопа |
+| Iron Fell Cyclops Trophy | железный трофей падшего циклопа |
+| Gold Fell Cyclops Trophy | золотой трофей падшего циклопа |
+| Fell Wispwyvern Trophy | трофей падшего светоящера |
+| Bronze Fell Wispwyvern Trophy | бронзовый трофей падшего светоящера |
+| Iron Fell Wispwyvern Trophy | железный трофей падшего светоящера |
+| Gold Fell Wispwyvern Trophy | золотой трофей падшего светоящера |
+| Fell Dragon Youngling Trophy | трофей молодого падшего дракона |
+| Bronze Fell Dragon Youngling Trophy | бронзовый трофей молодого падшего дракона |
+| Iron Fell Dragon Youngling Trophy | железный трофей молодого падшего дракона |
+| Gold Fell Dragon Youngling Trophy | золотой трофей молодого падшего дракона |
+
+### Кабаны, крабы и грибокрабы
+
+| English | Русский |
+| --- | --- |
+| Fell Boar | падший кабан |
+| Corrupted Boar Tusk | клык падшего кабана |
+| Fell Crab | падший краб |
+| Fungal Friend | дружелюбный грибокраб |
+| Fell Fungal Friend | падший грибокраб |
+
+### Дракогрифы
+
+В названиях противников, предметов и мест, а также в репликах и записках называем этих существ дракогрифами. В рассказе Кипа об участниках соревнования (`2809517900`) сохраняем его выражение «ледяной дракогриф».
+
+| English | Русский |
+| --- | --- |
+| Vulture | дракогриф |
+| Draconian Vulture | дракогриф |
+| Whitewing Vulture | белокрылый дракогриф |
+| Ice Vulture | ледяной дракогриф |
+| Fell Vulture | падший дракогриф |
+| Fell Draconian Vulture | падший дракогриф |
+| Enshrouded Vulture Talon | коготь падшего дракогрифа |
+| Draconian Vulture Nest | гнездо дракогрифов |
+| Vulture Nests | гнёзда дракогрифов |
+
+### Падшие жуки
+
+В названиях этих существ переводим **Critter** как «жук». У королевы указываем, каким роем она правит. В названиях голов и трофеев сохраняем полное название королевы.
+
+| English | Русский |
+| --- | --- |
+| Fell Critter | падший жук |
+| Fell Critter Hatchling | молодой падший жук |
+| Fell Flying Critter | падший жук-летун |
+| Fell Spitting Critter | падший жук-плевун |
+| Fell Exploding Critter | падший жук-подрывник |
+| Fell Critter Queen | королева падших жуков |
+| Fell Critter Queen I | королева падших жуков I |
+| Fell Critter Queen II | королева падших жуков II |
+| Fell Crimson Critter Queen | алая королева падших жуков |
+
+#### Материалы, предметы и гнездо жуков
+
+Для **Critter Parts** используем «останки жуков» во всех рецептах и описаниях, в том числе когда материал выпадает из крабов.
+
+| English | Русский |
+| --- | --- |
+| Critter Parts | останки жуков |
+| Critter Glands | железы жука |
+| Critter Carapace | панцирь жука |
+| Giant Critter Scales | чешуя гигантского жука |
+| Critter Plush | плюшевый жук |
+| Critter Nest | гнездо жуков |
+| Explosive Crawler | ползучая бомба |
+| Critter Powder | порошок из жуков |
+| Critter Bait | приманка для жуков |
+
+#### Головы и трофеи королев падших жуков
+
+| English | Русский |
+| --- | --- |
+| Fell Critter Queen Head | голова королевы падших жуков |
+| Fell Crimson Critter Queen Head | голова алой королевы падших жуков |
+| Fell Critter Queen Trophy | трофей королевы падших жуков |
+| Bronze Fell Critter Queen Trophy | бронзовый трофей королевы падших жуков |
+| Iron Fell Critter Queen Trophy | железный трофей королевы падших жуков |
+| Gold Fell Critter Queen Trophy | золотой трофей королевы падших жуков |
+| Fell Crimson Critter Queen Trophy | трофей алой королевы падших жуков |
+| Bronze Fell Crimson Critter Queen Trophy | бронзовый трофей алой королевы падших жуков |
+| Iron Fell Crimson Critter Queen Trophy | железный трофей алой королевы падших жуков |
+| Gold Fell Crimson Critter Queen Trophy | золотой трофей алой королевы падших жуков |
+
+### Падшие растения и споровые существа
+
+Различаем коварную лозу, падшую лозу и падший лозоцвет.
+
+| English | Русский |
+| --- | --- |
+| Vicious Vine | коварная лоза |
+| Fell Vine | падшая лоза |
+| Fell Vinebloom | падший лозоцвет |
+| Fell Sporehead | падший споровик |
+| Fell Sporeseeker | падший споролов |
+
+#### Материалы и проростки
+
+В названиях органических материалов **Sack** переводим как «пузырь».
+
+| English | Русский |
+| --- | --- |
+| Poison Sack | ядовитый пузырь |
+| Toxic Sack | токсичный пузырь |
+| Shroud Sack | пузырь Пелены |
+| Cursed Shroud Sack | проклятый пузырь Пелены |
+| Brittle Shroud Petals | хрупкие лепестки Пелены |
+| Fell Heart | сердце падшего |
+| Bursting Fell Heart | вздувшееся сердце падшего |
+| Shroud Particles | частицы Пелены |
+| Shroud Relic | реликвия Пелены |
+| Runes | руны |
+
+### Существа Пелены
+
+В названиях этих существ **Shroud** передаём словом «Пелены» после названия существа. В описаниях предметов и эффектов склоняем полное название, например «панцирь хищника Пелены», «коснулись слизевика Пелены». Для **Shroud Flayer** используем «плеть Пелены» и в названии противника, и в текстах о его проростке и клее.
+
+| English | Русский |
+| --- | --- |
+| Shroud Stalker | хищник Пелены |
+| Shroud Depthdweller | глубинник Пелены |
+| Large Shroud Depthdweller | крупный глубинник Пелены |
+| Shroud Muck | слизевик Пелены |
+| Shroud Gazer | око Пелены |
+| Shroud Flayer | плеть Пелены |
+
+#### Добыча и связанные предметы
+
+| English | Русский |
+| --- | --- |
+| Petrified Shroud Stalker Shell | окаменелый панцирь хищника Пелены |
+| Shroud Gelatin | студень Пелены |
+| Archaic Essence | первородная эссенция |
+| Shroud Flayer Seedling | проросток плети Пелены |
+| Shroud Adhesive | клей Пелены |
+| Shroud Flayer's Heart | сердце плети Пелены |
 
 ## Игровой мир и места
 
