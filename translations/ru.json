@@ -451,7 +451,7 @@
     "id": 514772092,
     "source": "The base duration for the Rested buff is increased by <b>%k</b> minutes.\n\n<b>Rested</b>\nThe Rested buff increases your Stamina Maximum and Regeneration significantly.\n\nIt requires <b>shelter, sitting or sleeping,</b> as well as <b>warmth</b> from a heat source.\n\nThe buff can be refreshed <b>anywhere.</b>\n\nSurrounding comfort items further increase its duration.",
     "original": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость ее восстановления.\n\nДля его получения требуется <b>посидеть или поспать в убежище</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия позволят дополнительно продлить действие эффекта.",
-    "translation": "Базовая длительность действия усиления «Отдых» увеличивается на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость её восстановления.\n\nДля его получения требуется <b>находиться в убежище, посидеть или поспать</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия увеличивают длительность эффекта.",
+    "translation": "Увеличивает базовую длительность усиления «Отдых» на <b>%k</b> мин.\n\n<b>Отдых</b>\nУсиление «Отдых» существенно увеличивает максимальный запас выносливости и скорость её восстановления.\n\nДля его получения требуется <b>находиться в убежище, посидеть или поспать</b> возле <b>источника тепла</b>.\n\nДействие усиления можно продлить <b>в любом месте</b>.\n\nКомфортные условия увеличивают длительность эффекта.",
     "category": "auto",
     "status": "test"
   },
@@ -3101,7 +3101,7 @@
     "id": 3266756074,
     "source": "Your Parry Power is increased by <b>%k</b>.\n\n<b>Parry</b>\nYou can block when equipped with any Melee weapon, Ward, or Shield. A well-timed block will <b>parry</b> the attack and fill up the enemy's <i>Stun Bar</i>.\nWait to see a <b>flash</b> on the enemy or projectile to perform a parry.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
     "original": "Сила парирования увеличивается на <b>%k</b>.\n\n<b>Парирование</b>\nБлокировать атаки можно с помощью оружия ближнего боя, жезла или щита. При удачно поставленном блоке удар <b>парируется</b>. Одновременно с этим заполняется <i>шкала оглушения</i> напавшего врага.\nДля проведения парирования нужно дождаться появления особой <b>вспышки</b> на оружии или снаряде противника.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
-    "translation": "Увеличивает силу парирования на <b>%k</b>.\n\n<b>Парирование</b>\nБлокировать атаки можно любым оружием ближнего боя, оберегом или щитом. Вовремя поставленный блок <b>парирует</b> атаку и заполняет <i>шкалу оглушения</i> врага.\nЧтобы парировать атаку, поставьте блок, когда увидите <b>вспышку</b> на враге или снаряде.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "translation": "Повышает силу парирования на <b>%k</b>.\n\n<b>Парирование</b>\nБлокировать атаки можно любым оружием ближнего боя, оберегом или щитом. Вовремя поставленный блок <b>парирует</b> атаку и заполняет <i>шкалу оглушения</i> врага.\nЧтобы парировать атаку, поставьте блок, когда увидите <b>вспышку</b> на враге или снаряде.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
     "category": "auto",
     "status": "test"
   },
@@ -10525,7 +10525,7 @@
     "id": 3128461742,
     "source": "<b>Time in the Shroud</b> is increased by <b>%k</b>, allowing you to explore for longer.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
     "original": "<b>Время пребывания в Пелене</b> увеличивается на <b>%k</b>, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас. ",
-    "translation": "<b>Время пребывания в Пелене</b> увеличивается на <b>%k</b>, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "translation": "Увеличивает <b>время пребывания в Пелене</b> на <b>%k</b>, позволяя дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
     "category": "auto",
     "status": "test"
   },
@@ -10630,6 +10630,728 @@
     "source": "Soaked",
     "original": "Промокшая одежда",
     "translation": "Промокание",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2444765464,
+    "source": "Increases your Spirit attribute by 1.\n\nIncreases Mana by %k per Attribute Point.",
+    "original": "Показатель духа увеличивается на 1 очко.\n\nЗапас маны увеличивается на %k за каждое очко показателя духа.",
+    "translation": "Повышает дух на 1.\n\nКаждое очко духа увеличивает запас маны на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 498847806,
+    "source": "Increases your Intelligence attribute by 1.\n\nIncreases Magic damage by 5% per Attribute Point.",
+    "original": "Увеличивает интеллект на 1.\n\nМагический урон увеличивается на 5% за каждое очко характеристики.",
+    "translation": "Повышает интеллект на 1.\n\nКаждое очко интеллекта увеличивает магический урон на 5%.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3868743912,
+    "source": "Increases your Endurance attribute by 1.\n\nIncreases Stamina by %k per Attribute Point.",
+    "original": "Показатель стойкости увеличивается на 1 очко.\n\nВыносливость увеличивается на %k за каждое очко показателя стойкости.",
+    "translation": "Повышает стойкость на 1.\n\nКаждое очко стойкости увеличивает запас выносливости на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4187597224,
+    "source": "Increases your Dexterity attribute by 1.\n\nIncreases Bow and Dagger damage by 5% per Attribute Point.",
+    "original": "Увеличивает ловкость на 1.\n\nУвеличивает урон лука и кинжала на 5% за каждое очко атрибута.",
+    "translation": "Повышает ловкость на 1.\n\nКаждое очко ловкости увеличивает урон от атак луком и кинжалами на 5%.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1742376863,
+    "source": "Increases your Strength attribute by 1.\n\nIncreases Melee damage by 5% per Attribute Point.",
+    "original": "Увеличивает силу на 1.\n\nУвеличивает урон в ближнем бою на 5% за каждое очко атрибута.",
+    "translation": "Повышает силу на 1.\n\nКаждое очко силы увеличивает урон в ближнем бою на 5%.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3464267517,
+    "source": "Increases your Constitution attribute by 1.\n\nIncreases Health by %k per Attribute Point.",
+    "original": "Увеличивает показатель телосложения на 1.\n\nЗапас здоровья увеличивается на %k за каждое очко характеристики.",
+    "translation": "Повышает телосложение на 1.\n\nКаждое очко телосложения увеличивает запас здоровья на %k.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3045189094,
+    "source": "Gain one point of Spirit for every two levels of the Flame. ",
+    "original": "За каждые два уровня Пламени вы получаете одно очко духа. ",
+    "translation": "Повышает дух на 1 за каждые два уровня Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4026658000,
+    "source": "Gain one point of Intelligence for every two levels of the Flame.",
+    "original": "За каждые два уровня Пламени вы получаете одно очко интеллекта.",
+    "translation": "Повышает интеллект на 1 за каждые два уровня Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2210638222,
+    "source": "Gain one point of Endurance for every two levels of the Flame. ",
+    "original": "За каждые два уровня Пламени вы получаете одно очко стойкости. ",
+    "translation": "Повышает стойкость на 1 за каждые два уровня Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3440133122,
+    "source": "Gain one point of Dexterity for every two levels of the Flame. ",
+    "original": "За каждые два уровня Пламени вы получаете одно очко ловкости. ",
+    "translation": "Повышает ловкость на 1 за каждые два уровня Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3561196783,
+    "source": "Gain one point of Strength for every two levels of the Flame. ",
+    "original": "За каждые два уровня Пламени вы получаете одно очко силы. ",
+    "translation": "Повышает силу на 1 за каждые два уровня Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1259136051,
+    "source": "Gain one point of Constitution for every two levels of the Flame.",
+    "original": "За каждые два уровня Пламени вы получаете одно очко телосложения.",
+    "translation": "Повышает телосложение на 1 за каждые два уровня Пламени.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4089064218,
+    "source": "Tools deal <b>%k</b> increased damage against stone.\nThis includes stone terrain and gemstone veins. ",
+    "original": "Инструменты наносят на <b>%k</b> больше урона каменным материалам — в том числе выходам породы и залежам самоцветов.",
+    "translation": "Инструменты наносят на <b>%k</b> больше урона камню,\nв том числе горным породам и залежам самоцветов.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3118258031,
+    "source": "Tools deal <b>%k</b> increased damage against wood.\nThis includes trees and wooden terrain. ",
+    "original": "Инструменты наносят на <b>%k</b> больше урона древесным материалам — в том числе деревьям и соответствующему ландшафту.",
+    "translation": "Инструменты наносят на <b>%k</b> больше урона древесине,\nв том числе деревьям и деревянным элементам ландшафта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2987254257,
+    "source": "Tools deal <b>%k</b> increased damage against metal.\nThis includes metal ore veins.",
+    "original": "Инструменты наносят на <b>%k</b> больше урона металлическим материалам — в том числе рудным жилам.",
+    "translation": "Инструменты наносят на <b>%k</b> больше урона металлу,\nв том числе рудным жилам.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 746696323,
+    "source": "Mining resources has a <b>10%</b> chance to grant one additional resource. ",
+    "original": "С вероятностью <b>10%</b> удается добыть дополнительную единицу материала. ",
+    "translation": "При добыче полезных ископаемых с вероятностью <b>10%</b> вы получаете ещё одну единицу ресурса.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 604852116,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4135775862,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3781013869,
+    "source": "Increases the skill level of Mason",
+    "original": "Уровень навыка «Каменщик» увеличивается",
+    "translation": "Повышает уровень навыка «Каменщик»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1354275585,
+    "source": "Increases the skill level of Lumberjack",
+    "original": "Уровень навыка «Лесоруб» увеличивается",
+    "translation": "Повышает уровень навыка «Лесоруб»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2871998262,
+    "source": "Increases the skill level of Prospector",
+    "original": "Уровень навыка «Старатель» увеличивается",
+    "translation": "Повышает уровень навыка «Старатель»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1441833135,
+    "source": "Allows jumping a second time while airborne.\n\n<b>Cost:</b> %k Stamina",
+    "original": "Позволяет совершить второй прыжок в воздухе.\n\n<b>Затраты:</b> %k ед. выносливости",
+    "translation": "Позволяет совершить второй прыжок в воздухе.\n\n<b>Затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2043951428,
+    "source": "Use your <b>Grappling Hook</b> to pull yourself towards large enemies during combat. \n\nThe cost of this skill scales with enemy level. The higher the enemy level, the more it costs.\n\n<b>Base Cost:</b> %k Stamina",
+    "original": "В ходе боя с помощью <b>крюка</b> можно притягиваться к врагам большого размера.\n\nЗатраты на этот навык зависят от уровня цели: чем он выше, тем значительнее расход ресурса.\n\n<b>Базовые затраты:</b> %k ед. выносливости",
+    "translation": "Позволяет в бою подтягиваться к крупным врагам с помощью <b>крюка</b>.\n\nЧем выше уровень врага, тем больше выносливости расходует навык.\n\n<b>Базовые затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4246604593,
+    "source": "Use your <b>Grappling Hook</b> to pull <b>flying</b> enemies towards you during combat.\n\nThe cost of this skill scales with enemy level. The higher the enemy level, the more it costs.\n\n<b>Base Cost:</b> %k Stamina",
+    "original": "В ходе боя с помощью <b>крюка</b> можно притягивать к себе <b>летающих</b> врагов.\n\nЗатраты на этот навык зависят от уровня цели: чем он выше, тем значительнее расход ресурса.\n\n<b>Базовые затраты:</b> %k ед. выносливости",
+    "translation": "Позволяет в бою притягивать к себе <b>летающих</b> врагов с помощью <b>крюка</b>.\n\nЧем выше уровень врага, тем больше выносливости расходует навык.\n\n<b>Базовые затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1793834819,
+    "source": "<b>%k</b> minutes per level",
+    "original": "<b>%k</b> мин. за уровень",
+    "translation": "<b>%k</b> мин за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2172237555,
+    "source": "Increases the skill level of Well Rested",
+    "original": "Уровень навыка «Достойный отдых» увеличивается",
+    "translation": "Повышает уровень навыка «Достойный отдых»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3871807098,
+    "source": "Increases the skill level of Inner Fires",
+    "original": "Уровень навыка «Внутренний огонь» увеличивается",
+    "translation": "Повышает уровень навыка «Внутренний огонь»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2922123112,
+    "source": "<b>%k</b> per level",
+    "original": "<b>%k</b> за уровень",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 3489782624,
+    "source": "Opportunity",
+    "original": "Возможность",
+    "translation": "Удачный момент",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1876011411,
+    "source": "Opportunity",
+    "original": "Возможность",
+    "translation": "Удачный момент",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1191023519,
+    "source": "Increases the skill level of Opportunity",
+    "original": "Уровень навыка «Возможность» увеличивается",
+    "translation": "Повышает уровень навыка «Удачный момент»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3359849317,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 6101421,
+    "source": "<b>%k</b> Parry Power per level",
+    "original": "<b>%k</b> силы парирования за уровень",
+    "translation": "<b>%k</b> к силе парирования за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2944229090,
+    "source": "Increases the skill level of Power Parry",
+    "original": "Уровень навыка «Мощное парирование» увеличивается",
+    "translation": "Повышает уровень навыка «Мощное парирование»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2431761491,
+    "source": "Time to revive an ally is reduced by <b>%k</b> seconds.\n\nDefault revive time is <b>6</b> seconds.",
+    "original": "Время оживления союзника уменьшается на <b>%k</b> сек.\n\nСтандартное время оживления составляет <b>6</b> секунд.",
+    "translation": "Сокращает время оживления союзника на <b>%k</b> с.\n\nБазовое время оживления — <b>6</b> секунд.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3851977745,
+    "source": "Increases your Fishing Endurance by <b>%k</b>.\n\nAllows for extended battles with hooked fish. ",
+    "original": "Выносливость при ловле рыбы увеличивается на <b>%k</b>.\n\nТеперь добычу можно дольше удерживать на крючке.",
+    "translation": "Повышает выносливость при ловле рыбы на <b>%k</b>.\n\nПозволяет дольше бороться с рыбой, попавшейся на крючок.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 246062565,
+    "source": "<b>%k</b> second per level",
+    "original": "<b>%k</b> с. за уровень",
+    "translation": "<b>%k</b> с за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1203290628,
+    "source": "<b>%k</b> Fishing Endurance per level",
+    "original": "<b>%k</b> ед. выносливости при ловле рыбы за уровень",
+    "translation": "<b>%k</b> к выносливости при ловле рыбы за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2990544638,
+    "source": "Increases the skill level of Saviour",
+    "original": "Уровень навыка «Спаситель» увеличивается",
+    "translation": "Повышает уровень навыка «Спаситель»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2791251423,
+    "source": "Increases the skill level of Fisherman's Resolve",
+    "original": "Уровень навыка «Рыбацкая воля» увеличивается",
+    "translation": "Повышает уровень навыка «Рыбацкая воля»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1920350377,
+    "source": "Tools have a <b>%k</b> chance to restore <b>1</b> durability on hit.",
+    "original": "При попадании с вероятностью <b>%k</b> у инструментов восстановится <b>1</b> единица прочности.",
+    "translation": "При ударе инструмент с вероятностью <b>%k</b> восстанавливает <b>1</b> прочности.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3466044557,
+    "source": "Turn into a spark inside the base to move freely through the air in first person while building. To toggle this mode, hold %k.",
+    "original": "При постройке объектов в ставке можно использовать вид от первого лица, превратившись в свободно летающую искру. Удерж. %k, чтобы вкл./выкл. этот режим.",
+    "translation": "При строительстве на базе вы можете превратиться в искру и свободно летать с видом от первого лица. Удерживайте %k, чтобы включить или выключить этот режим.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1062440003,
+    "source": "Damage with Bows is increased by <b>%k</b>.",
+    "original": "Урон при стрельбе из лука увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от выстрелов из лука на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3946863399,
+    "source": "Critical Strike chance with Bows is increased by <b>%k</b>.",
+    "original": "Вероятность критического удара при стрельбе из лука увеличивается на <b>%k</b>.",
+    "translation": "Повышает шанс критического удара при стрельбе из лука на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3645082651,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2504603893,
+    "source": "<b>%k</b> Critical Strike chance per level",
+    "original": "<b>%k</b> вероятности критического удара за уровень",
+    "translation": "<b>%k</b> к шансу критического удара за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 904495551,
+    "source": "Increases the skill level of Marksman",
+    "original": "Уровень навыка «Стрелок» увеличивается",
+    "translation": "Повышает уровень навыка «Стрелок»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1563660923,
+    "source": "Increases the skill level of Sniper",
+    "original": "Уровень навыка «Снайпер» увеличивается",
+    "translation": "Повышает уровень навыка «Снайпер»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2989031414,
+    "source": "Increases your Dexterity and Endurance attributes by <b>%k</b>.\n\nBase Stamina Regeneration is increased by <b>%k</b>.",
+    "original": "Показатели ловкости и выносливости увеличиваются на <b>%k</b>.\n\nБазовая скорость восстановления выносливости увеличивается на <b>%k</b>.",
+    "translation": "Повышает ловкость и стойкость на <b>%k</b>.\n\nПовышает базовую скорость восстановления выносливости на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3847631289,
+    "source": "Base Stamina Regeneration is increased by <b>%k</b>.",
+    "original": "Базовая скорость восстановления выносливости увеличивается на <b>%k</b>.",
+    "translation": "Повышает базовую скорость восстановления выносливости на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1693940538,
+    "source": "<b>%k</b> Dexterity and Endurance per level.\n<b>%k</b> Stamina Regeneration per level.",
+    "original": "<b>%k</b> ловкости и выносливости за уровень.\n<b>%k</b> восстановления выносливости за уровень.",
+    "translation": "<b>%k</b> к ловкости и стойкости за уровень\n<b>%k</b> к восстановлению выносливости за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2391264913,
+    "source": "<b>%k</b> Stamina Regeneration per level",
+    "original": "<b>%k</b> восстановления выносливости за уровень",
+    "translation": "<b>%k</b> к восстановлению выносливости за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4171750640,
+    "source": "Increases the skill level of Ranger",
+    "original": "Уровень навыка «Следопыт» увеличивается",
+    "translation": "Повышает уровень навыка «Следопыт»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 379929812,
+    "source": "Increases the skill level of Rebound",
+    "original": "Уровень навыка «Прилив энергии» увеличивается",
+    "translation": "Повышает уровень навыка «Прилив энергии»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 390224871,
+    "source": "Sprint Speed is increased by <b>%k</b> and Stamina cost while sprinting is decreased by <b>%k</b>.",
+    "original": "Скорость спринта увеличивается на <b>%k</b>, а затраты выносливости на это действие уменьшаются на <b>%k</b>.",
+    "translation": "Повышает скорость спринта на <b>%k</b> и снижает расход выносливости при спринте на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 992881101,
+    "source": "<b>%k</b> Speed and <b>%k</b> cost reduction per level",
+    "original": "<b>%k</b> скорости и <b>%k</b> уменьшения затрат за уровень",
+    "translation": "<b>%k</b> к скорости и снижение расхода на <b>%k</b> за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3509825305,
+    "source": "Increases the skill level of Runner",
+    "original": "Уровень навыка «Бегун» увеличивается",
+    "translation": "Повышает уровень навыка «Бегун»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 531676369,
+    "source": "Stamina cost for <b>sprinting on dirt roads</b> is reduced from <b>90% to 80%</b>.\n\nStamina cost for <b>sprinting on stone roads</b> is reduced from <b>75% to 50%</b>. ",
+    "original": "Затраты выносливости при <b>спринте по грунтовым дорогам</b> уменьшаются с <b>90 до 80%</b>.\n\nЗатраты выносливости при <b>спринте по каменным дорогам</b> уменьшаются с <b>75 до 50%</b>. ",
+    "translation": "Снижает расход выносливости при <b>спринте по грунтовым дорогам</b> с <b>90% до 80%</b>.\n\nСнижает расход выносливости при <b>спринте по каменным дорогам</b> с <b>75% до 50%</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1640832255,
+    "source": "Airborne",
+    "original": "Власть над воздухом",
+    "translation": "На крыльях ветра",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1755125533,
+    "source": "Airborne",
+    "original": "Власть над воздухом",
+    "translation": "На крыльях ветра",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2568927126,
+    "source": "Gliders consume <b>%k</b> less Stamina.",
+    "original": "При планировании затрачивается на <b>%k</b> меньше выносливости.",
+    "translation": "Снижает расход выносливости при планировании на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4231124433,
+    "source": " <b>%k</b> cost reduction per level",
+    "original": "<b>%k</b> уменьшения затрат за уровень",
+    "translation": "Снижение расхода на <b>%k</b> за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2470376229,
+    "source": "Increases the skill level of Airborne",
+    "original": "Уровень навыка «Власть над воздухом» увеличивается",
+    "translation": "Повышает уровень навыка «На крыльях ветра»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4094713,
+    "source": "Jumping with %k while gliding lifts you upwards. Can be used once per flight.\n\n<b>Charge</b>\nAs the Updraft charges before activation, the resulting lift is increased. A full charge grants you an additional boost. The charge is accelerated while inside your base.\n\n<b>Cost:</b> %k Mana",
+    "original": "Прыжок с помощью %k во время парения позволит приподняться в воздухе. Этот навык будет доступен всего один раз за полет.\n\n<b>Заряд</b>\n«Восходящий поток» постепенно заряжается по мере полета. Чем выше заряд при активации, тем выше будет подъем — особенно при полном заряде. В ставке зарядка навыка ускорится.\n\n<b>Затраты:</b> %k ед. маны",
+    "translation": "Во время планирования нажмите %k, чтобы набрать высоту. Навык можно использовать один раз за полёт.\n\n<b>Заряд</b>\nЧем больше заряд «Восходящего потока», тем выше вы подниметесь. При полном заряде вы получите дополнительный толчок вверх. На базе навык заряжается быстрее.\n\n<b>Затраты:</b> %k маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3384176594,
+    "source": "<b>Vukah</b> within <b>50</b> meters will no longer attack you unless provoked. ",
+    "original": "Все <b>вука</b> в радиусе <b>50</b> метров не станут нападать на героя, если он сам не будет атаковать их. ",
+    "translation": "<b>Вука</b> в радиусе <b>50</b> м не нападают на вас, пока вы их не спровоцируете.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1126219310,
+    "source": "<b>Wild Animals</b> within <b>50</b> meters will no longer attack you unless provoked. \n\nDoes not affect animals corrupted by the Shroud. ",
+    "original": "<b>Животные</b> в радиусе <b>50</b> метров не станут нападать на героя, если он сам не будет атаковать их. \n\nНе распространяется на цели, окутанные Пеленой. ",
+    "translation": "<b>Дикие животные</b> в радиусе <b>50</b> м не нападают на вас, пока вы их не спровоцируете.\n\nНе действует на животных, осквернённых Пеленой.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 677533105,
+    "source": "When you are targeted by an attack, <b>Vukah</b> within <b>50</b> meters will attack the enemy. ",
+    "original": "Если героя атакуют, <b>вука</b> в радиусе <b>50</b> метров начинают нападать на врага. ",
+    "translation": "Если враг атакует вас, <b>вука</b> в радиусе <b>50</b> м нападают на него.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 690260970,
+    "source": "When you are targeted by an attack, <b>Wild Animals</b> within <b>50</b> meters will attack the enemy.  ",
+    "original": "Если вас атакуют, <b>животные</b> в радиусе <b>50</b> метров начинают нападать на врага.  ",
+    "translation": "Если враг атакует вас, <b>дикие животные</b> в радиусе <b>50</b> м нападают на него.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 134429462,
+    "source": "Out of Reach",
+    "original": "Вне досягаемости",
+    "translation": "Нужны предыдущие навыки",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1591211576,
+    "source": "Locked",
+    "original": "Недоступно",
+    "translation": "Не изучен",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3755411955,
+    "source": "Unlocked",
+    "original": "Разблокировано",
+    "translation": "Изучен",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 312246787,
+    "source": "Activated",
+    "original": "Активировано",
+    "translation": "Активирован",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3252547963,
+    "source": "Unlock",
+    "original": "Разблокировать",
+    "translation": "Открыть",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 780912225,
+    "source": "Armor Contribution: %k",
+    "original": "Степень брони: %k",
+    "translation": "Бонус от брони: %k",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4171440151,
+    "source": "Dormant",
+    "original": "Неактивно",
+    "translation": "Неактивен",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4168222483,
+    "source": "You need to unlock the skill to profit from this perk.",
+    "original": "Для использования этого усиления нужно разблокировать навык.",
+    "translation": "Чтобы получить бонус, изучите навык.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3108063541,
+    "source": "Temporary Buff",
+    "original": "Временный бафф",
+    "translation": "Временное усиление",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1648862138,
+    "source": "Temporary Debuff",
+    "original": "Временный дебафф",
+    "translation": "Временное ослабление",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2255516083,
+    "source": "Swim Speed Bonus",
+    "original": "Прибавка к скорости плавания",
+    "translation": "Бонус к скорости плавания",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3435347481,
+    "source": "Sneak Speed Bonus",
+    "original": "Бонус к скорости скрытности",
+    "translation": "Бонус к скорости подкрадывания",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1480593128,
+    "source": "Increases your swim speed.",
+    "original": "Скорость плавания увеличивается.",
+    "translation": "Повышает скорость плавания.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 824681424,
+    "source": "Increases your sprint speed.",
+    "original": "Увеличивает твою спринтерскую скорость.",
+    "translation": "Повышает скорость спринта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 134397963,
+    "source": "Increases your sneak speed.",
+    "original": "Увеличивает скорость твоего подкрадывания.",
+    "translation": "Повышает скорость подкрадывания.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4139395041,
+    "source": "All Attributes...",
+    "original": "Все характеристики...",
+    "translation": "Характеристики",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1621604197,
+    "source": "Status details...",
+    "original": "Подробности о статусе...",
+    "translation": "Статус",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2017724053,
+    "source": "Heavy Attack",
+    "original": "Суровый удар",
+    "translation": "Тяжёлая атака",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 144214740,
+    "source": "Upgrade Acquired",
+    "original": "Приобретенный апгрейд",
+    "translation": "Улучшение получено",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2506222941,
+    "source": "Max Level Reached",
+    "original": "Достигнут максимальный уровень",
+    "translation": "Максимальный уровень достигнут",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1584345809,
+    "source": "Receive Quick Stacking:",
+    "original": "Местоназнач. быстр. размещ.:",
+    "translation": "Быстрое размещение",
     "category": "auto",
     "status": "test"
   }

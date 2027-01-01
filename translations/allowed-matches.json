@@ -262,5 +262,16 @@
       "spellslinger"
     ],
     "ru": "заклинатель"
+  },
+  {
+    "ids": [
+      246062565,
+      3028568560
+    ],
+    "en": [
+      "<b>%k</b> second per level",
+      "<b>%k</b> seconds per level"
+    ],
+    "ru": "<b>%k</b> с за уровень"
   }
 ]
