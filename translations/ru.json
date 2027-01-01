@@ -405,7 +405,7 @@
     "id": 1485730355,
     "source": "Increases your <b>Fire Resistance</b> by <b>%k</b>, which reduces the amount of <b>Fire</b> damage received. ",
     "original": "<b>Сопротивление огню</b> увеличивается на <b>%k</b>, и получаемый урон от <b>огня</b> снижается.",
-    "translation": "<b>Сопротивление огню</b> увеличивается на <b>%k</b>, что снижает получаемый урон от <b>огня</b>.",
+    "translation": "Повышает <b>сопротивление огню</b> на <b>%k</b>, что снижает получаемый урон от <b>огня</b>.",
     "category": "auto",
     "status": "test"
   },
@@ -419,7 +419,9 @@
     "id": 1528369841,
     "source": "<b>%k</b> Resistance per level",
     "original": "<b>%k</b> сопротивления за уровень",
-    "status": "unchanged",
+    "translation": "<b>%k</b> к сопротивлению за уровень",
+    "category": "auto",
+    "status": "test",
     "enOrder": [
       {
         "type": 2,
@@ -463,7 +465,7 @@
     "id": 605842036,
     "source": "Wand damage is increased by <b>%k</b>.",
     "original": "Урон, наносимый жезлами, увеличивается на <b>%k</b>.",
-    "translation": "Урон, наносимый жезлами, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от атак жезлом на <b>%k</b>.",
     "category": "auto",
     "status": "test"
   },
@@ -477,7 +479,9 @@
     "id": 2418135834,
     "source": "Dealing damage with Wand projectiles has a <b>%k</b> chance to restore <b>1</b> durability to that weapon. ",
     "original": "При нанесении урона снарядами жезлов с вероятностью <b>%k</b> восстанавливается <b>1</b> ед. прочности оружия.",
-    "status": "unchanged",
+    "translation": "При нанесении урона снарядом жезла оружие с вероятностью <b>%k</b> восстанавливает <b>1</b> прочности.",
+    "category": "auto",
+    "status": "test",
     "enOrder": [
       {
         "type": 2,
@@ -495,7 +499,9 @@
     "id": 1164059941,
     "source": "<b>%k</b> chance per level",
     "original": "<b>%k</b> вероятности за уровень",
-    "status": "unchanged",
+    "translation": "<b>%k</b> к шансу восстановления прочности за уровень",
+    "category": "auto",
+    "status": "test",
     "enOrder": [
       {
         "type": 2,
@@ -519,7 +525,7 @@
     "id": 274759538,
     "source": "Critical Strike chance with Wands and Staves is increased by <b>%k</b>.",
     "original": "Вероятность критического удара при использовании жезлов и посохов увеличивается на <b>%k</b>.",
-    "translation": "Вероятность критического удара при использовании жезлов и посохов увеличивается на <b>%k</b>.",
+    "translation": "Повышает шанс критического удара на <b>%k</b> при использовании жезлов и посохов.",
     "category": "auto",
     "status": "test"
   },
@@ -527,7 +533,9 @@
     "id": 2253906018,
     "source": "<b>%k</b> Critical Strike chance per level",
     "original": "<b>%k</b> вероятности критического удара за уровень",
-    "status": "unchanged",
+    "translation": "<b>%k</b> к шансу критического удара за уровень",
+    "category": "auto",
+    "status": "test",
     "enOrder": [
       {
         "type": 2,
@@ -909,7 +917,7 @@
     "id": 1221867007,
     "source": "Damage against Wildlife and Wildbeasts",
     "original": "Урон фауне",
-    "translation": "Урон диким животным и тварям",
+    "translation": "Урон по диким животным и тварям",
     "category": "auto",
     "status": "test"
   },
@@ -917,7 +925,7 @@
     "id": 4122687252,
     "source": "Increased damage against Wildlife and Wildbeasts ",
     "original": "Увеличение урона фауне ",
-    "translation": "Увеличение урона диким животным и тварям",
+    "translation": "Увеличение урона по диким животным и тварям",
     "category": "auto",
     "status": "test"
   },
@@ -949,9 +957,9 @@
     "id": 1682719429,
     "source": " <b>%k</b> chance and <b>%k</b> reflected damage per level",
     "original": "<b>%k</b> вероятности и <b>%k</b> ед. отражаемого урона за уровень",
-    "translation": "<b>%k</b> вероятности и <b>%k</b> отражаемого урона за уровень",
+    "translation": "<b>%k</b> к шансу отражения и <b>%k</b> к отражаемому урону за уровень",
     "category": "auto",
-    "status": "draft"
+    "status": "test"
   },
   {
     "id": 3388753910,
@@ -1165,7 +1173,21 @@
     "id": 3252117447,
     "source": "Dealing damage with a Magic weapon has a <b>%k</b> chance to trigger a small flame burst that restores <b>%k</b> seconds of <b>Time in the Shroud </b> to you and your allies within <b>%k</b> meters.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
     "original": "При нанесении урона магическим оружием с вероятностью <b>%k</b> возникнет вспышка, благодаря которой герой и союзники в радиусе <b>%k</b> м. смогут <b>пробыть в Пелене</b> на <b>%k</b> с. дольше.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас.",
-    "translation": "При нанесении урона магическим оружием с вероятностью <b>%k</b> возникнет вспышка пламени, благодаря которой вы и ваши союзники в радиусе <b>%k</b> м. смогут <b>пробыть в Пелене</b> на <b>%k</b> секунд дольше.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "translation": "При нанесении урона магическим оружием с вероятностью <b>%k</b> возникает небольшая вспышка пламени. Она восстанавливает <b>%k</b> секунд <b>времени пребывания в Пелене</b> вам и вашим союзникам в радиусе <b>%k</b> м.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "argumentOrder": [
+      {
+        "type": 2,
+        "id": 3726022082
+      },
+      {
+        "type": 2,
+        "id": 4187939369
+      },
+      {
+        "type": 2,
+        "id": 1815063917
+      }
+    ],
     "category": "auto",
     "status": "test"
   },
@@ -3063,7 +3085,7 @@
     "id": 1521677849,
     "source": "Filling up enemy <i>Stun Bars</i> is increased by <b>%k</b> when attacking blocking enemies with Melee weapons.\n\n<b>Overpower</b> \nAttacking blocking enemies or parrying their attacks fills their <i>Stun Bar</i> until they become <b>overpowered</b>.\n<b>Overpowered</b> enemies are open for Merciless Attacks.",
     "original": "При атаке блокирующего врага оружием ближнего боя заполнение <i>шкалы оглушения</i> цели происходит на <b>%k</b> быстрее.\n\n<b>Подавление</b> \nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить <i>шкалу оглушения</i>.\n<b>Подавленные</b> враги более уязвимы к жестоким атакам.",
-    "translation": "При атаке блокирующего врага оружием ближнего боя заполнение <i>шкалы оглушения</i> цели происходит на <b>%k</b> быстрее.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
+    "translation": "Если враг держит блок, атаки оружием ближнего боя заполняют его <i>шкалу оглушения</i> на <b>%k</b> быстрее.\n\n<b>Подавление</b>\nАтакуйте врага, пока он держит блок, или парируйте его удары, чтобы заполнить его <i>шкалу оглушения</i>. Когда шкала заполнится, враг будет <b>подавлен</b>.\nПротив <b>подавленного</b> врага можно провести беспощадную атаку.",
     "category": "auto",
     "status": "test"
   },
@@ -3111,7 +3133,7 @@
     "id": 3529184152,
     "source": "The Merciless Attack deals a massive %k bonus damage to an <b>overpowered</b> enemy.\n\nTo <b>overpower</b> an enemy, fill their stun bar by attacking while they block, or by parrying their attacks.",
     "original": "Жестокая атака наносит <b>подавленному</b> противнику серьезный дополнительный урон (%k).\n\nДля <b>подавления</b> врага парируйте его удары или атакуйте, пока он блокирует, чтобы заполнить шкалу оглушения.",
-    "translation": "Бонус к урону беспощадной атаки против <b>подавленного</b> врага — %k.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
+    "translation": "Бонус к урону беспощадной атаки по <b>подавленному</b> врагу — %k.\n\nЧтобы <b>подавить</b> врага, заполните его шкалу оглушения. Для этого атакуйте врага, пока он держит блок, или парируйте его удары.",
     "category": "auto",
     "status": "test"
   },
@@ -5015,7 +5037,7 @@
     "id": 2429421730,
     "source": "Damage against Fell",
     "original": "Урон павшим",
-    "translation": "Урон падшим",
+    "translation": "Урон по падшим",
     "category": "auto",
     "status": "test"
   },
@@ -5023,7 +5045,7 @@
     "id": 3813128756,
     "source": "Damage against Fell",
     "original": "Урон павшим",
-    "translation": "Урон падшим",
+    "translation": "Урон по падшим",
     "category": "auto",
     "status": "test"
   },
@@ -5031,7 +5053,7 @@
     "id": 2722041239,
     "source": "Damage against Fell",
     "original": "Урон павшим",
-    "translation": "Урон падшим",
+    "translation": "Урон по падшим",
     "category": "auto",
     "status": "test"
   },
@@ -5039,7 +5061,7 @@
     "id": 1452615611,
     "source": "Increased damage against Fell ",
     "original": "Увеличение урона павшим ",
-    "translation": "Увеличение урона падшим",
+    "translation": "Увеличение урона по падшим",
     "category": "auto",
     "status": "test"
   },
@@ -6255,7 +6277,7 @@
     "id": 4001001781,
     "source": "A carapace that protects the soft critter's flesh underneath.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Панцирь, защищающий рыхлую плоть особи от опасностей.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Панцирь защищает мягкую плоть жука.\n\n<b>Ингредиент для создания:</b> Основное применение — броня.",
+    "translation": "Панцирь защищает мягкую плоть жука.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6559,7 +6581,7 @@
     "id": 3786223808,
     "source": "An organic bag containing highly concentrated Shroud spores.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Мешок из органического материала, содержащий споры Пелены.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Органический пузырь с высокой концентрацией спор Пелены.\n\n<b>Ингредиент для создания:</b> Основное применение — броня.",
+    "translation": "Органический пузырь с высокой концентрацией спор Пелены.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6575,7 +6597,7 @@
     "id": 4238641032,
     "source": "The faded heart of a Fell Foe. Its potent essence is key in crafting resilient armor and powerful healing spells.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Иссохшее сердце павшего. По-прежнему обладает свойствами, полезными при создании брони и целебных заклинаний.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Иссохшее сердце падшего. По-прежнему обладает свойствами, полезными при создании брони и целебных заклинаний.\n\n<b>Ингредиент для создания:</b> Основное применение — броня.",
+    "translation": "Иссохшее сердце падшего. По-прежнему обладает свойствами, полезными при создании брони и целебных заклинаний.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6655,7 +6677,7 @@
     "id": 1133044277,
     "source": "A dense, stone-like carapace torn from the Stalker, a ruthless assassin of the Shroud. Its near-unbreakable structure makes it a crucial material for forging tough and resilient armor.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Плотный окаменелый панцирь, некогда защищавший беспощадного убийцу — охотника павших. Почти не поддается внешнему воздействию, а потому идеально годится для создания надежной брони.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Плотный окаменелый панцирь, некогда защищавший беспощадного убийцу — хищника Пелены. Почти не поддаётся внешнему воздействию, а потому идеально годится для создания надёжной брони.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Плотный окаменелый панцирь, некогда защищавший беспощадного убийцу — хищника Пелены. Почти не поддаётся внешнему воздействию, а потому идеально годится для создания надёжной брони.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6887,7 +6909,7 @@
     "id": 18413736,
     "source": "A lightweight, protective gel. Has properties of Fell magic.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Легкое вещество со следами магии павших. Обладает защитными свойствами.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Лёгкий защитный гель. Обладает свойствами магии падших.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Лёгкий защитный гель. Обладает свойствами магии падших.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6903,7 +6925,7 @@
     "id": 429583415,
     "source": "A dense, swirling vapor extracted from Fell casters. It is imbued with ethereal Shroud magic, making it invaluable for crafting magical armor and powering devastating spells.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Плотный клубящийся пар, извлеченный из тел заклинателей павших. Пронизан незримой магией Пелены, из-за чего является незаменимым материалом для создания магической брони и разрушительных заклинаний.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Плотный клубящийся пар, извлечённый из тел падших заклинателей. Пронизан незримой магией Пелены, из-за чего является незаменимым материалом для создания магической брони и усиления разрушительных заклинаний.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Плотный клубящийся пар, извлечённый из тел падших заклинателей. Пронизан незримой магией Пелены, из-за чего является незаменимым материалом для создания магической брони и усиления разрушительных заклинаний.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6911,7 +6933,7 @@
     "id": 917302344,
     "source": "Large ribs of the most vile Fell Monster.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Огромные ребра жутчайшего чудища павших.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Огромные рёбра жутчайшего падшего чудища.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Огромные рёбра жутчайшего падшего чудища.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6919,7 +6941,7 @@
     "id": 1078258141,
     "source": "A volatile, acidic fluid harvested from weak Fell Foes. Its corrosive properties make it a valuable ingredient in crafting repair kits, where its unique chemistry is harnessed to restore the durability of worn-out items.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
     "original": "Нестабильная кислота, добытая из тел слабых павших. Благодаря растворяющим свойствам является ценным ингредиентом для создания ремонтных сумок, позволяющих повысить прочность изношенных предметов снаряжения.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
-    "translation": "Нестабильная кислотная жидкость, добытая из тел слабых падших. Благодаря разъедающим свойствам является ценным ингредиентом для создания ремонтных сумок, позволяющих восстановить прочность изношенных предметов снаряжения.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Нестабильная кислотная жидкость, добытая из тел слабых падших. Благодаря разъедающим свойствам является ценным ингредиентом для создания ремонтных сумок, позволяющих восстановить прочность изношенных предметов снаряжения.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
     "category": "auto",
     "status": "test"
   },
@@ -6975,7 +6997,7 @@
     "id": 2186249930,
     "source": "You defeated the enemies inside the Gem Forge and discovered that they were holding onto \na resource called <b>\"Archaic Essence I\".</b> \n\nWhile the Gem Forge is still intact, the rest of the little sanctum is ransacked. Perhaps the Fell came here to claim the Archaic Essence I used in weapon augmentation for themselves.\n\n<b>Follow the footsteps of the Fell</b> and find out where they took the stashed energy resource!",
     "original": "Враги в кузне самоцветов повержены. Оказалось, в их руках находилось нечто под названием <b>«первородная эссенция»</b>.\n\nСама кузня по-прежнему функционирует, а вот святилище почти полностью разгромлено — возможно, в результате нашествия павших, стремившихся найти первородную эссенцию и использовать ее в своих целях.\n\n<b>Нужно пройти по следам павших</b> и узнать, где они спрятали награбленное.",
-    "translation": "Вы одолели врагов в кузне самоцветов. Оказалось, в их руках находился ресурс под названием <b>«Первородная эссенция I»</b>.\n\nСама кузня уцелела, а вот святилище почти полностью разгромлено. Возможно, падшие пришли сюда, чтобы завладеть первородной эссенцией I, используемой для улучшения оружия.\n\n<b>Пройдите по следам падших</b> и узнайте, куда они унесли запасы эссенции!",
+    "translation": "Вы одолели врагов в кузне самоцветов.\nОказалось, в их руках находился ресурс под названием <b>«Первородная эссенция I»</b>.\n\nСама кузня уцелела, а вот святилище почти полностью разгромлено. Возможно, падшие пришли сюда, чтобы завладеть первородной эссенцией I, используемой для улучшения оружия.\n\n<b>Пройдите по следам падших</b> и узнайте, куда они унесли запасы эссенции!",
     "category": "auto",
     "status": "test"
   },
@@ -8228,6 +8250,2386 @@
     "source": "Dropped by stationary Fell enemies",
     "original": "Можно найти на трупах неподвижных павших",
     "translation": "Неподвижные падшие",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 91281434,
+    "source": "Twisted and gnarled horns. They are infused with dense Shroud energy.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Неестественно закрученные рога. В них ощущается сильное присутствие энергии Пелены.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Неестественно закрученные рога. В них ощущается сильное присутствие энергии Пелены.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 876601180,
+    "source": "A jagged tusk that's been tainted by the Shroud. Pulsing with faint traces of toxic energy.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Зазубренный клык, оскверненный Пеленой. В нем чувствуется слабое присутствие яда.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Зазубренный клык, осквернённый Пеленой. В нём чувствуется слабое присутствие яда.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1362332634,
+    "source": "A massive, unblinking eye brimming with Shroud power. Its overwhelming energy is a critical element in crafting exotic high-level armor.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Огромное немигающее око, источающее энергию Пелены. Важный материал для создания высококачественной брони.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Огромное немигающее око, источающее энергию Пелены. Важный материал для создания высококачественной брони.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1385618978,
+    "source": "An important material and basic chemical ingredient found in nature. It can be used to make bright orange and red dyes.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Природный ценный материал и основной химический ингредиент. Подходит для изготовления оранжевого и красного красителей.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Природный ценный материал и основной химический ингредиент. Подходит для изготовления оранжевого и красного красителей.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2848052855,
+    "source": "A pair of slippery Glands. \n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Пара скользких желез.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Пара скользких желёз.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3320428464,
+    "source": "A translucent, gelatinous substance. It shimmers with an eerie glow and possesses restorative and protective properties.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Полупрозрачное желеобразное вещество. Испускает зловещее свечение и обладает целебными и защитными свойствами.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Полупрозрачное желеобразное вещество. Испускает зловещее свечение и обладает целебными и защитными свойствами.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3438339836,
+    "source": "Delicate petals tainted by the Shroud. Their surface is coated in a faint, toxic residue. Though fragile on their own, they are surprisingly resilient when woven into armor.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Хрупкие лепестки, оскверненные Пеленой. Их поверхность покрыта тонкой ядовитой пленкой. Сами по себе они довольно ломкие, но из них можно изготовить весьма прочные доспехи.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Хрупкие лепестки, осквернённые Пеленой. Их поверхность покрыта тонкой ядовитой плёнкой. Сами по себе они довольно ломкие, но из них можно изготовить весьма прочные доспехи.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3472214887,
+    "source": "Remains of the pests that dwell below the Shroud.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Останки мелкой живности, что обитает в Пелене.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Останки мелкой живности, что обитает в Пелене.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3580609515,
+    "source": "This gland contains a concentrated substance which can be used to tan furs. \n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Эта железа содержит вещество, подходящее для дубления шкур.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Эта железа содержит вещество, подходящее для дубления шкур.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3983480508,
+    "source": "<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4197903000,
+    "source": "A massive, razor-sharp talon.\n\n<b>Crafting Ingredient:</b> Primarily used for crafting armor.",
+    "original": "Крупный бритвенно-острый коготь.\n\n<b>Ингредиент для создания:</b>\nОсновное применение — броня.",
+    "translation": "Крупный бритвенно-острый коготь.\n\n<b>Ремесленный материал:</b> в основном используется для изготовления брони.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2945061301,
+    "source": "Retaliation",
+    "original": "Ответный удар",
+    "translation": "Отражение урона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4249009132,
+    "source": "A percentage of received Melee Damage is dealt back to attackers ",
+    "original": "Враг сам получит часть урона, который пытался нанести в ближнем бою. ",
+    "translation": "Часть полученного в ближнем бою урона возвращается нападающему",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1908424321,
+    "source": "Defeat an enemy to restore Durability",
+    "original": "Одолейте врага, чтобы восстановить прочность снаряжения",
+    "translation": "При победе над врагом восстанавливается прочность предмета",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2346259489,
+    "source": "Defeat an enemy to gain a Stamina Regeneration Buff",
+    "original": "Победив врага, выносливость будет восстанавливаться быстрее",
+    "translation": "Победа над врагом даёт усиление, которое ускоряет восстановление выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4169978088,
+    "source": "<b>Backstab</b> damage is increased by <b>%k</b>.",
+    "original": "Урон от <b>ударов сзади</b> увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от <b>удара в спину</b> на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1516336809,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4197207804,
+    "source": "Increases the skill level of Backstab Mastery",
+    "original": "Уровень навыка «Мастер ударов в спину» увеличивается",
+    "translation": "Повышает уровень навыка «Мастер ударов в спину»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 952227108,
+    "source": "Health Leech",
+    "original": "Кража жизни",
+    "translation": "Кража здоровья",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2358216562,
+    "source": "Health on Hit",
+    "original": "ОЗ при попадании",
+    "translation": "Здоровье при попадании",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3145092108,
+    "source": "Hits restore a percentage of damage dealt as Health ",
+    "original": "Атаки восполняют ОЗ в размере части нанесенного урона ",
+    "translation": "Атаки восстанавливают здоровье пропорционально нанесённому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2590193237,
+    "source": "Hits restore a percentage of damage dealt as Mana ",
+    "original": "При попадании восполняется запас маны в размере части нанесенного урона ",
+    "translation": "Атаки восстанавливают ману пропорционально нанесённому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 272226531,
+    "source": "Hits restore a percentage of damage dealt as Stamina ",
+    "original": "Атаки восполняют выносливость в размере части нанесенного урона ",
+    "translation": "Атаки восстанавливают выносливость пропорционально нанесённому урону",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 776004044,
+    "source": "Hits restore a set amount of Health",
+    "original": "При попадании восстанавливается определенный объем ОЗ.",
+    "translation": "Атаки восстанавливают фиксированное количество здоровья",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2511513455,
+    "source": "Hits restore a set amount of Mana",
+    "original": "При попадании восстанавливается определенный объем маны.",
+    "translation": "Атаки восстанавливают фиксированное количество маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3714865319,
+    "source": "Hits restore a set amount of Stamina",
+    "original": "При попадании восстанавливается определенный объем выносливости.",
+    "translation": "Атаки восстанавливают фиксированное количество выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2569072326,
+    "source": "Damage against Wildlife",
+    "original": "Урон фауне",
+    "translation": "Урон по диким животным",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1235745756,
+    "source": "Damage against Wildlife",
+    "original": "Урон фауне",
+    "translation": "Урон по диким животным",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2623235510,
+    "source": "Damage against Scavenger",
+    "original": "Урон мародерам",
+    "translation": "Урон по мародёрам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1313189443,
+    "source": "Damage against Scavenger",
+    "original": "Урон мародерам",
+    "translation": "Урон по мародёрам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1895866075,
+    "source": "Damage against Scavenger",
+    "original": "Урон мародерам",
+    "translation": "Урон по мародёрам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3645202718,
+    "source": "Damage against Drak",
+    "original": "Урон драккам",
+    "translation": "Урон по драккам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3619937923,
+    "source": "Damage against Drak",
+    "original": "Урон драккам",
+    "translation": "Урон по драккам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 694270618,
+    "source": "Damage against Drak",
+    "original": "Урон драккам",
+    "translation": "Урон по драккам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3143219677,
+    "source": "Damage against Hollow",
+    "original": "Урон умертвиям",
+    "translation": "Урон по умертвиям",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2657486503,
+    "source": "Damage against Hollow",
+    "original": "Урон умертвиям",
+    "translation": "Урон по умертвиям",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2110949263,
+    "source": "Damage against Vukah",
+    "original": "Урон нападающим вука",
+    "translation": "Урон по вука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1747312316,
+    "source": "Damage against Vukah",
+    "original": "Урон нападающим вука",
+    "translation": "Урон по вука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1106849697,
+    "source": "Damage against Vukah",
+    "original": "Урон вука",
+    "translation": "Урон по вука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4122889809,
+    "source": "Damage against Ancients",
+    "original": "Урон Древним",
+    "translation": "Урон по Древним",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2822445522,
+    "source": "Damage against Ancient Constructs",
+    "original": "Урон механоидам Древних",
+    "translation": "Урон по механоидам Древних",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1494225569,
+    "source": "Damage against Magical enemies ",
+    "original": "Урон магическим врагам ",
+    "translation": "Урон по магическим врагам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1258591374,
+    "source": "Damage against Magical enemies ",
+    "original": "Урон магическим врагам ",
+    "translation": "Урон по магическим врагам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2711920199,
+    "source": "Damage against Flying enemies ",
+    "original": "Урон летающим врагам ",
+    "translation": "Урон по летающим врагам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3566724730,
+    "source": "Damage against Flying enemies ",
+    "original": "Урон летающим врагам ",
+    "translation": "Урон по летающим врагам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2106071708,
+    "source": "Damage against Melee enemies ",
+    "original": "Урон врагам, атакующим в ближнем бою ",
+    "translation": "Урон по бойцам ближнего боя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3627064334,
+    "source": "Damage against Melee enemies ",
+    "original": "Урон врагам, атакующим в ближнем бою ",
+    "translation": "Урон по бойцам ближнего боя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 590047477,
+    "source": "Damage against Ranged enemies ",
+    "original": "Урон врагам, атакующим в дальнем бою ",
+    "translation": "Урон по бойцам дальнего боя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2144612712,
+    "source": "Damage against Ranged enemies ",
+    "original": "Урон врагам, атакующим в дальнем бою ",
+    "translation": "Урон по бойцам дальнего боя",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2376995048,
+    "source": "Increased damage against Drak ",
+    "original": "Увеличение урона драккам ",
+    "translation": "Увеличение урона по драккам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2812796692,
+    "source": "Increased damage against Hollow",
+    "original": "Увеличение урона умертвиям",
+    "translation": "Увеличение урона по умертвиям",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3971997270,
+    "source": "Increased damage against Scavenger ",
+    "original": "Увеличение урона мародерам ",
+    "translation": "Увеличение урона по мародёрам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4145951539,
+    "source": "Increased damage against Vukah ",
+    "original": "Увеличение урона вука ",
+    "translation": "Увеличение урона по вука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 465674172,
+    "source": "Damage against Wildlife is increased by <b>%k</b>.",
+    "original": "Урон, наносимый фауне, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон по диким животным на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2157727274,
+    "source": "Damage against Vukah is increased by <b>%k</b>.",
+    "original": "Урон, наносимый вука, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон по вука на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2113495151,
+    "source": "Damage against Hollow is increased by <b>%k</b>.",
+    "original": "Урон, наносимый умертвиям, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон по умертвиям на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 583932783,
+    "source": "Damage against <b>flying</b> enemies is increased by <b>%k</b>.",
+    "original": "Урон <b>летающим</b> врагам увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон по <b>летающим</b> врагам на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1410738479,
+    "source": "Damage against <b>ranged</b> enemies is increased by <b>%k</b>.",
+    "original": "Урон врагам <b>дальнего боя</b> увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон по бойцам <b>дальнего боя</b> на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 637180935,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2996608280,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1409138532,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1005486282,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2049002194,
+    "source": " <b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> урона за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 824474198,
+    "source": "Increases Critical Strike damage against Soaked enemies",
+    "original": "Критический урон, наносимый промокшим врагам, увеличивается",
+    "translation": "Увеличивает критический урон по промокшим врагам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2290309588,
+    "source": "A critical hit with a ranged weapon will mark the target for 3 seconds. All players will do double damage against marked targets.",
+    "original": "Цель, пораженная критическим ударом в дальнем бою, на 3 секунды получит отметку: урон, наносимый ей любым героем, увеличится вдвое.",
+    "translation": "Критическое попадание из оружия дальнего боя отмечает цель на 3 секунды. Урон всех игроков по отмеченным целям удваивается.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 96635400,
+    "source": "<b>%k</b> Mana Regeneration per level",
+    "original": "<b>%k</b> восстановления маны за уровень",
+    "translation": "<b>%k</b> к восстановлению маны за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 849850940,
+    "source": "Increases the skill level of Necromancer",
+    "original": "Уровень навыка «Некромант» увеличивается",
+    "translation": "Повышает уровень навыка «Некромант»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1510932036,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу призыва за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2320544917,
+    "source": "Increases the skill level of Totem Mastery",
+    "original": "Уровень навыка «Мастерство тотемов» увеличивается",
+    "translation": "Повышает уровень навыка «Мастерство тотемов»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3682829485,
+    "source": "Increases the maximum amount of summoned totems by <b>%k</b>.",
+    "original": "Максимальное количество призываемых тотемов увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает максимальное количество призываемых тотемов на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 309428711,
+    "source": "<b>%k</b> totem per level",
+    "original": "<b>%k</b> тотемов за уровень",
+    "translation": "<b>%k</b> к лимиту тотемов за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2576187409,
+    "source": "Increases the skill level of Mana Currents",
+    "original": "Уровень навыка «Потоки маны» увеличивается",
+    "translation": "Повышает уровень навыка «Потоки маны»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3623491717,
+    "source": "Base Mana Regeneration is increased by <b>%k</b>.",
+    "original": "Базовая скорость восстановления маны увеличивается на <b>%k</b>.",
+    "translation": "Повышает базовую скорость восстановления маны на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4291852554,
+    "source": "Increases the skill level of Healer",
+    "original": "Уровень навыка «Целитель» увеличивается",
+    "translation": "Повышает уровень навыка «Целитель»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1905595684,
+    "source": "Health gain from healing spells and Water Aura is increased by <b>%k</b>.",
+    "original": "Заклинания лечения и аура воды восстанавливают на <b>%k</b> ОЗ больше.",
+    "translation": "Заклинания лечения и аура воды восстанавливают на <b>%k</b> здоровья больше.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1449709668,
+    "source": "<b>%k</b> Healing per level",
+    "original": "<b>%k</b> эффективности исцеления за уровень",
+    "translation": "<b>%k</b> к эффективности лечения за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4084901564,
+    "source": "Increases Critical Strike chance against Soaked enemies",
+    "original": "Вероятность критического удара по промокшим врагам увеличивается",
+    "translation": "Повышает шанс критического удара по промокшим врагам",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2408886780,
+    "source": "Chance to poison enemies on hit",
+    "original": "Вероятность отравить врага при попадании",
+    "translation": "При попадании может отравить врага",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2654495597,
+    "source": "Increases the chance to poison enemies to <b>30%</b> when using Daggers with the <b>Venomous Blades</b> perk. ",
+    "original": "Вероятность отравления врага с помощью кинжалов с усилением <b>«Ядовитые клинки»</b> увеличивается до <b>30%</b>.",
+    "translation": "Повышает шанс отравить врага кинжалами с усилением <b>«Ядовитые клинки»</b> до <b>30 %</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3722416828,
+    "source": "Increases the damage dealt with the <b>Venomous Blades</b> Dagger perk by <b>100%</b>. ",
+    "original": "Урон от усиления кинжалов <b>«Ядовитые клинки»</b> увеличивается на <b>100%</b>. ",
+    "translation": "Увеличивает урон от усиления кинжалов <b>«Ядовитые клинки»</b> на <b>100 %</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3629123563,
+    "source": "Strike harder midair, borne on wings of the dragon",
+    "original": "Взмывший в воздух на крыльях дракона бьет сильнее",
+    "translation": "В воздухе атаки становятся мощнее, словно удары дракона",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3011272884,
+    "source": "Increases the skill level of Healer",
+    "original": "Уровень навыка «Целитель» увеличивается",
+    "translation": "Повышает уровень навыка «Мастер врачевания»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3724069235,
+    "source": "Revive players with <b>%k</b> increased Health.\n\nDefault Health of revived players is <b>10%%</b>.",
+    "original": "Запас здоровья воскрешенных героев увеличивается на <b>%k</b>.\n\nПо умолчанию он составляет <b>10%%</b>.",
+    "translation": "При оживлении союзник получает на <b>%k</b> больше здоровья.\n\nПо умолчанию восстанавливается <b>10 %%</b> здоровья.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4110981581,
+    "source": "<b>%k</b> Health per level",
+    "original": "<b>%k</b> ОЗ за уровень",
+    "translation": "<b>%k</b> к лечению при оживлении за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3950266716,
+    "source": "Unarmed damage is increased by <b>%k</b>.",
+    "original": "Урон без оружия увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от безоружных атак на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3710546473,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2594474861,
+    "source": "Increases your <b>Shock Resistance</b> by <b>%k</b>, which reduces the amount of <b>Shock</b> damage received. ",
+    "original": "<b>Сопротивление молнии</b> увеличивается на <b>%k</b>, и получаемый урон от <b>молнии</b> снижается.",
+    "translation": "Повышает <b>сопротивление молнии</b> на <b>%k</b>, что снижает получаемый урон от <b>молнии</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 111674305,
+    "source": "<b>%k</b> Resistance per level",
+    "original": "<b>%k</b> сопротивления за уровень",
+    "translation": "<b>%k</b> к сопротивлению за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 24558642,
+    "source": "Increases the skill level of Shock Resistance",
+    "original": "Уровень навыка «Сопротивление молнии» увеличивается",
+    "translation": "Повышает уровень навыка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3204785957,
+    "source": "Increases the skill level of Shiny Plates",
+    "original": "Уровень навыка «Блестящие пластины» увеличивается",
+    "translation": "Повышает уровень навыка «Блестящие пластины»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 699413234,
+    "source": "Magical Armor points from equipped items are increased by <b>%k</b>.",
+    "original": "Показатель магической брони, полученный благодаря используемым предметам, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает магическую броню от надетого снаряжения на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2698569021,
+    "source": "<b>%k</b> increased Magical Armor per level",
+    "original": "<b>%k</b> ед. магический брони за уровень",
+    "translation": "<b>%k</b> к магической броне за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2434523546,
+    "source": "Heavy Plates",
+    "original": "Тяжелые пластины",
+    "translation": "Тяжёлые пластины",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1662789356,
+    "source": "Heavy Plates",
+    "original": "Тяжелые пластины",
+    "translation": "Тяжёлые пластины",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 565697563,
+    "source": "Increases the skill level of Heavy Plates",
+    "original": "Уровень навыка «Тяжелые пластины» увеличивается",
+    "translation": "Повышает уровень навыка «Тяжёлые пластины»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 882830393,
+    "source": "Physical Armor points from equipped items are increased by <b>%k</b>.",
+    "original": "Показатель физической брони, полученный благодаря используемым предметам, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает физическую броню от надетого снаряжения на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3764150315,
+    "source": "<b>%k</b> increased Physical Armor per level",
+    "original": "<b>%k</b> ед. физической брони за уровень",
+    "translation": "<b>%k</b> к физической броне за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1042465877,
+    "source": "Dark Arts",
+    "original": "Темное искусство",
+    "translation": "Тёмное искусство",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2709093725,
+    "source": "Dark Arts",
+    "original": "Темное искусство",
+    "translation": "Тёмное искусство",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2228203323,
+    "source": "Increases the skill level of Dark Arts",
+    "original": "Уровень навыка «Темное искусство» увеличивается",
+    "translation": "Повышает уровень навыка «Тёмное искусство»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4142140054,
+    "source": "All <b>Shroud</b> damage is increased by <b>%k</b>.",
+    "original": "Весь урон от <b>Пелены</b> увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает весь урон от <b>Пелены</b> на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2569816987,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 663263055,
+    "source": "Increases the skill level of Advanced Necromancy",
+    "original": "Уровень навыка «Искусство некромантии» увеличивается",
+    "translation": "Повышает уровень навыка «Искусство некромантии»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4263908308,
+    "source": "Increases the maximum amount of summoned Hollow allies from spells by <b>%k</b>.",
+    "original": "Максимальное количество призываемых заклинаниями союзников-умертвий увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает на <b>%k</b> максимальное число умертвий, которых можно призвать заклинаниями.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3869096386,
+    "source": "<b>%k</b> Hollow ally per level",
+    "original": "<b>%k</b> союзников-умертвий за уровень",
+    "translation": "<b>%k</b> к лимиту призванных умертвий за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1694738467,
+    "source": "Spellslinger",
+    "original": "Магический боец",
+    "translation": "Заклинатель",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3105837380,
+    "source": "Spellslinger",
+    "original": "Магический боец",
+    "translation": "Заклинатель",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3036878406,
+    "source": "Increases the skill level of Spellslinger",
+    "original": "Уровень навыка «Магический боец» увеличивается",
+    "translation": "Повышает уровень навыка «Заклинатель»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1149828903,
+    "source": "Staff damage is increased by <b>%k</b>.",
+    "original": "Урон, наносимый посохами, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от посохов на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1588512396,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2895373141,
+    "source": "Increases the skill level of Thunder",
+    "original": "Уровень навыка «Гром» увеличивается",
+    "translation": "Повышает уровень навыка «Гром»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2289039412,
+    "source": "All <b>Shock</b> damage is increased by <b>%k</b>.",
+    "original": "Весь урон от <b>молнии</b> увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает весь урон от <b>молнии</b> на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3820698395,
+    "source": " <b>%k</b> damage per level",
+    "original": " <b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3744176799,
+    "source": "Increases the skill level of Arsonist",
+    "original": "Уровень навыка «Поджигатель» увеличивается",
+    "translation": "Повышает уровень навыка «Поджигатель»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1264519439,
+    "source": "All <b>Fire</b> damage is increased by <b>%k</b>. ",
+    "original": "Весь урон от <b>огня</b> увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает весь урон от <b>огня</b> на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3665187181,
+    "source": " <b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3314733877,
+    "source": "Increases the skill level of Iceman",
+    "original": "Уровень навыка «Снеговик» увеличивается",
+    "translation": "Повышает уровень навыка «Снеговик»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 420841242,
+    "source": "All <b>Ice</b> damage is increased by <b>%k</b>. ",
+    "original": "Весь урон ото <b>льда</b> увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает весь урон ото <b>льда</b> на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2584039409,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3736605269,
+    "source": "Increases the skill level of Mage Apprentice",
+    "original": "Уровень навыка «Ученик магии» увеличивается",
+    "translation": "Повышает уровень навыка «Ученик магии»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3216922990,
+    "source": "Damage with Wands and Staves increased by <b>%k</b>. ",
+    "original": "Урон, наносимый с помощью жезлов и посохов, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от жезлов и посохов на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 264721893,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1940262438,
+    "source": "Increases the skill level of Wizard",
+    "original": "Уровень навыка «Волшебник» увеличивается",
+    "translation": "Повышает уровень навыка «Волшебник»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2220398410,
+    "source": "Increases the skill level of Blood Magic",
+    "original": "Уровень навыка «Магия крови» увеличивается",
+    "translation": "Повышает уровень навыка «Магия крови»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1449319713,
+    "source": "When your Mana drops below <b>20%</b>, you restore up to <b>35%</b> of your maximum Mana at the cost of <b>1</b> Health per Mana restored. \n\nThis effect stops at <b>1</b> Health.\n\n<b>Cooldown:</b> 2 minutes ",
+    "original": "При запасе маны ниже <b>20%</b> до <b>35%</b> от ее максимального объема восстанавливается за счет здоровья в соотношении <b>1</b> ОЗ за очко маны.\n\nДействие прекратится, когда запас здоровья снизится до <b>1</b>.\n\n<b>Время восстановления:</b> 2 минуты. ",
+    "translation": "Когда запас маны падает ниже <b>20%</b>, восстанавливается до <b>35%</b> от максимального запаса маны. За каждую единицу восстановленной маны расходуется <b>1</b> здоровья.\n\nЭффект прекращается, когда остаётся <b>1</b> здоровья.\n\n<b>Перезарядка навыка:</b> 2 минуты",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 383388227,
+    "source": "Increases the skill level of Water Aura",
+    "original": "Уровень навыка «Аура воды» увеличивается",
+    "translation": "Повышает уровень навыка «Аура воды»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1641307815,
+    "source": "You emit a healing aura that heals you and all injured allies within <b>%k</b> meters. \n\nThe healing scales with your Intelligence attribute and restores <b>1</b> Health per <b>2</b> points of Intelligence. ",
+    "original": "Целебная аура, восполняющая ОЗ героя и раненых союзников в радиусе <b>%k</b> м.\n\nОбъем исцеления зависит от интеллекта в соотношении <b>1</b> ед. за каждые <b>2</b> очка интеллекта.",
+    "translation": "Целебная аура действует на вас и всех раненых союзников в радиусе <b>%k</b> м.\n\nЗа каждые <b>2</b> очка вашего интеллекта аура восстанавливает <b>1</b> здоровья.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1563097407,
+    "source": "<b>%k</b> meters range per level",
+    "original": "<b>%k</b> м. радиуса за уровень",
+    "translation": "<b>%k</b> м к радиусу за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1402617841,
+    "source": "Increases the skill level of Life Essences",
+    "original": "Уровень навыка «Основы жизни» увеличивается",
+    "translation": "Повышает уровень навыка «Основы жизни»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2582904188,
+    "source": "Increases your maximum Health by <b>%k</b> times your Intelligence attribute. ",
+    "original": "Максимальный запас здоровья героя увеличивается на <b>%k</b>-кратный показатель его интеллекта.",
+    "translation": "Увеличивает максимальный запас здоровья на <b>%k</b> за каждое очко интеллекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1823439616,
+    "source": "Increases the skill level of Veiled Vigor",
+    "original": "Уровень навыка «Обманчивая сила» увеличивается",
+    "translation": "Повышает уровень навыка «Обманчивая сила»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4119206275,
+    "source": "Increases your maximum Health by <b>%k</b> times your Dexterity attribute.",
+    "original": "Максимальный запас здоровья героя увеличивается на <b>%k</b>-кратный показатель ловкости.",
+    "translation": "Увеличивает максимальный запас здоровья на <b>%k</b> за каждое очко ловкости.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2933448465,
+    "source": "<b>%k</b> times per level",
+    "original": "<b>%k</b> р. за уровень",
+    "translation": "<b>%k</b> к множителю за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2350592912,
+    "source": "Increases the skill level of Athlete",
+    "original": "Уровень навыка «Силач» увеличивается",
+    "translation": "Повышает уровень навыка «Силач»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3271636889,
+    "source": "Increases your maximum Health by <b>%k</b> times your Strength attribute.",
+    "original": "Максимальный запас здоровья героя увеличивается на <b>%k</b>-кратный показатель силы.",
+    "translation": "Увеличивает максимальный запас здоровья на <b>%k</b> за каждое очко силы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2257073426,
+    "source": "<b>%k</b> times per level",
+    "original": "<b>%k</b> р. за уровень",
+    "translation": "<b>%k</b> к множителю за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4098015231,
+    "source": "Increases the skill level of Brute",
+    "original": "Уровень навыка «Громила» увеличивается",
+    "translation": "Повышает уровень навыка «Громила»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3886792070,
+    "source": "Melee <b>Blunt</b> damage is increased by <b>%k</b>.",
+    "original": "<b>Дробящий</b> урон в ближнем бою увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает <b>дробящий</b> урон в ближнем бою на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4226814104,
+    "source": "Increases the skill level of Slasher",
+    "original": "Уровень навыка «Резак» увеличивается",
+    "translation": "Повышает уровень навыка «Резак»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 423989948,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1119920033,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 983474451,
+    "source": "Increases the skill level of Thrust",
+    "original": "Уровень навыка «Напор» увеличивается",
+    "translation": "Повышает уровень навыка «Напор»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 579622319,
+    "source": "Increases the skill level of Puncture",
+    "original": "Уровень навыка «Прокалывание» увеличивается",
+    "translation": "Повышает уровень навыка «Прокалывание»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4000848635,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 456810383,
+    "source": "Increases the skill level of Veteran",
+    "original": "Уровень навыка «Ветеран» увеличивается",
+    "translation": "Повышает уровень навыка «Ветеран»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 67356638,
+    "source": "Critical Strike chance with One- or Two-Handed Axes, Clubs, Hammers, Swords, Greatswords and Daggers is increased by <b>%k</b>.",
+    "original": "Вероятность критического удара при использовании одноручных/двуручных топоров, дубин, молотов, мечей и кинжалов увеличивается на <b>%k</b>.",
+    "translation": "Повышает шанс критического удара на <b>%k</b> при атаках одноручными и двуручными топорами, дубинами, молотами, мечами и кинжалами.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2284224155,
+    "source": "<b>%k</b> Critical Strike chance per level",
+    "original": "<b>%k</b> вероятности критического удара за уровень",
+    "translation": "<b>%k</b> к шансу критического удара за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 457071240,
+    "source": "Increases the skill level of Warrior's Path",
+    "original": "Уровень навыка «Путь воина» увеличивается",
+    "translation": "Повышает уровень навыка «Путь воина»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2994914437,
+    "source": "Damage with One-Handed Axes, Clubs and Swords is increased by <b>%k</b>.",
+    "original": "Урон, наносимый с помощью одноручных топоров, дубин и мечей, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от атак одноручными топорами, дубинами и мечами на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 108692574,
+    "source": "Increases the skill level of Barbarian's Path",
+    "original": "Уровень навыка «Путь варвара» увеличивается",
+    "translation": "Повышает уровень навыка «Путь варвара»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1820127822,
+    "source": "Damage with Two-Handed Axes, Clubs and Hammers is increased by <b>%k</b>.",
+    "original": "Урон, наносимый с помощью двуручных топоров, дубин и молотов, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от атак двуручными топорами, дубинами и молотами на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3928277520,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2444662239,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 208296151,
+    "source": "Titan Edge",
+    "original": "Титановая кромка",
+    "translation": "Лезвие титана",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3606836841,
+    "source": "Titan Edge",
+    "original": "Титановая кромка",
+    "translation": "Лезвие титана",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4252984553,
+    "source": "Increases the skill level of Titan Edge",
+    "original": "Уровень навыка «Титановая кромка» увеличивается",
+    "translation": "Повышает уровень навыка «Лезвие титана»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1635067720,
+    "source": "Damage with Two-Handed Greatswords is increased by <b>%k</b>.",
+    "original": "Урон, наносимый двуручными мечами, увеличивается на <b>%k</b>.",
+    "translation": "Увеличивает урон от атак двуручными мечами на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1837557056,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1773816597,
+    "source": "Increases the skill level of Battle Heal",
+    "original": "Уровень навыка «Боевое лечение» увеличивается",
+    "translation": "Повышает уровень навыка «Боевое лечение»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 642723681,
+    "source": "Critical Strikes with Melee weapons heal you for <b>%k</b> of your maximum Health. ",
+    "original": "При критических ударах оружием ближнего боя восполняется <b>%k</b> от максимального запаса здоровья.",
+    "translation": "При критическом ударе оружием ближнего боя восстанавливается <b>%k</b> от максимального запаса здоровья.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1259820996,
+    "source": "<b>%k</b> of maximum Health per level",
+    "original": "<b>%k</b> от максимального запаса здоровья за уровень",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 688172536
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 688172536
+      }
+    ]
+  },
+  {
+    "id": 2296766678,
+    "source": "Heavy Handed",
+    "original": "Тяжелая рука",
+    "translation": "Тяжёлая рука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2709237677,
+    "source": "Heavy Handed",
+    "original": "Тяжелая рука",
+    "translation": "Тяжёлая рука",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 409127626,
+    "source": "Increases the skill level of Heavy Handed",
+    "original": "Уровень навыка «Тяжелая рука» увеличивается",
+    "translation": "Повышает уровень навыка «Тяжёлая рука»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 71594178,
+    "source": "<b>%k</b> effect per level",
+    "original": "<b>%k</b> заполнения за уровень",
+    "translation": "<b>%k</b> к силе эффекта за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2541883778,
+    "source": "Increases the skill level of Absorb",
+    "original": "Уровень навыка «Поглощение» увеличивается",
+    "translation": "Повышает уровень навыка «Поглощение»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1010386680,
+    "source": "When you receive <b>Magic</b> damage, you have a <b>%k</b> chance to restore <b>1</b> Mana per Health point lost.",
+    "original": "При получении урона от <b>магии</b> с вероятностью <b>%k</b> восстанавливается <b>1</b> очко маны за каждое потерянное ОЗ.",
+    "translation": "При получении <b>магического</b> урона с вероятностью <b>%k</b> восстанавливается <b>1</b> маны за каждую потерянную единицу здоровья.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3814198369,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу восстановления маны за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2989528088,
+    "source": "Steadfast",
+    "original": "Надежность",
+    "translation": "Надёжность",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1522126428,
+    "source": "Steadfast",
+    "original": "Надежность",
+    "translation": "Надёжность",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3909704457,
+    "source": "Increases the skill level of Steadfast",
+    "original": "Уровень навыка «Надежность» увеличивается",
+    "translation": "Повышает уровень навыка «Надёжность»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3135298843,
+    "source": "Defeating an enemy with a Melee weapon restores <b>%k</b> durability to that weapon. ",
+    "original": "При убийстве врага оружием ближнего боя восстанавливается <b>%k</b> ед. прочности оружия.",
+    "translation": "Если вы убиваете врага оружием ближнего боя, оно восстанавливает <b>%k</b> прочности.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2856954727,
+    "source": "<b>%k</b> durability per level",
+    "original": "<b>%k</b> ед. прочности за уровень",
+    "translation": "<b>%k</b> к восстановлению прочности за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3244379142,
+    "source": "Increases the skill level of Earth Aura",
+    "original": "Уровень навыка «Аура земли» увеличивается",
+    "translation": "Повышает уровень навыка «Аура земли»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2495952153,
+    "source": "<b>%k</b> meters range per level",
+    "original": "<b>%k</b> м. радиуса за уровень",
+    "translation": "<b>%k</b> м к радиусу за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 318976116,
+    "source": "Increases the skill level of Soul Leech",
+    "original": "Уровень навыка «Кража духа» увеличивается",
+    "translation": "Повышает уровень навыка «Кража духа»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3579633382,
+    "source": "When killing an enemy with a Melee weapon, all players within <b>%k</b> meters of the target restore <b>%k</b> Mana.",
+    "original": "При убийстве врага оружием ближнего боя у всех героев в радиусе <b>%k</b> м. от цели восстанавливается <b>%k</b> ед. маны.",
+    "translation": "Если вы убиваете врага оружием ближнего боя, все игроки в радиусе <b>%k</b> м от цели восстанавливают <b>%k</b> маны.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2638387840,
+    "source": "<b>%k</b> meters range and <b>%k</b> Mana per level",
+    "original": "<b>%k</b> м. радиуса и <b>%k</b> ед. маны за уровень",
+    "translation": "За уровень — <b>%k</b> м к радиусу и <b>%k</b> к восстановлению маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 541239122,
+    "source": "Defeating an enemy with a Magic weapon restores Health equal to <b>%k</b> times your Intelligence to all players within <b>15</b> meters of the target. ",
+    "original": "При убийстве врага с помощью магического оружия все персонажи в радиусе <b>15</b> метров от цели восстанавливают запас здоровья в размере <b>%kх</b> от показателя интеллекта.",
+    "translation": "Если вы убиваете врага магическим оружием, все игроки в радиусе <b>15</b> м от цели восстанавливают <b>%k</b> здоровья за каждое очко вашего интеллекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 733741228,
+    "source": "Increases the skill level of Blood Rage",
+    "original": "Уровень навыка «Кровавая ярость» увеличивается",
+    "translation": "Повышает уровень навыка «Кровавая ярость»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4200247319,
+    "source": "When an enemy within <b>%k</b> meters is killed by a Melee weapon, you fall into <b>Blood Rage</b>.\n\n<b>Blood Rage</b>\nIncreases Melee weapon damage by <b>%k</b> for <b>10</b> seconds.",
+    "original": "После убийства врага в радиусе <b>%k</b> м. оружием ближнего боя герой впадает в состояние <b>кровавой ярости</b>.\n\n<b>Кровавая ярость</b>\nНа <b>10</b> сек урон, наносимый оружием ближнего боя, увеличивается на <b>%k</b>.",
+    "translation": "Если в радиусе <b>%k</b> м врага убивают оружием ближнего боя, вы впадаете в <b>кровавую ярость</b>.\n\n<b>Кровавая ярость</b>\nУвеличивает урон от оружия ближнего боя на <b>%k</b> на <b>10</b> секунд.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1370415360,
+    "source": "<b>%k</b> meters range per level",
+    "original": "<b>%k</b> м. радиуса за уровень",
+    "translation": "<b>%k</b> м к радиусу за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3926916292,
+    "source": "Nemesis",
+    "original": "Отмщение",
+    "translation": "Заклятый враг",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2642464801,
+    "source": "Nemesis",
+    "original": "Отмщение",
+    "translation": "Заклятый враг",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2858286473,
+    "source": "Increases the skill level of Nemesis",
+    "original": "Уровень навыка «Отмщение» увеличивается",
+    "translation": "Повышает уровень навыка «Заклятый враг»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2796781201,
+    "source": "Increase the attention you draw from enemies by <b>%k</b>.",
+    "original": "Герой привлекает на <b>%k</b> больше вражеского внимания.",
+    "translation": "Вы привлекаете на <b>%k</b> больше внимания врагов.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 112641715,
+    "source": "<b>%k</b> attention drawn per level",
+    "original": "<b>%k</b> вражеского внимания за уровень",
+    "translation": "<b>%k</b> к вниманию врагов за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 821932357,
+    "source": "Dealing damage with One-Handed Swords, One-Handed Axes, One-Handed Clubs or Daggers has a <b>%k</b> chance to restore <b>1</b> durability to that weapon.",
+    "original": "При нанесении урона одноручными мечами, топорами, дубинами и кинжалами с вероятностью <b>%k</b> восстанавливается <b>1</b> ед. прочности оружия.",
+    "translation": "При нанесении урона одноручным мечом, топором, дубиной или кинжалами оружие с вероятностью <b>%k</b> восстанавливает <b>1</b> прочности.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1532462428,
+    "source": "Finesse",
+    "original": "Деликатность",
+    "translation": "Сноровка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 400095027,
+    "source": "Finesse",
+    "original": "Деликатность",
+    "translation": "Сноровка",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3560797240,
+    "source": "Increases the skill level of Finesse",
+    "original": "Уровень навыка «Деликатность» увеличивается",
+    "translation": "Повышает уровень навыка «Сноровка»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1074324440,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу восстановления прочности за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3931829123,
+    "source": "Increases the skill level of Barrage",
+    "original": "Уровень навыка «Пристрелка» увеличивается",
+    "translation": "Повышает уровень навыка «Пристрелка»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1925626990,
+    "source": "Dealing damage with Bows has a <b>%k</b> chance to restore <b>1</b> durability to that weapon.",
+    "original": "При нанесении урона с помощью выстрелов из лука с вероятностью <b>%k</b> восстанавливается <b>1</b> ед. прочности оружия.",
+    "translation": "При нанесении урона выстрелом из лука оружие с вероятностью <b>%k</b> восстанавливает <b>1</b> прочности.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4059863168,
+    "source": "Increases the skill level of Eternal Spark",
+    "original": "Уровень навыка «Вечная искра» увеличивается",
+    "translation": "Повышает уровень навыка «Вечная искра»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 645635788,
+    "source": "Increases the skill level of Terror",
+    "original": "Уровень навыка «Ужас» увеличивается",
+    "translation": "Повышает уровень навыка «Ужас»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2815296646,
+    "source": "Critical Strikes with spells have a <b>%k</b> chance to stun the target for <b>2</b> seconds.",
+    "original": "Критические удары заклинаниями с вероятностью <b>%k</b> оглушают цель на <b>2</b> сек.",
+    "translation": "Критические удары заклинаниями с вероятностью <b>%k</b> оглушают цель на <b>2</b> секунды.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2469165637,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу оглушения за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3342932429,
+    "source": "Increases the skill level of Blood Letting",
+    "original": "Уровень навыка «Кровопускание» увеличивается",
+    "translation": "Повышает уровень навыка «Кровопускание»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3912417426,
+    "source": "Critical Strikes with spells have a <b>%k</b> chance to spawn two Health, Mana, and/or Stamina Orbs.\n\nGathering an Orb restores <b>10%%</b> of the respective resource.",
+    "original": "При критических ударах заклинаниями с вероятностью <b>%k</b> создаются две сферы здоровья, маны или выносливости.\n\nПри получении сферы восстанавливается <b>10%%</b> запаса соответствующего ресурса.",
+    "translation": "Критические удары заклинаниями с вероятностью <b>%k</b> создают две сферы здоровья, маны или выносливости.\n\nКаждая подобранная сфера восстанавливает <b>10%%</b> запаса соответствующего ресурса.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3062002174,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу появления сфер за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1381506653,
+    "source": "Increases the skill level of Swiftshot Sustenance",
+    "original": "Уровень навыка «Поддержка выстрелом» увеличивается",
+    "translation": "Повышает уровень навыка «Поддержка выстрелом»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 704533554,
+    "source": "Defeating an enemy with a Bow has a <b>%k</b> chance to spawn a Stamina Orb. \n\nGathering an Orb restores <b>10%%</b> of the respective resource. ",
+    "original": "При убийстве врага выстрелом из лука с вероятностью <b>%k</b> возникает сфера выносливости.\n\nПри получении сферы восстанавливается <b>10%%</b> запаса соответствующего ресурса. ",
+    "translation": "При убийстве врага выстрелом из лука с вероятностью <b>%k</b> возникает сфера выносливости.\n\nПодобранная сфера восстанавливает <b>10%%</b> запаса выносливости.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3084088982,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу появления сферы за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1424864512,
+    "source": "Blessed Arrows",
+    "original": "Освященные стрелы",
+    "translation": "Освящённые стрелы",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3056688404,
+    "source": "Blessed Arrows",
+    "original": "Освященные стрелы",
+    "translation": "Освящённые стрелы",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 941207432,
+    "source": "Increases the skill level of Blessed Arrows",
+    "original": "Уровень навыка «Освященные стрелы» увеличивается",
+    "translation": "Повышает уровень навыка «Освящённые стрелы»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 522948230,
+    "source": "Critical Strikes with Bows restore <b>%k</b> Mana.",
+    "original": "При критических ударах, наносимые в ходе стрельбы из лука, восстанавливается <b>%k</b> ед. маны.",
+    "translation": "При критическом попадании из лука восстанавливается <b>%k</b> маны.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1580152674,
+    "source": "<b>%k</b> Mana per level",
+    "original": "<b>%k</b> ед. маны за уровень",
+    "translation": "<b>%k</b> маны за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3762000446,
+    "source": "Increases the skill level of Ice Resistance",
+    "original": "Уровень навыка «Сопротивление льду» увеличивается",
+    "translation": "Повышает уровень навыка «Сопротивление льду»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 707019136,
+    "source": "Increases the skill level of Fire Resistance",
+    "original": "Уровень навыка «Сопротивление огню» увеличивается",
+    "translation": "Повышает уровень навыка «Сопротивление огню»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3007656975,
+    "source": "Increases the skill level of Shroud Resistance",
+    "original": "Уровень навыка «Сопротивление Пелене» увеличивается",
+    "translation": "Повышает уровень навыка «Сопротивление Пелене»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 539007688,
+    "source": "Increases your <b>Ice Resistance</b> by <b>%k</b>, which reduces the amount of <b>Ice</b> damage received. ",
+    "original": "<b>Сопротивление льду</b> увеличивается на <b>%k</b>, и получаемый урон ото <b>льда</b> снижается.",
+    "translation": "Повышает <b>сопротивление льду</b> на <b>%k</b>, что снижает получаемый урон ото <b>льда</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3141512281,
+    "source": "Increases your <b>Shroud Resistance</b> by <b>%k</b>, which reduces the amount of <b>Shroud</b> damage received. ",
+    "original": "<b>Сопротивление Пелене</b> увеличивается на <b>%k</b>, и получаемый урон от <b>Пелены</b> снижается.",
+    "translation": "Повышает <b>сопротивление Пелене</b> на <b>%k</b>, что снижает получаемый урон от <b>Пелены</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3957901629,
+    "source": "<b>%k</b> Resistance per level",
+    "original": "<b>%k</b> сопротивления за уровень",
+    "translation": "<b>%k</b> к сопротивлению за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 331843156,
+    "source": "<b>%k</b> Resistance per level",
+    "original": "<b>%k</b> сопротивления за уровень",
+    "translation": "<b>%k</b> к сопротивлению за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1914721479,
+    "source": "Replaces the Dodge Roll ability with a short-range teleport. \n\nBlink also replaces the sideways Dodge Roll of the Strategic Maneuver skill.\n\n<b>Cost:</b> %k Stamina",
+    "original": "Позволяет вместо переката телепортироваться на небольшое расстояние.\n\nПерекат в сторону, получаемый от навыка «Стратегический маневр», тоже заменяется на телепортацию.\n\n<b>Затраты:</b> %k ед. выносливости",
+    "translation": "Заменяет перекат телепортацией на небольшое расстояние.\n\nТелепортация также заменяет перекат в сторону, который даёт навык «Стратегический манёвр».\n\n<b>Затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2399149509,
+    "source": "Blinking into an enemy triggers an explosion which deals <b>Fire</b> damage in a small radius.\n\nDamage and Mana cost scale with the Intelligence attribute. ",
+    "original": "При телепортации в точку, где находится враг, произойдет взрыв, наносящий урон от <b>огня</b> в небольшом радиусе.\n\nУрон и затраты маны зависят от показателя интеллекта. ",
+    "translation": "При телепортации прямо на врага происходит взрыв, наносящий урон от <b>огня</b> в небольшом радиусе.\n\nУрон и расход маны зависят от интеллекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 283713533,
+    "source": "You can blink while being stunned. This will break the stunned state. ",
+    "original": "Оглушенный герой может телепортироваться и таким образом снять с себя негативный эффект.",
+    "translation": "Позволяет телепортироваться даже во время оглушения. Телепортация снимает оглушение.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1425106032,
+    "source": "Increases the skill level of Wand Mastery",
+    "original": "Уровень навыка «Мастер жезлов» увеличивается",
+    "translation": "Повышает уровень навыка «Мастер жезлов»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3836169068,
+    "source": "<b>%k</b> damage per level",
+    "original": "<b>%k</b> ед. урона за уровень",
+    "translation": "<b>%k</b> к урону за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 373940370,
+    "source": "Sting",
+    "original": "Жало",
+    "translation": "Жалящие искры",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2311317359,
+    "source": "Sting",
+    "original": "Жало",
+    "translation": "Жалящие искры",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2605472769,
+    "source": "Increased wand damage.",
+    "original": "Урон, наносимый с помощью жезлов, увеличивается.",
+    "translation": "Урон от атак жезлом увеличен.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3661049406,
+    "source": "Repeated Wand damage is increased by <b>%k</b>. ",
+    "original": "Последовательные атаки жезлом наносят на <b>%k</b> больше урона.",
+    "status": "unchanged",
+    "enOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ],
+    "ruOrder": [
+      {
+        "type": 2,
+        "id": 168593383
+      }
+    ]
+  },
+  {
+    "id": 3311981271,
+    "source": "Unlocks Special Abilities of Wands. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности жезлов. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы жезлов.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3538470831,
+    "source": "Unlocks Special Abilities of Bows. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности луков. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы луков.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1264642781,
+    "source": "Unlocks Special Abilities of Daggers. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности кинжалов. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы кинжалов.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3829504120,
+    "source": "Unlocks Special Abilities of Pickaxes. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности кирок. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы кирок.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1376282464,
+    "source": "Unlocks Special Abilities of Felling Axes. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности топоров лесорубов. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы топоров лесоруба.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3666328435,
+    "source": "Unlocks Special Abilities of One-Handed Melee weapons. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности одноручного оружия ближнего боя. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы одноручного оружия ближнего боя.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3082937603,
+    "source": "Unlocks Special Abilities of Two-Handed Melee weapons. \nPress <b>%k</b> to unleash a powerful Special Ability after generating enough Focus. \n\n<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "Позволяет использовать особые способности двуручного оружия ближнего боя. \nПри достаточном запасе средоточия с помощью <b>%k</b> получится провести мощный особый прием. \n\n<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "Открывает особые приёмы двуручного оружия ближнего боя.\nНакопите достаточно концентрации и нажмите <b>%k</b>, чтобы провести мощный особый приём.\n\n<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2442204637,
+    "source": "<b>Focus</b>\nGenerate Focus by attacking. Focus can be built up with any weapon type and is used to trigger Special Abilities of weapons.",
+    "original": "<b>Средоточие</b>\nНакапливать средоточие можно с помощью атак любым типом оружия. Средоточие расходуется на применение особых способностей оружия.",
+    "translation": "<b>Концентрация</b>\nКонцентрация накапливается при атаках любым оружием и расходуется на особые приёмы.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2442553154,
+    "source": "Focus On Kill",
+    "original": "Фокус на убийстве",
+    "translation": "Концентрация за убийство",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 607141532,
+    "source": "Kills grant Focus for Special Abilities.",
+    "original": "При убийстве накапливается средоточие для особых способностей.",
+    "translation": "Убийства дают концентрацию для проведения особых приёмов.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4213868546,
+    "source": "After triggering the weapons Special Ability, any kill within %k will return %k Focus.",
+    "original": "После активации особой способности оружия за любое убийство в пределах %k восстановится %k средоточия.",
+    "translation": "В течение %k после проведения особого приёма каждое убийство восстанавливает %k концентрации.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3805097922,
+    "source": "When equipped with a Wand, you can perform a Wand Evasion Attack by pressing <b>%k</b> while evading.\nIt fires a magical disc that pierces enemies and deals <b>50%%</b> additional weapon damage.\n\n<b>Cost:</b> %k Mana",
+    "original": "При использовании жезла можно нажать <b>%k</b> и провести атаку при уклонении.\nВыпушенный магический диск пронзает врагов и наносит им <b>50%%</b> дополнительного урона оружия.\n\n<b>Затраты:</b> %k ед. маны",
+    "translation": "Во время уклонения нажмите <b>%k</b>, чтобы атаковать жезлом.\nЖезл выпускает магический диск, который пронзает врагов и наносит на <b>50%%</b> больше урона.\n\n<b>Затраты:</b> %k маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2336559474,
+    "source": "When equipped with a Wand, you can perform a special attack by holding <b>%k</b> during a jump.\n\nIt fires a magical projectile that deals <b>50%%</b> additional weapon damage in a small blast radius.\n\n<b>Cost:</b> %k Mana",
+    "original": "При использовании жезла можно провести особую атаку, удерживая <b>%k</b> в прыжке.\n\nВыпущенный магический снаряд наносит <b>50%%</b> дополнительного урона от оружия в небольшом радиусе.\n\n<b>Затраты:</b> %k ед. маны",
+    "translation": "Во время прыжка удерживайте <b>%k</b>, чтобы провести особую атаку жезлом.\n\nЖезл выпускает магический снаряд, который при взрыве наносит на <b>50%%</b> больше урона в небольшом радиусе.\n\n<b>Затраты:</b> %k маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 853657366,
+    "source": "Critical Strikes with Wand and Staff attacks hit an additional random target within <b>15</b> meters for <b>5 Shock</b> damage per Intelligence. \n\nThe initial target can be hit twice instead of chaining to another one. ",
+    "original": "Если критический урон нанесен с помощью жезла или посоха, за каждое очко интеллекта героя случайная цель в радиусе <b>15</b> метров получит по <b>5 ед. урона от молнии</b>.\n\nЕсли вокруг никого нет, изначальная цель может получить урон дважды.",
+    "translation": "Критический удар жезлом или посохом дополнительно наносит случайной цели в радиусе <b>15</b> м <b>5 урона от молнии</b> за каждое очко интеллекта.\n\nДополнительный удар может поразить ту же цель.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1278912229,
+    "source": "Critical Strikes with Wand and Staff attacks deal <b>2 Shock</b> damage per Intelligence to all enemies within <b>%k</b> meters of the target.",
+    "original": "Всем врагам в радиусе <b>%k</b> м. от цели критические удары жезлами и посохами наносят по <b>2 ед. урона от молнии</b> за каждое очко интеллекта.",
+    "translation": "Критический удар жезлом или посохом наносит всем врагам в радиусе <b>%k</b> м от цели по <b>2 урона от молнии</b> за каждое очко интеллекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4186576616,
+    "source": "Increases the skill level of Mass Destruction",
+    "original": "Уровень навыка «Массовое уничтожение» увеличивается",
+    "translation": "Повышает уровень навыка «Массовое уничтожение»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3856843091,
+    "source": "<b>%k</b> meters range per level",
+    "original": "<b>%k</b> м. радиуса за уровень",
+    "translation": "<b>%k</b> м к радиусу за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3309397866,
+    "source": "Increases the skill level of Frost",
+    "original": "Уровень навыка «Мороз» увеличивается",
+    "translation": "Повышает уровень навыка «Мороз»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2051907950,
+    "source": "When receiving Melee damage, the attacker will be slowed down for <b>%k</b>. ",
+    "original": "При получении урона в ближнем бою атакующий замедлится на <b>%k</b>.",
+    "translation": "Если враг наносит вам урон в ближнем бою, он замедляется на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2158450361,
+    "source": "<b>%k</b> per level",
+    "original": "<b>%k</b> за уровень",
+    "translation": "<b>%k</b> к длительности замедления за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 328110222,
+    "source": "Increases the skill level of Counterstrike.",
+    "original": "Уровень навыка «Контратака» увеличивается",
+    "translation": "Повышает уровень навыка «Контратака»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2040625352,
+    "source": "After receiving damage, there is a <b>%k</b> chance to reflect <b>%k</b> of the damage back to the attacker as <b>Fire</b> damage.",
+    "original": "После получения урона с вероятностью <b>%k</b> <b>%k</b> полученного урона отражается обратно в атакующего в виде урона от <b>огня</b>.",
+    "translation": "С вероятностью <b>%k</b> вы возвращаете атакующему <b>%k</b> полученного урона в виде урона от <b>огня</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3166523359,
+    "source": "When you receive <b>Shroud</b> damage, all players within <b>%k</b> meters receive <b>%k</b> increased <b>Shroud Resistance</b> for <b>30</b> seconds. ",
+    "original": "При получении героем урона от <b>Пелены</b> у всех игроков в радиусе <b>%k</b> м. на <b>%k</b> увеличивается <b>сопротивление Пелене</b>. Эффект действует в течение <b>30</b> секунд.",
+    "translation": "Если вы получаете урон от <b>Пелены</b>, у всех игроков в радиусе <b>%k</b> м <b>сопротивление Пелене</b> повышается на <b>%k</b>. Эффект длится <b>30</b> секунд.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1689864410,
+    "source": "Increases the skill level of Shroud Mitigation",
+    "original": "Уровень навыка «Поглощение Пелены» увеличивается",
+    "translation": "Повышает уровень навыка «Поглощение Пелены»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1899650499,
+    "source": "<b>%k</b> chance per level",
+    "original": "<b>%k</b> вероятности за уровень",
+    "translation": "<b>%k</b> к шансу вспышки за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3514859389,
+    "source": "Increases the skill level of Shared Misery",
+    "original": "Уровень навыка «Узы невзгод» увеличивается",
+    "translation": "Повышает уровень навыка «Узы невзгод»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3380465180,
+    "source": "<b>%k</b> meters range per level",
+    "original": "<b>%k</b> м. радиуса за уровень",
+    "translation": "<b>%k</b> м к радиусу за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1003676273,
+    "source": "Increases the skill level of Radiant Aura",
+    "original": "Уровень навыка «Аура света» увеличивается",
+    "translation": "Повышает уровень навыка «Аура света»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3688231925,
+    "source": "Increases the skill level of Righteous Fire",
+    "original": "Уровень навыка «Праведный огонь» увеличивается",
+    "translation": "Повышает уровень навыка «Праведный огонь»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4026498669,
+    "source": "Increases the skill level of Bone to Ash",
+    "original": "Уровень навыка «Кости и пепел» увеличивается",
+    "translation": "Повышает уровень навыка «Кости и пепел»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1010626468,
+    "source": "Increases the skill level of Arcane Deflection",
+    "original": "Уровень навыка «Магическое отражение» увеличивается",
+    "translation": "Повышает уровень навыка «Магическое отражение»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3962412474,
+    "source": "Increases <b>Water Aura</b> healing to <b>2</b> Health per <b>2</b> points of Intelligence. ",
+    "original": "Лечение <b>аурой воды</b> увеличивается до <b>2</b> ОЗ за каждые <b>2</b> очка интеллекта. ",
+    "translation": "Усиленная <b>аура воды</b> восстанавливает <b>2</b> здоровья за каждые <b>2</b> очка интеллекта.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2107184449,
+    "source": "Healing spells can perform Critical Strikes that scale with your Critical Strike damage. ",
+    "original": "Заклинания исцеления позволяют наносить критический урон, размер которого зависит от соответствующего показателя.",
+    "translation": "Заклинания лечения получают шанс на критическое исцеление. Его эффективность зависит от вашего критического урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 713741200,
+    "source": "Wand attacks have a <b>30%</b> chance to spawn double the amount of projectiles. Extra projectiles spawned deal <b>50%</b> less damage. ",
+    "original": "При атаке жезлом с вероятностью <b>30%</b> будет выпущено вдвое больше снарядов. Дополнительные снаряды наносят на <b>50%</b> меньше урона. ",
+    "translation": "При атаке жезл с вероятностью <b>30%</b> выпускает вдвое больше снарядов. Дополнительные снаряды наносят на <b>50%</b> меньше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2841884903,
+    "source": "Damaging enemies with Wands has a <b>%k</b> chance to restore <b>%k</b> of your maximum Mana. ",
+    "original": "При нанесении урона с помощью жезлов с вероятностью <b>%k</b> восстанавливается <b>%k</b> от максимального запаса маны.",
+    "translation": "При нанесении урона жезлом с вероятностью <b>%k</b> восстанавливается <b>%k</b> от максимального запаса маны.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2367219341,
+    "source": "Increases the skill level of Unity",
+    "original": "Уровень навыка «Единство» увеличивается",
+    "translation": "Повышает уровень навыка «Единство»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 670668149,
+    "source": "<b>%k</b> chance and <b>%k</b> of maximum Mana per level",
+    "original": "<b>%k</b> вероятности и <b>%k</b> от максимального запаса маны за уровень",
+    "translation": "<b>%k</b> к шансу восстановления и <b>%k</b> от максимального запаса маны за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 936508669,
+    "source": "Increases the skill level of Quick Charge",
+    "original": "Уровень навыка «Быстрая подготовка» увеличивается",
+    "translation": "Повышает уровень навыка «Быстрая подготовка»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4086383655,
+    "source": "Charge Time of spells is reduced by <b>%k</b>.",
+    "original": "Время на подготовку заклинаний уменьшается на <b>%k</b>.",
+    "translation": "Сокращает время подготовки заклинаний на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3652130519,
+    "source": "<b>%k</b> Charge Time per level",
+    "original": "<b>%k</b> времени подготовки заклинания за уровень",
+    "translation": "Сокращение времени подготовки на <b>%k</b> за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2454970786,
+    "source": "A magic-powered punch that pushes back and stuns enemies.\n\nReplaces your unarmed attacks as long as you have the necessary Mana available.\n\n<b>Cost:</b> %k Mana",
+    "original": "Усиленный магией удар, отталкивающий и оглушающий пораженные цели.\n\nПри достаточном запасе маны заменяет атаки без оружия.\n\n<b>Затраты:</b> %k ед. маны",
+    "translation": "Усиленный магией удар кулаком отталкивает и оглушает врагов.\n\nЗаменяет безоружные атаки, пока хватает маны.\n\n<b>Затраты:</b> %k маны",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 4250810391,
+    "source": "Evasion Attack",
+    "original": "Удар при увороте",
+    "translation": "Атака при уклонении",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2143452502,
+    "source": "When equipped with a Melee weapon, you can perform an Evasion Attack by pressing <b>%k</b> while evading. \nYou will dash towards the enemy and deal <b>50%%</b> additional weapon damage.\n\n<b>Cost:</b> %k Stamina\n\n<b>Block Breaker</b> \nThis special attack fills a blocking enemy's <i>Stun Bar</i> twice as much when hit.",
+    "original": "При использовании оружия ближнего боя можно нажать <b>%k</b> во время уклонения и провести удар при увороте, позволяющий совершить рывок к цели и нанести на <b>50%%</b> больше урона.\n\n<b>Затраты:</b> %k ед. выносливости\n\n<b>Пробивание блока</b> \nОсобая атака, позволяющая вдвое быстрее заполнить <i>шкалу оглушения</i> блокирующего врага.",
+    "translation": "Во время уклонения нажмите <b>%k</b>, чтобы атаковать оружием ближнего боя.\nВы совершите рывок к врагу и нанесёте на <b>50%%</b> больше урона.\n\n<b>Затраты:</b> %k выносливости\n\n<b>Пробивание блока</b>\nЕсли враг держит блок, эта особая атака вдвое быстрее заполняет его <i>шкалу оглушения</i>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2603056752,
+    "source": "When equipped with a Melee weapon, you can perform a special attack by holding <b>%k</b> during a jump.\n\nCrash Down deals 50%% more weapon damage in a small blast radius and costs Stamina depending on weapon type used. \n\n<b>Cost:</b> %k - %k Stamina\n\n<b>Block Breaker</b> \nThis special attack fills a blocking enemy's <i>Stun Bar</i> twice as much when hit.",
+    "original": "При использовании оружия ближнего боя можно провести особую атаку, удерживая <b>%k</b> в прыжке.\n\nАтака в прыжке наносит на 50%% больше урона в небольшом радиусе и расходует запас выносливости в зависимости от вида используемого оружия.\n\n<b>Затраты:</b> %k–%k ед. выносливости\n\n<b>Пробивание блока</b> \nОсобая атака, позволяющая вдвое быстрее заполнить <i>шкалу оглушения</i> блокирующего врага.",
+    "translation": "Во время прыжка удерживайте <b>%k</b>, чтобы провести особую атаку оружием ближнего боя.\n\nАтака в прыжке наносит на 50%% больше урона в небольшом радиусе. Расход выносливости зависит от типа оружия.\n\n<b>Затраты:</b> %k–%k выносливости\n\n<b>Пробивание блока</b>\nЕсли враг держит блок, эта особая атака вдвое быстрее заполняет его <i>шкалу оглушения</i>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3762640349,
+    "source": "When attacking from a double jump, <b>Crash Down</b> deals <b>20%</b> more weapon damage. ",
+    "original": "После двойного прыжка урон от оружия, наносимый при <b>атаке в прыжке</b>, увеличивается на <b>20%</b>. ",
+    "translation": "После двойного прыжка <b>атака в прыжке</b> наносит на <b>20%</b> больше урона.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2280382610,
+    "source": "<b>Block Breaker</b> \nThis special attack fills a blocking enemy's <i>Stun Bar</i> twice as much when hit.",
+    "original": "<b>Пробивание блока</b> \nОсобая атака, позволяющая вдвое быстрее заполнить <i>шкалу оглушения</i> блокирующего врага.",
+    "translation": "<b>Пробивание блока</b>\nЕсли враг держит блок, эта особая атака вдвое быстрее заполняет его <i>шкалу оглушения</i>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2207183860,
+    "source": "Increases the attack speed of all One-Handed Melee weapons by <b>%k</b>.",
+    "original": "Скорость атаки одноручного оружия ближнего боя увеличивается на <b>%k</b>.",
+    "translation": "Повышает скорость атаки любым одноручным оружием ближнего боя на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3991319004,
+    "source": "Increases the attack speed of all Two-Handed Melee weapons by <b>%k</b>.",
+    "original": "Скорость атаки двуручного оружия ближнего боя увеличивается на <b>%k</b>.",
+    "translation": "Повышает скорость атаки любым двуручным оружием ближнего боя на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1370230607,
+    "source": "Critical Strikes with Two-Handed weapons increase your Critical Strike chance by <b>%k</b> for the next hit.",
+    "original": "При критических ударах двуручным оружием вероятность критического урона от следующей атаки увеличивается на <b>%k</b>.",
+    "translation": "После критического удара двуручным оружием шанс, что следующий удар тоже будет критическим, повышается на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 36652888,
+    "source": "While there are three or more enemies within <b>20</b> meters, you receive <b>%k</b> increased <b>Physical Resistance</b>.",
+    "original": "Если в радиусе <b>20</b> м. от героя находятся три врага или более, <b>сопротивление физическому урону</b> увеличивается на <b>%k</b>.",
+    "translation": "Пока в радиусе <b>20</b> м находятся хотя бы три врага, <b>сопротивление физическому урону</b> повышено на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1694785897,
+    "source": "While there are three or more enemies within <b>20</b> meters, you receive <b>%k</b> increased <b>Magical Resistance</b>.",
+    "original": "Если в радиусе <b>20</b> м. от героя находятся три врага или более, <b>сопротивление магическому урону</b> увеличивается на <b>%k</b>.",
+    "translation": "Пока в радиусе <b>20</b> м находятся хотя бы три врага, <b>сопротивление магическому урону</b> повышено на <b>%k</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2265109722,
+    "source": "When equipped with a Melee weapon, launch a powerful upward strike during the ascent of your jump. \n\nUse this skill to rapidly close the distance on <b>flying</b> enemies.\n\n<b>Cost:</b> %k Stamina",
+    "original": "При использовании оружия ближнего боя во время подъема в прыжке можно провести мощную вертикальную атаку.\n\nЭтот навык позволит быстро приблизиться к <b>летающим</b> врагам.\n\n<b>Затраты:</b> %k ед. выносливости",
+    "translation": "Позволяет нанести оружием ближнего боя мощный удар снизу вверх, пока вы поднимаетесь в прыжке.\n\nИспользуйте этот навык, чтобы быстро сблизиться с <b>летающими</b> врагами.\n\n<b>Затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 586962099,
+    "source": "When equipped with a Two-Handed weapon, trigger a whirl attack at the end of an attack chain.\n\n<b>Cost:</b> %k Stamina",
+    "original": "При использовании двуручного оружия в конце серии ударов можно провести круговую атаку.\n\n<b>Затраты</b>: %k ед. выносливости",
+    "translation": "Позволяет завершить серию ударов двуручным оружием круговой атакой.\n\n<b>Затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1690244921,
+    "source": "<b>Time in the Shroud</b> is increased by <b>5</b> minutes, allowing you to explore for longer.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
+    "original": "<b>Время пребывания в Пелене</b> увеличивается на <b>5</b> минут, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас. ",
+    "translation": "<b>Время пребывания в Пелене</b> увеличивается на <b>5</b> минут, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2357306134,
+    "source": "<b>Time in the Shroud</b> increased by 5 minutes, allowing you to explore for longer.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you.",
+    "original": "<b>Время пребывания в Пелене</b> увеличивается на 5 минут, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас.",
+    "translation": "<b>Время пребывания в Пелене</b> увеличивается на 5 минут, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2392059660,
+    "source": "<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you.",
+    "original": "<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас.",
+    "translation": "<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3128461742,
+    "source": "<b>Time in the Shroud</b> is increased by <b>%k</b>, allowing you to explore for longer.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
+    "original": "<b>Время пребывания в Пелене</b> увеличивается на <b>%k</b>, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас. ",
+    "translation": "<b>Время пребывания в Пелене</b> увеличивается на <b>%k</b>, что позволяет дольше исследовать опасные земли.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3856847524,
+    "source": "Defeating a Shroud infested enemy with a One- or Two-Handed Axe, Club, Hammer, Sword or Greatsword restores <b>%k</b> seconds of <b>Time in the Shroud</b>.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
+    "original": "При убийстве окутанного врага одноручным/двуручным топором, дубиной, молотом или мечом <b>время пребывания в Пелене</b> увеличивается на <b>%k</b> с.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас.",
+    "translation": "Убийство осквернённого Пеленой врага одноручным или двуручным топором, дубиной, молотом или мечом восстанавливает <b>%k</b> с <b>времени пребывания в Пелене</b>.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3714143992,
+    "source": "Defeating a Shroud infested enemy with a Bow or Dagger restores <b>%k</b> seconds of <b>Time in the Shroud</b>.\n\n<b>Time in the Shroud</b>\nShould this time run out, the Shroud will consume you. ",
+    "original": "При убийстве окутанного врага с помощью кинжала или выстрела из лука <b>время пребывания в Пелене</b> увеличивается на <b>%k</b> с.\n\n<b>Время пребывания в Пелене</b>\nКогда оно закончится, Пелена поглотит вас. ",
+    "translation": "Убийство осквернённого Пеленой врага кинжалом или выстрелом из лука восстанавливает <b>%k</b> с <b>времени пребывания в Пелене</b>.\n\n<b>Время пребывания в Пелене</b>\nКогда оно истечёт, Пелена поглотит вас.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3028568560,
+    "source": " <b>%k</b> seconds per level",
+    "original": " <b>%k</b> с. за уровень",
+    "translation": "<b>%k</b> с за уровень",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 82150189,
+    "source": "Increases the skill level of Purification",
+    "original": "Уровень навыка «Очищение» увеличивается",
+    "translation": "Повышает уровень навыка «Очищение»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 95903727,
+    "source": "Increases the skill level of Survival Instinct",
+    "original": "Уровень навыка «Инстинкт выживания» увеличивается",
+    "translation": "Повышает уровень навыка «Инстинкт выживания»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3788792386,
+    "source": "Increases the skill level of Vigorous Deflection",
+    "original": "Уровень навыка «Решительное отражение» увеличивается",
+    "translation": "Повышает уровень навыка «Решительное отражение»",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 1452069450,
+    "source": "When you are killed by an enemy, all allies within <b>30</b> meters are healed for <b>50%</b> of their maximum Health.\n\nThey also receive a <b>Final Blessing</b> buff, increasing their maximum Health by <b>100</b> points for <b>15</b> minutes. ",
+    "original": "При гибели героя в бою его союзники в радиусе <b>30</b> метров восполняют <b>50%</b> от максимального запаса здоровья.\n\nОни также получают усиление <b>«Последнее благословение»</b>, на <b>15</b> минут увеличивающее их максимальный запас здоровья на <b>100</b> ед. ",
+    "translation": "Если вас убивает враг, все союзники в радиусе <b>30</b> м восстанавливают <b>50%</b> от максимального запаса здоровья.\n\nОни также получают усиление <b>«Последнее благословение»</b>, которое на <b>15</b> минут увеличивает их максимальный запас здоровья на <b>100</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 658623543,
+    "source": "Allows you to perform an evasive dash while swimming or diving.\n\n<b>Cost</b>: %k Stamina ",
+    "original": "Позволяет выполнить рывок для уклонения под водой.\n\n<b>Затраты</b>: %k ед. выносливости",
+    "translation": "Позволяет уклоняться рывком во время плавания и ныряния.\n\n<b>Затраты:</b> %k выносливости",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3304242520,
+    "source": "Wet Dog",
+    "original": "Мокрый пес",
+    "translation": "Мокрый пёс",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 3980555175,
+    "source": "Soaked Dog",
+    "original": "Промокший пес",
+    "translation": "Промокший пёс",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 395716004,
+    "source": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>20%</b> instead of <b>30%</b>.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%</b> but increases <b>Fire Resistance</b> by <b>30%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
+    "original": "Действие негативных эффектов <b>«Сырость»</b> и <b>«Промокшие одежды»</b> ослабевает.\n\nЗапас выносливости и скорость ее восстановления уменьшаются на <b>20%</b> вместо <b>30%</b>.\n\n<b>Сырость</b>\nНа <b>15</b> минут запас выносливости и скорость ее восстановления уменьшаются на <b>30%</b>. Тепло позволяет уменьшить длительность эффекта.\n\n<b>Промокшие одежды</b> \nНа <b>30</b> секунд запас выносливости и скорость ее восстановления уменьшаются на <b>30%</b>. <b>Сопротивление льду и молнии</b> также уменьшаются на <b>30%</b>, а <b>сопротивление огню</b> – увеличивается на <b>30%</b>.\nЭффект <b>«Промокшие одежды»</b> можно наложить на врагов.\nТепло не позволяет уменьшить длительность эффекта <b>«Промокшие одежды»</b>. По окончании действия накладывается эффект <b>«Сырость»</b>.",
+    "translation": "Ослабляет негативные эффекты <b>«Сырость»</b> и <b>«Промокание»</b>.\n\nЗапас выносливости и скорость её восстановления снижаются на <b>20%</b> вместо <b>30%</b>.\n\n<b>Сырость</b>\nНа <b>15</b> минут снижает запас выносливости и скорость её восстановления на <b>30%</b>. В тепле эффект проходит быстрее.\n\n<b>Промокание</b>\nНа <b>30</b> секунд снижает запас выносливости и скорость её восстановления на <b>30%</b>. Также снижает <b>сопротивление льду и молнии</b> на <b>30%</b>, но повышает <b>сопротивление огню</b> на <b>30%</b>.\nЭффект <b>«Промокание»</b> можно наложить на врагов.\nТепло не сокращает длительность эффекта <b>«Промокание»</b>. Когда он заканчивается, накладывается эффект <b>«Сырость»</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 49627827,
+    "source": "Weakens the effect of the <b>Wet</b> and <b>Soaked</b> debuffs.\n\nStamina and Stamina Regeneration is reduced by <b>10%</b> instead of <b>20%</b>.\n\n<b>Wet</b> \nReduces Stamina and Stamina Regeneration by <b>30%</b> for <b>15</b> minutes. Warmth reduces the remaining duration.\n\n<b>Soaked</b> \nReduces Stamina and Stamina Regeneration by <b>30%</b> for <b>30</b> seconds. Also reduces <b>Ice and Shock Resistances</b> by <b>30%</b> but increases <b>Fire Resistance</b> by <b>30%</b>.\n<b>Soaked</b> can be applied to enemies.\n<b>Soaked</b> duration can not be reduced by warmth, and transitions into the <b>Wet</b> debuff once it ends.",
+    "original": "Действие негативных эффектов <b>«Сырость»</b> и <b>«Промокшие одежды»</b> ослабевает.\n\nЗапас выносливости и скорость ее восстановления уменьшаются на <b>10%</b> вместо <b>20%</b>.\n\n<b>Сырость</b>\nНа <b>15</b> минут запас выносливости и скорость ее восстановления уменьшаются на <b>30%</b>. Тепло позволяет уменьшить длительность эффекта.\n\n<b>Промокшие одежды</b> \nНа <b>30</b> секунд запас выносливости и скорость ее восстановления уменьшаются на <b>30%</b>. <b>Сопротивление льду и молнии</b> также уменьшаются на <b>30%</b>, а <b>сопротивление огню</b> – увеличивается на <b>30%</b>.\nЭффект <b>«Промокшие одежды»</b> можно наложить на врагов.\nТепло не позволяет уменьшить длительность эффекта <b>«Промокшие одежды»</b>. По окончании действия накладывается эффект <b>«Сырость»</b>.",
+    "translation": "Ослабляет негативные эффекты <b>«Сырость»</b> и <b>«Промокание»</b>.\n\nЗапас выносливости и скорость её восстановления снижаются на <b>10%</b> вместо <b>20%</b>.\n\n<b>Сырость</b>\nНа <b>15</b> минут снижает запас выносливости и скорость её восстановления на <b>30%</b>. В тепле эффект проходит быстрее.\n\n<b>Промокание</b>\nНа <b>30</b> секунд снижает запас выносливости и скорость её восстановления на <b>30%</b>. Также снижает <b>сопротивление льду и молнии</b> на <b>30%</b>, но повышает <b>сопротивление огню</b> на <b>30%</b>.\nЭффект <b>«Промокание»</b> можно наложить на врагов.\nТепло не сокращает длительность эффекта <b>«Промокание»</b>. Когда он заканчивается, накладывается эффект <b>«Сырость»</b>.",
+    "category": "auto",
+    "status": "test"
+  },
+  {
+    "id": 2531410333,
+    "source": "Soaked",
+    "original": "Промокшая одежда",
+    "translation": "Промокание",
     "category": "auto",
     "status": "test"
   }
